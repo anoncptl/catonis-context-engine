@@ -1,0 +1,258 @@
+{
+ "headline": "Nasdaq-100 +2.61% on a thin half-day as VIX and VXN fall; yields rise",
+ "what_happened": {
+  "summary": "The Nasdaq-100 closed at 26726.39 on 27 Nov, up 2.61% from the 25 Nov close. US markets were closed on 26 Nov, and the 27 Nov session was a half-day. Half-day volume is thin and small orders can exaggerate moves, which can reverse when full participation returns. No post in the sources covers the 27 Nov session, so the reason for the rally is not stated.",
+  "market_action": "VIX fell 11.16% to 23.81 and VXN fell 13.47% to 33.34, both as of 27 Nov. COR1M fell 21.57% to 19.96, VVIX fell 6.53% to 107.84, and SKEW rose 2.70% to 145.9. The S&P 500 close in the data is still the 25 Nov value of 7182.78 (-0.25%).",
+  "macro": "Yields rose while stocks rallied. The 2-year is 4.69% (+8.0 bp), the 10-year 4.94% (+9.0 bp) and the 30-year 5.33% (+9.0 bp) as of 27 Nov. Core PCE is 3.26% y/y. A December 25 bp hike is priced at 94.5% on Kalshi and 95.9% on Polymarket, so the two venues agree. January hike odds are 53.5% on Kalshi, March 51.5%.",
+  "geopolitics": "Official oil data are stale: Brent 91.8 and WTI 82.24 $/bbl as of 24 Nov. Gulf and OPEC+ items appear only as headlines.",
+  "company_news": "Nvidia remains the centre of the AI trade. S&P put its senior unsecured debt on CreditWatch negative on 25 Nov, and Moody's cut its outlook the week before. Both cited governance and the lack of a formal succession plan. Probes and House hearings in early December remain open."
+ },
+ "unconfirmed": [
+  "Headlines: Nasdaq futures are higher premarket as the AI rebound extends, while Nvidia dips ahead of Huang's congressional testimony (timing not stated).",
+  "Headline: CoreWeave and Nebius may face removal from the Nasdaq-100 (no filing or index notice in the inputs).",
+  "Headlines: oil is heading for a large November loss on OPEC+ rifts, with Middle East supply risk also cited."
+ ],
+ "dominant_driver": "Single-stock or sector news",
+ "driver_reason": "Nvidia and the AI trade have set the direction of the Nasdaq-100 for two weeks, and the 27 Nov rebound fits that pattern. VIX at 23.81 is the broad-market gauge and has fallen from 28.29 on 25 Nov. VXN at 33.34 is still high, and the 9.53 point gap (both as of 27 Nov) says tech carries most of the stress rather than the whole market.",
+ "leader": "QQQ",
+ "leader_reason": "VXN minus VIX is 9.53 pts on matching 27 Nov dates, so implied stress is concentrated in Nasdaq-100 names. COR1M fell to 19.96, consistent with stock-specific rather than broad moves. The Nasdaq-100 minus S&P 500 gap is stale (-0.38 pct pts on 25 Nov, -2.02 over 5 sessions), so the lead is a judgment from the volatility facts and Nvidia's role.",
+ "overlap_with_previous": {
+  "continuing": [
+   "Nvidia leadership, governance and credit scrutiny with hearings still open",
+   "December hike priced near certainty",
+   "Elevated tech volatility"
+  ],
+  "new": [
+   "Nasdaq-100 +2.61% on the 27 Nov half-day",
+   "VIX, VXN and COR1M all fell sharply on 27 Nov",
+   "Yields rose 8 to 9 bp across the curve on 27 Nov",
+   "SKEW rose to 145.9"
+  ],
+  "fading": [
+   "Oil as a driver: official data stale and headlines point to a November decline"
+  ],
+  "echo_check": "Rebound headlines now match the 27 Nov close, so they are no longer unverified for that day. The Fed hike theme is an echo: odds are unchanged and no new data arrives before JOLTS on 1 Dec. The Nvidia scrutiny theme repeats without new filings or evidence."
+ },
+ "scheduled_events": [
+  {
+   "when_vienna": "Mon 30 Nov 15:30",
+   "event": "US cash open, first full session after the half-day",
+   "why_it_matters": "Thin half-day moves can reverse once normal volume returns. No official data release is scheduled today.",
+   "source": "FRED release calendar"
+  },
+  {
+   "when_vienna": "Tue 01 Dec 16:00",
+   "event": "Job Openings and Labor Turnover Survey (JOLTS)",
+   "why_it_matters": "First labor data before the 4 Dec jobs report and the 9 Dec FOMC. Unofficial consensus is 7.49M against 7.52M previous.",
+   "source": "BLS"
+  },
+  {
+   "when_vienna": "Tue 01 Dec 16:00",
+   "event": "ISM Manufacturing PMI",
+   "why_it_matters": "Unofficial consensus is 55.2 against 55.5 previous. A strong print could push yields higher, which weighs on long-duration tech.",
+   "source": "Consensus (unofficial)"
+  }
+ ],
+ "outlook": {
+  "next_day": {
+   "lower_pct": -1.8,
+   "upper_pct": 1.8,
+   "confidence": "Low",
+   "confidence_reason": "VIX is 23.81 and VXN 33.34. Both fell on 27 Nov, but recent daily Nasdaq-100 moves have often been wider than the base-rate quantiles. A thin half-day close adds uncertainty about follow-through.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 28,
+     "text": "The half-day rally partly reverses as volume returns, with yields near 4.94% and Nvidia scrutiny still open.",
+     "invalidation": "Nvidia and chip leadership hold at the open and VXN keeps falling."
+    },
+    {
+     "name": "Base",
+     "prob": 44,
+     "text": "The market digests the 2.61% gain and moves within the band ahead of JOLTS.",
+     "invalidation": "A move beyond the cut points in either direction."
+    },
+    {
+     "name": "Bull",
+     "prob": 28,
+     "text": "AI rebound extends as volatility keeps easing and dip buyers stay active.",
+     "invalidation": "Yields rise further, or Nvidia fails at the open and VXN climbs back toward 38."
+    }
+   ],
+   "history_probs": {
+    "bear": 16.0,
+    "base": 70.4,
+    "bull": 13.6,
+    "n": 1285
+   },
+   "probs_normalized": {
+    "bear": 28.0,
+    "base": 44.0,
+    "bull": 28.0
+   }
+  },
+  "next_week": {
+   "lower_pct": -4.0,
+   "upper_pct": 4.5,
+   "confidence": "Low",
+   "confidence_reason": "The window includes JOLTS, ISM and the 4 Dec jobs report (unofficial consensus 92K against 165K previous), plus Nvidia hearings. VIX at 23.81 sits in a regime where history shows wide weekly ranges, and VXN at 33.34 points to larger Nasdaq-specific swings.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 28,
+     "text": "Hearings, the credit actions or hot labor data revive the AI unwind and lift yields.",
+     "invalidation": "Jobs data come in soft without a yield spike and Nvidia news turns benign."
+    },
+    {
+     "name": "Base",
+     "prob": 42,
+     "text": "Two-way trade as the market waits for the 9 Dec FOMC with a hike already priced.",
+     "invalidation": "A close beyond the cut points on a data or Nvidia shock."
+    },
+    {
+     "name": "Bull",
+     "prob": 30,
+     "text": "Falling volatility and dip buying carry the rebound while labor data cool the hike path.",
+     "invalidation": "VXN stays well above VIX and the 10-year keeps rising."
+    }
+   ],
+   "history_probs": {
+    "bear": 15.6,
+    "base": 73.8,
+    "bull": 10.7,
+    "n": 1285
+   },
+   "probs_normalized": {
+    "bear": 28.0,
+    "base": 42.0,
+    "bull": 30.0
+   }
+  },
+  "next_month": {
+   "lower_pct": -6.0,
+   "upper_pct": 8.0,
+   "confidence": "Low",
+   "confidence_reason": "The month spans the 9 Dec FOMC, 10 Dec CPI, Broadcom and Adobe earnings on 9 Dec, and Micron on 17 Dec. VXN at 33.34 against VIX at 23.81 means Nasdaq-specific risk is priced well above the broad market.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 24,
+     "text": "Hikes beyond December, credit stress around Nvidia and AI funding doubts extend the drawdown.",
+     "invalidation": "High-yield spread (3.77) narrows and yields fall after the FOMC."
+    },
+    {
+     "name": "Base",
+     "prob": 42,
+     "text": "Choppy range as the hike is absorbed and AI leadership stays contested.",
+     "invalidation": "A sustained trend beyond the cut points."
+    },
+    {
+     "name": "Bull",
+     "prob": 34,
+     "text": "Volatility normalizes, the Nvidia governance issues settle and chip earnings support the rebound.",
+     "invalidation": "A hawkish FOMC or new Nvidia credit actions."
+    }
+   ],
+   "history_probs": {
+    "bear": 24.6,
+    "base": 63.7,
+    "bull": 11.7,
+    "n": 1281
+   },
+   "probs_normalized": {
+    "bear": 24.0,
+    "base": 42.0,
+    "bull": 34.0
+   }
+  }
+ },
+ "fan_reason": "VIX at 23.81 and VXN at 33.34 both fell on 27 Nov, which supports the bull side. VXN still sits well above VIX, so tech stress is not gone, and yields rising to 4.94% on the 10-year keep a real bear tail over the day, week and month.",
+ "record_comment": "The next-day Brier is 0.654 against 0.667 for equal odds, with the top pick right 4 of 10. Two recent next-day calls missed on +2.61% moves, so the cut points have been too narrow for this volatility. The next-week Brier of 0.598 beats both equal odds and history.",
+ "watch_list": [
+  "Nasdaq-100 behavior at the 15:30 CET open versus the thin 27 Nov close",
+  "10-year yield versus 4.94% and the 2-year versus 4.69%",
+  "VXN versus VIX: the gap was 9.53 pts on 27 Nov",
+  "JOLTS and ISM Manufacturing at 16:00 CET Tue 1 Dec, and any dated word on Huang's testimony"
+ ],
+ "memory_update": {
+  "running_thesis": "Nvidia and the AI trade drive the Nasdaq-100. It closed at 26726.39 (+2.61%) on the 27 Nov half-day after touching bear territory intraday on 25 Nov. VIX 23.81, VXN 33.34, COR1M 19.96 on 27 Nov, all sharply lower. The 10-year rose to 4.94%. A December hike is priced at 94.5% (Kalshi) and 95.9% (Polymarket); January 53.5% on Kalshi. Nvidia has S&P CreditWatch negative and a Moody's outlook cut, with hearings open. JOLTS 1 Dec, jobs 4 Dec, FOMC 9 Dec.",
+  "open_questions": [
+   "Does the half-day rally hold with full volume on Monday?",
+   "Do Nvidia hearings, probes or credit actions escalate?",
+   "Do JOLTS and jobs data move the hike path beyond December?",
+   "Does the 10-year rise above 4.94% pressure tech?"
+  ],
+  "themes": {
+   "Nvidia leadership, scrutiny and credit": "Active; Huang reinstated per 8-K, CreditWatch negative, outlook cut, probes and hearings open",
+   "AI trade unwind and rebound": "Active; rebound on 27 Nov, Anthropic IPO weak after debut, testimony headlines unverified",
+   "Fed hikes and yields": "Echo; Dec hike about 95% priced, 10-year 4.94% and rising on 27 Nov",
+   "Volatility and implied correlation": "Easing; VIX 23.81, VXN 33.34, COR1M 19.96 on 27 Nov, VXN premium persists",
+   "Oil and Gulf risks": "Fading; official data stale to 24 Nov, headlines unverified",
+   "Credit": "HY OAS 3.77 on 26 Nov, unchanged",
+   "Holiday thin trading": "27 Nov half-day gain may reverse; first full session is 30 Nov"
+  }
+ },
+ "id": "2026-11-30-daily",
+ "slot": "daily",
+ "slot_label": "Daily (08:30 New York)",
+ "made_utc": "2026-11-30T13:31:42.819984+00:00",
+ "ref_date": "2026-11-27",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 37736,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 8887
+ },
+ "number_flags": [],
+ "posts_used": [
+  {
+   "title": "Call It Wall Street\u2019s Turkey of a Trading Day",
+   "url": "https://www.cboe.com/insights/posts/call-it-wall-streets-turkey-of-a-trading-day/",
+   "date": "2026-11-25",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Daily Take"
+  },
+  {
+   "title": "Monday\u2019s Euphoria Ends with Tuesday\u2019s Hangover",
+   "url": "https://www.cboe.com/insights/posts/mondays-euphoria-ends-with-tuesdays-hangover/",
+   "date": "2026-11-24",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Daily Take"
+  },
+  {
+   "title": "Week of 11/23/2026: VIX\u00ae Jumps to 1-Year High, but No Panic as AI Trade Unwinds",
+   "url": "https://www.cboe.com/insights/posts/week-of-11-23-2026-vix-jumps-to-1-year-high-but-no-panic-as-ai-trade-unwinds/",
+   "date": "2026-11-23",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Macro Volatility Digest"
+  },
+  {
+   "title": "Week of 11/16/2026: Retail Turns Bearish on NVDA Ahead of Earnings",
+   "url": "https://www.cboe.com/insights/posts/week-of-11-16-2026-retail-turns-bearish-on-nvda-ahead-of-earnings/",
+   "date": "2026-11-16",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Macro Volatility Digest"
+  },
+  {
+   "title": "Liquidity, Success Rates and Mark-Outs: An Evolving Picture in European Periodic Auctions",
+   "url": "https://www.cboe.com/insights/posts/liquidity-success-rates-and-mark-outs-an-evolving-picture-in-european-periodic-auctions/",
+   "date": "2026-11-24",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  },
+  {
+   "title": "The Market Taketh and the Market Giveth Back",
+   "url": "https://www.cboe.com/insights/posts/the-market-taketh-and-the-market-giveth-back/",
+   "date": "2026-11-23",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  }
+ ]
+}
