@@ -1,19 +1,19 @@
 {
- "utc": "2026-11-30T13:31:42.819984+00:00",
+ "utc": "2026-12-01T13:31:48.218081+00:00",
  "slot": "daily",
  "status": {
   "cboe": {
    "name": "Cboe Insights",
    "ok": true,
-   "detail": "RSS 25 items; 3/3 pages; 0 new posts; newest Daily Take: Call It Wall Street\u2019s Turkey of a Trading Day; newest Digest: Week of 11/23/2026: VIX\u00ae Jumps to 1-Year High, but No Panic ",
+   "detail": "RSS 25 items; 3/3 pages; 2 new posts; newest Daily Take: Good Riddance November! Bring on a Fresh Start; newest Digest: Week of 11/30/2026: VIX\u00ae Falls, but the Options Market Isn't",
    "latest": {
     "todaysmarkettake": [
-     "call-it-wall-streets-turkey-of-a-trading-day",
-     "mondays-euphoria-ends-with-tuesdays-hangover"
+     "good-riddance-november-bring-on-a-fresh-start",
+     "call-it-wall-streets-turkey-of-a-trading-day"
     ],
     "macro_volatility_digest": [
-     "week-of-11-23-2026-vix-jumps-to-1-year-high-but-no-panic-as-ai-trade-unwinds",
-     "week-of-11-16-2026-retail-turns-bearish-on-nvda-ahead-of-earnings"
+     "week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound",
+     "week-of-11-23-2026-vix-jumps-to-1-year-high-but-no-panic-as-ai-trade-unwinds"
     ]
    }
   },
@@ -25,7 +25,7 @@
   "treasury": {
    "name": "US Treasury yield curve",
    "ok": true,
-   "detail": "latest 2026-11-27"
+   "detail": "latest 2026-11-30"
   },
   "bls": {
    "name": "BLS inflation and jobs",
@@ -35,7 +35,7 @@
   "calendar": {
    "name": "Official release calendars",
    "ok": true,
-   "detail": "8 events next 14 days (BLS ok, FRED releases ok, FOMC ok)"
+   "detail": "9 events next 14 days (BLS ok, FRED releases ok, FOMC ok)"
   },
   "consensus": {
    "name": "Consensus calendar (unofficial)",
@@ -55,12 +55,12 @@
   "cot": {
    "name": "CFTC positioning in Nasdaq-100 futures",
    "ok": true,
-   "detail": "week of 2026-11-17"
+   "detail": "week of 2026-11-24"
   },
   "auctions": {
    "name": "Treasury note and bond auctions",
    "ok": true,
-   "detail": "3 results, 1 upcoming"
+   "detail": "3 results, 2 upcoming"
   },
   "gdpnow": {
    "name": "Atlanta Fed GDPNow",
@@ -90,12 +90,12 @@
   "headlines": {
    "name": "Google News headlines",
    "ok": true,
-   "detail": "8/8 searches, 25 headlines since the Fri 27 Nov close"
+   "detail": "8/8 searches, 25 headlines since the Mon 30 Nov close"
   },
   "fed": {
    "name": "Federal Reserve releases",
    "ok": true,
-   "detail": "4 items in 7 days"
+   "detail": "5 items in 7 days"
   },
   "cboe_idx": {
    "name": "Cboe index history",
@@ -105,12 +105,12 @@
   "history": {
    "name": "Price history for grading and base rates",
    "ok": true,
-   "detail": "6768 Nasdaq-100 closes since 2000-01-03"
+   "detail": "6769 Nasdaq-100 closes since 2000-01-03"
   },
   "ai": {
    "name": "Claude brief",
    "ok": true,
-   "detail": "brief 2026-11-30-daily written"
+   "detail": "brief 2026-12-01-daily written"
   },
   "discord": {
    "name": "Discord post",
@@ -123,60 +123,60 @@
    "id": "F1",
    "group": "Rates",
    "label": "2-year Treasury yield",
-   "value": 4.69,
+   "value": 4.74,
    "unit": "%",
-   "change": "+8.0 bp",
-   "as_of": "2026-11-27",
+   "change": "+5.0 bp",
+   "as_of": "2026-11-30",
    "source": "US Treasury"
   },
   {
    "id": "F2",
    "group": "Rates",
    "label": "10-year Treasury yield",
-   "value": 4.94,
+   "value": 4.93,
    "unit": "%",
-   "change": "+9.0 bp",
-   "as_of": "2026-11-27",
+   "change": "-1.0 bp",
+   "as_of": "2026-11-30",
    "source": "US Treasury"
   },
   {
    "id": "F3",
    "group": "Rates",
    "label": "30-year Treasury yield",
-   "value": 5.33,
+   "value": 5.31,
    "unit": "%",
-   "change": "+9.0 bp",
-   "as_of": "2026-11-27",
+   "change": "-2.0 bp",
+   "as_of": "2026-11-30",
    "source": "US Treasury"
   },
   {
    "id": "F4",
    "group": "Markets",
    "label": "Nasdaq-100 index close",
-   "value": 26726.39,
+   "value": 27065.43,
    "unit": "index",
-   "change": "+2.61%",
-   "as_of": "2026-11-27",
+   "change": "+1.27%",
+   "as_of": "2026-11-30",
    "source": "FRED NASDAQ100"
   },
   {
    "id": "F5",
    "group": "Markets",
    "label": "S&P 500 index close",
-   "value": 7182.78,
+   "value": 7344.73,
    "unit": "index",
-   "change": "-0.25%",
-   "as_of": "2026-11-25",
+   "change": "+0.65%",
+   "as_of": "2026-11-30",
    "source": "FRED SP500"
   },
   {
    "id": "F6",
    "group": "Rates",
    "label": "10-year real yield (TIPS)",
-   "value": 2.73,
+   "value": 2.79,
    "unit": "%",
-   "change": "-6.0 bp",
-   "as_of": "2026-11-25",
+   "change": "+6.0 bp",
+   "as_of": "2026-11-27",
    "source": "FRED DFII10"
   },
   {
@@ -185,28 +185,28 @@
    "label": "10-year breakeven inflation",
    "value": 2.15,
    "unit": "%",
-   "change": "+3.0 bp",
-   "as_of": "2026-11-27",
+   "change": "+0.0 bp",
+   "as_of": "2026-11-30",
    "source": "FRED T10YIE"
   },
   {
    "id": "F8",
    "group": "Rates",
    "label": "10y minus 2y spread",
-   "value": 0.25,
+   "value": 0.19,
    "unit": "pct pts",
-   "change": "+1.0 bp",
-   "as_of": "2026-11-27",
+   "change": "-6.0 bp",
+   "as_of": "2026-11-30",
    "source": "FRED T10Y2Y"
   },
   {
    "id": "F9",
    "group": "Credit",
    "label": "High-yield credit spread (OAS)",
-   "value": 3.77,
+   "value": 3.68,
    "unit": "pct pts",
-   "change": "+0.0 bp",
-   "as_of": "2026-11-26",
+   "change": "-9.0 bp",
+   "as_of": "2026-11-27",
    "source": "FRED BAMLH0A0HYM2"
   },
   {
@@ -233,60 +233,60 @@
    "id": "F12",
    "group": "Volatility",
    "label": "VIX",
-   "value": 23.81,
+   "value": 21.96,
    "unit": "index",
-   "change": "-11.16%",
-   "as_of": "2026-11-27",
+   "change": "-7.77%",
+   "as_of": "2026-11-30",
    "source": "Cboe VIX"
   },
   {
    "id": "F13",
    "group": "Volatility",
    "label": "VXN (Nasdaq-100 vol)",
-   "value": 33.34,
+   "value": 30.46,
    "unit": "index",
-   "change": "-13.47%",
-   "as_of": "2026-11-27",
+   "change": "-8.64%",
+   "as_of": "2026-11-30",
    "source": "Cboe VXN"
   },
   {
    "id": "F14",
    "group": "Volatility",
    "label": "VVIX (vol of VIX)",
-   "value": 107.84,
+   "value": 100.91,
    "unit": "index",
-   "change": "-6.53%",
-   "as_of": "2026-11-27",
+   "change": "-6.43%",
+   "as_of": "2026-11-30",
    "source": "Cboe VVIX"
   },
   {
    "id": "F15",
    "group": "Volatility",
    "label": "SKEW",
-   "value": 145.9,
+   "value": 148.46,
    "unit": "index",
-   "change": "+2.70%",
-   "as_of": "2026-11-27",
+   "change": "+1.75%",
+   "as_of": "2026-11-30",
    "source": "Cboe SKEW"
   },
   {
    "id": "F16",
    "group": "Volatility",
    "label": "VIX9D (9-day vol)",
-   "value": 24.1,
+   "value": 22.89,
    "unit": "index",
-   "change": "-18.61%",
-   "as_of": "2026-11-27",
+   "change": "-5.02%",
+   "as_of": "2026-11-30",
    "source": "Cboe VIX9D"
   },
   {
    "id": "F17",
    "group": "Volatility",
    "label": "COR1M (1-month implied correlation)",
-   "value": 19.96,
+   "value": 18.25,
    "unit": "index",
-   "change": "-21.57%",
-   "as_of": "2026-11-27",
+   "change": "-8.57%",
+   "as_of": "2026-11-30",
    "source": "Cboe COR1M"
   },
   {
@@ -433,7 +433,7 @@
    "id": "F32",
    "group": "Fed odds",
    "label": "Fed decision in Dec 2026?: Hike >25bps",
-   "value": 2.5,
+   "value": 3.5,
    "unit": "% implied",
    "change": null,
    "as_of": "2026-12-09T19:00:00Z",
@@ -453,7 +453,7 @@
    "id": "F34",
    "group": "Fed odds",
    "label": "Fed decision in Jan 2027?: Hike 25bps",
-   "value": 53.5,
+   "value": 54.5,
    "unit": "% implied",
    "change": null,
    "as_of": "2027-01-27T19:00:00Z",
@@ -463,7 +463,7 @@
    "id": "F35",
    "group": "Fed odds",
    "label": "Fed decision in Jan 2027?: Fed maintains rate",
-   "value": 40.5,
+   "value": 42.0,
    "unit": "% implied",
    "change": null,
    "as_of": "2027-01-27T19:00:00Z",
@@ -472,8 +472,8 @@
   {
    "id": "F36",
    "group": "Fed odds",
-   "label": "Fed decision in Jan 2027?: Cut >25bps",
-   "value": 4.0,
+   "label": "Fed decision in Jan 2027?: Cut 25bps",
+   "value": 2.5,
    "unit": "% implied",
    "change": null,
    "as_of": "2027-01-27T19:00:00Z",
@@ -482,8 +482,8 @@
   {
    "id": "F37",
    "group": "Fed odds",
-   "label": "Fed decision in Jan 2027?: Hike >25bps",
-   "value": 2.5,
+   "label": "Fed decision in Jan 2027?: Cut >25bps",
+   "value": 1.5,
    "unit": "% implied",
    "change": null,
    "as_of": "2027-01-27T19:00:00Z",
@@ -493,7 +493,7 @@
    "id": "F38",
    "group": "Fed odds",
    "label": "Fed decision in Mar 2027?: Hike 25bps",
-   "value": 51.5,
+   "value": 54.0,
    "unit": "% implied",
    "change": null,
    "as_of": "2027-03-17T18:00:00Z",
@@ -503,7 +503,7 @@
    "id": "F39",
    "group": "Fed odds",
    "label": "Fed decision in Mar 2027?: Fed maintains rate",
-   "value": 42.0,
+   "value": 41.0,
    "unit": "% implied",
    "change": null,
    "as_of": "2027-03-17T18:00:00Z",
@@ -513,7 +513,7 @@
    "id": "F40",
    "group": "Fed odds",
    "label": "Fed decision in Mar 2027?: Cut 25bps",
-   "value": 5.0,
+   "value": 4.5,
    "unit": "% implied",
    "change": null,
    "as_of": "2027-03-17T18:00:00Z",
@@ -533,7 +533,7 @@
    "id": "F42",
    "group": "Fed odds",
    "label": "Fed decisions (Sep\u2013Dec): Hike\u2013Pause\u2013Hike",
-   "value": 97.2,
+   "value": 97.6,
    "unit": "% implied",
    "change": null,
    "as_of": "2026-12-09",
@@ -543,7 +543,7 @@
    "id": "F43",
    "group": "Fed odds",
    "label": "Fed decisions (Sep\u2013Dec): Hike\u2013Pause\u2013Pause",
-   "value": 2.1,
+   "value": 1.6,
    "unit": "% implied",
    "change": null,
    "as_of": "2026-12-09",
@@ -553,7 +553,7 @@
    "id": "F44",
    "group": "Fed odds",
    "label": "Fed decisions (Sep\u2013Dec): Other",
-   "value": 0.5,
+   "value": 0.6,
    "unit": "% implied",
    "change": null,
    "as_of": "2026-12-09",
@@ -573,7 +573,7 @@
    "id": "F46",
    "group": "Fed odds",
    "label": "Fed Decision in December?: 25 bps increase",
-   "value": 95.9,
+   "value": 95.2,
    "unit": "% implied",
    "change": null,
    "as_of": "2026-12-10",
@@ -582,8 +582,8 @@
   {
    "id": "F47",
    "group": "Fed odds",
-   "label": "Fed Decision in December?: No change",
-   "value": 2.5,
+   "label": "Fed Decision in December?: 50+ bps increase",
+   "value": 2.6,
    "unit": "% implied",
    "change": null,
    "as_of": "2026-12-10",
@@ -592,8 +592,8 @@
   {
    "id": "F48",
    "group": "Fed odds",
-   "label": "Fed Decision in December?: 50+ bps increase",
-   "value": 1.6,
+   "label": "Fed Decision in December?: No change",
+   "value": 1.8,
    "unit": "% implied",
    "change": null,
    "as_of": "2026-12-10",
@@ -613,7 +613,7 @@
    "id": "F50",
    "group": "Fed odds",
    "label": "How many dissent at the December Fed meeting?: 0",
-   "value": 69.0,
+   "value": 73.5,
    "unit": "% implied",
    "change": null,
    "as_of": "2026-12-10",
@@ -623,7 +623,7 @@
    "id": "F51",
    "group": "Fed odds",
    "label": "How many dissent at the December Fed meeting?: 1",
-   "value": 14.3,
+   "value": 14.1,
    "unit": "% implied",
    "change": null,
    "as_of": "2026-12-10",
@@ -633,7 +633,7 @@
    "id": "F52",
    "group": "Fed odds",
    "label": "How many dissent at the December Fed meeting?: 2",
-   "value": 9.1,
+   "value": 6.6,
    "unit": "% implied",
    "change": null,
    "as_of": "2026-12-10",
@@ -643,7 +643,7 @@
    "id": "F53",
    "group": "Fed odds",
    "label": "How many dissent at the December Fed meeting?: 3",
-   "value": 4.8,
+   "value": 2.9,
    "unit": "% implied",
    "change": null,
    "as_of": "2026-12-10",
@@ -653,42 +653,34 @@
    "id": "F54",
    "group": "Leadership",
    "label": "Nasdaq-100 minus S&P 500, last session",
-   "value": -0.38,
+   "value": 0.62,
    "unit": "pct pts",
    "change": null,
-   "as_of": "2026-11-25",
+   "as_of": "2026-11-30",
    "source": "computed from FRED"
   },
   {
    "id": "F55",
    "group": "Leadership",
    "label": "Nasdaq-100 minus S&P 500, last 5 sessions",
-   "value": -2.02,
+   "value": 1.85,
    "unit": "pct pts",
    "change": null,
-   "as_of": "2026-11-25",
+   "as_of": "2026-11-30",
    "source": "computed from FRED"
   },
   {
    "id": "F56",
    "group": "Leadership",
    "label": "VXN minus VIX",
-   "value": 9.53,
+   "value": 8.5,
    "unit": "pts",
    "change": null,
-   "as_of": "2026-11-27",
+   "as_of": "2026-11-30",
    "source": "computed from Cboe/FRED"
   }
  ],
  "checks": [
-  {
-   "what": "10-year yield",
-   "date": "2026-11-23",
-   "a": "4.92% (Treasury)",
-   "b": "4.92% (FRED)",
-   "agree": true,
-   "note": "0.0 bp apart"
-  },
   {
    "what": "10-year yield",
    "date": "2026-11-24",
@@ -706,10 +698,10 @@
    "note": "0.0 bp apart"
   },
   {
-   "what": "2-year yield",
-   "date": "2026-11-23",
-   "a": "4.63% (Treasury)",
-   "b": "4.63% (FRED)",
+   "what": "10-year yield",
+   "date": "2026-11-27",
+   "a": "4.94% (Treasury)",
+   "b": "4.94% (FRED)",
    "agree": true,
    "note": "0.0 bp apart"
   },
@@ -730,12 +722,12 @@
    "note": "0.0 bp apart"
   },
   {
-   "what": "VIX close",
-   "date": "2026-11-24",
-   "a": "26.36 (Cboe)",
-   "b": "26.36 (FRED)",
+   "what": "2-year yield",
+   "date": "2026-11-27",
+   "a": "4.69% (Treasury)",
+   "b": "4.69% (FRED)",
    "agree": true,
-   "note": "0.00 apart"
+   "note": "0.0 bp apart"
   },
   {
    "what": "VIX close",
@@ -754,10 +746,10 @@
    "note": "0.00 apart"
   },
   {
-   "what": "VXN close",
-   "date": "2026-11-23",
-   "a": "36.31 (Cboe)",
-   "b": "36.31 (FRED)",
+   "what": "VIX close",
+   "date": "2026-11-27",
+   "a": "23.81 (Cboe)",
+   "b": "23.81 (FRED)",
    "agree": true,
    "note": "0.00 apart"
   },
@@ -776,25 +768,33 @@
    "b": "38.53 (FRED)",
    "agree": true,
    "note": "0.00 apart"
+  },
+  {
+   "what": "VXN close",
+   "date": "2026-11-27",
+   "a": "33.34 (Cboe)",
+   "b": "33.34 (FRED)",
+   "agree": true,
+   "note": "0.00 apart"
   }
  ],
  "rates": {
-  "vix_now": 23.81,
+  "vix_now": 21.96,
   "regime": "VIX 20 to 25",
   "since": "2000-01-03",
   "horizons": {
    "next_day": {
     "sessions": 1,
     "same_regime": {
-     "count": 1285,
+     "count": 1286,
      "p10": -2.63,
-     "p25": -1.07,
+     "p25": -1.06,
      "p50": 0.14,
-     "p75": 1.12,
+     "p75": 1.13,
      "p90": 2.17
     },
     "all": {
-     "count": 6765,
+     "count": 6766,
      "p10": -1.91,
      "p25": -0.7,
      "p50": 0.1,
@@ -813,7 +813,7 @@
      "p90": 4.6
     },
     "all": {
-     "count": 6761,
+     "count": 6762,
      "p10": -3.74,
      "p25": -1.46,
      "p50": 0.45,
@@ -832,9 +832,9 @@
      "p90": 8.57
     },
     "all": {
-     "count": 6745,
+     "count": 6746,
      "p10": -7.25,
-     "p25": -2.42,
+     "p25": -2.43,
      "p50": 1.49,
      "p75": 4.8,
      "p90": 7.65
@@ -843,10 +843,6 @@
   }
  },
  "ndx_recent": [
-  [
-   "2026-10-16",
-   29187.55
-  ],
   [
    "2026-10-19",
    29529.34
@@ -962,6 +958,10 @@
   [
    "2026-11-27",
    26726.39
+  ],
+  [
+   "2026-11-30",
+   27065.43
   ]
  ],
  "calendar": [
@@ -1020,19 +1020,26 @@
    "event": "Unemployment Insurance Weekly Claims Report",
    "source": "FRED release calendar",
    "time_note": "usual release time"
+  },
+  {
+   "when_vienna": "Tue 15 Dec 14:30",
+   "when_new_york": "Tue 15 Dec 08:30",
+   "event": "Producer Price Index",
+   "source": "BLS release schedule",
+   "time_note": ""
   }
  ],
  "consensus": [
   {
    "when_vienna": "Tue 01 Dec 16:00",
    "event": "ISM Manufacturing PMI",
-   "forecast": "55.2",
+   "forecast": "55.0",
    "previous": "55.5"
   },
   {
    "when_vienna": "Tue 01 Dec 16:00",
    "event": "JOLTS Job Openings",
-   "forecast": "7.49M",
+   "forecast": "7.44M",
    "previous": "7.52M"
   },
   {
@@ -1050,7 +1057,7 @@
   {
    "when_vienna": "Fri 04 Dec 14:30",
    "event": "Non-Farm Employment Change",
-   "forecast": "92K",
+   "forecast": "94K",
    "previous": "165K"
   },
   {
@@ -1062,7 +1069,7 @@
   {
    "when_vienna": "Fri 04 Dec 16:00",
    "event": "Prelim UoM Consumer Sentiment",
-   "forecast": "53.1",
+   "forecast": "53.4",
    "previous": "51.0"
   },
   {
@@ -1109,6 +1116,13 @@
  "edgar": [],
  "fed": [
   {
+   "time_vienna": "Mon 30 Nov 23:00",
+   "title": "Bowman, Supervision and Regulation",
+   "category": "Testimony",
+   "summary": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
+   "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm"
+  },
+  {
    "time_vienna": "Wed 25 Nov 21:00",
    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
    "category": "Banking and Consumer Regulatory Policy",
@@ -1153,7 +1167,7 @@
     },
     {
      "outcome": "Hike >25bps",
-     "prob_pct": 2.5
+     "prob_pct": 3.5
     },
     {
      "outcome": "Cut >25bps",
@@ -1172,22 +1186,22 @@
    "markets": [
     {
      "outcome": "Hike 25bps",
-     "prob_pct": 53.5
+     "prob_pct": 54.5
     },
     {
      "outcome": "Fed maintains rate",
-     "prob_pct": 40.5
-    },
-    {
-     "outcome": "Cut >25bps",
-     "prob_pct": 4.0
-    },
-    {
-     "outcome": "Hike >25bps",
-     "prob_pct": 2.5
+     "prob_pct": 42.0
     },
     {
      "outcome": "Cut 25bps",
+     "prob_pct": 2.5
+    },
+    {
+     "outcome": "Cut >25bps",
+     "prob_pct": 1.5
+    },
+    {
+     "outcome": "Hike >25bps",
      "prob_pct": 1.5
     }
    ]
@@ -1199,15 +1213,15 @@
    "markets": [
     {
      "outcome": "Hike 25bps",
-     "prob_pct": 51.5
+     "prob_pct": 54.0
     },
     {
      "outcome": "Fed maintains rate",
-     "prob_pct": 42.0
+     "prob_pct": 41.0
     },
     {
      "outcome": "Cut 25bps",
-     "prob_pct": 5.0
+     "prob_pct": 4.5
     },
     {
      "outcome": "Hike >25bps",
@@ -1215,7 +1229,7 @@
     },
     {
      "outcome": "Cut >25bps",
-     "prob_pct": 1.0
+     "prob_pct": 1.5
     }
    ]
   },
@@ -1226,15 +1240,15 @@
    "markets": [
     {
      "outcome": "Hike\u2013Pause\u2013Hike",
-     "prob_pct": 97.2
+     "prob_pct": 97.6
     },
     {
      "outcome": "Hike\u2013Pause\u2013Pause",
-     "prob_pct": 2.1
+     "prob_pct": 1.6
     },
     {
      "outcome": "Other",
-     "prob_pct": 0.5
+     "prob_pct": 0.6
     },
     {
      "outcome": "Hike\u2013Hike\u2013Hike",
@@ -1257,15 +1271,15 @@
    "markets": [
     {
      "outcome": "25 bps increase",
-     "prob_pct": 95.9
-    },
-    {
-     "outcome": "No change",
-     "prob_pct": 2.5
+     "prob_pct": 95.2
     },
     {
      "outcome": "50+ bps increase",
-     "prob_pct": 1.6
+     "prob_pct": 2.6
+    },
+    {
+     "outcome": "No change",
+     "prob_pct": 1.8
     },
     {
      "outcome": "50+ bps decrease",
@@ -1284,202 +1298,202 @@
    "markets": [
     {
      "outcome": "0",
-     "prob_pct": 69.0
+     "prob_pct": 73.5
     },
     {
      "outcome": "1",
-     "prob_pct": 14.3
+     "prob_pct": 14.1
     },
     {
      "outcome": "2",
-     "prob_pct": 9.1
+     "prob_pct": 6.6
     },
     {
      "outcome": "3",
-     "prob_pct": 4.8
+     "prob_pct": 2.9
     },
     {
      "outcome": "4+",
-     "prob_pct": 1.0
+     "prob_pct": 0.9
     }
    ]
   }
  ],
  "headlines": [
   {
-   "time_vienna": "Mon 30 Nov 14:27",
-   "query": "AI stocks Nvidia",
-   "headline": "Nvidia Has Fallen 40% Before. Here's What Happened in the Next 12 Months.",
-   "publisher": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOVktS3ZZWm9OejQ5dS1NRzRDMTNOSU83a0hXY3ZJa1ljYVo4M3JDODlPdHA3MkFkYURNSGxyRDhfSWxBTVNxZVFrcmtMbmNCSVdteDQ2QW1wRWZKZ0VPdkJBX0J6SDRLR0ROSFgxMGpnYk1aMmFkUE8yVXNCNnJWMGhKVU43TTBfOGdrY1R2eURFYThwZm1ieEVMNUQ0U3ppTW9ScEJn?oc=5"
+   "time_vienna": "Tue 01 Dec 14:09",
+   "query": "Nasdaq",
+   "headline": "BOK Financial expert explains NASDAQ\u2019s move to 23-hour trading",
+   "publisher": "News On 6",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMW56cUcwbXRwQTI3eFFFMi1nTTRrbG0wNmJuNzl4b0NqN2dKUlF4aHNPdUdCT1l3ajhkOUlHb3h5UkhQX05vUXJDRTBTa1NsVzFwRGZIYWtEeWE2X1lKMHRvTEZLUzlGNkRnS2lVcnJ6NE5SME9FbjZ5MlpnTDVzdWRuSEhYYjZGV1R1UmZrTQ?oc=5"
   },
   {
-   "time_vienna": "Mon 30 Nov 14:15",
+   "time_vienna": "Tue 01 Dec 14:04",
+   "query": "S&P 500 futures",
+   "headline": "Stock futures rise after the S&P 500 posts a 3.1% loss for November",
+   "publisher": "Quartz",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUktfMmc2anpJWmtqR2pkRW4yRWNWOEVFV0N4eFFDbGhDVmxucWZQNVhWb204bTFRRGlvYVp6OGZwNmFmNEhMcTJDMUVoNmlsZ04yRWhXTmZLY0p1aVBmNVlPYlEzLTNpbkkxRVZR?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:59",
    "query": "oil prices",
-   "headline": "Current price of oil as of Nov. 30, 2026",
+   "headline": "Oil prices edge up amid fresh attacks, surplus warnings",
+   "publisher": "Transport Topics",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0X0pBSklYNnVyckp0ckVadDB1WmRpSjVFMXJYSXdseVYxdnBxR2k0OEZBOEI3NzJqU1R4QjNBTS1qOVc3dndRQlhaa29DalBXbi11V0dLN1VnU3c2aUJpSVo0S3pfaG1WTWVr?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:56",
+   "query": "Nasdaq futures",
+   "headline": "Stocks Rise on Report Trump Floats US Nvidia Stake: Markets Wrap",
+   "publisher": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:56",
+   "query": "Treasury yields",
+   "headline": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+   "publisher": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:50",
+   "query": "AI stocks Nvidia",
+   "headline": "AI Stocks Start December Steadier After November\u2019s Selloff",
+   "publisher": "Finimize",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRFpSUVJ6UDJxaHc2eVBDbC1zc1l4TWN3eXpCRDhpaDVyQW9DV2xqeGJkMUtXb21PSFFTd1U4WENickVDa2pVZXQxV0FIUkN6QUM2QmYwTWRpQjNhcnhRNlhEZWE1OUJaV0FSakFPMkRRam9IUzRkLVZfdW1zT3RKRnhXbl8xOXo2S2xnemQ5UQ?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:50",
+   "query": "oil prices",
+   "headline": "Current price of oil as of Dec. 1, 2026",
    "publisher": "Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE93Q1RGVXhjNW5sMVo1YkdJT1ljVWNva0VYMkZjRmRlRDIwM01VV2c1ampnZjlyeHlkR3hBRXFiX2VQNGNKcTJPcjFRaVBPR0hnbDJabzZlVU14WVh3R3Bhckdn?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tVk9uSlZMWndYdGpVU1dFVmlGaG54b21BR19qcXI0T3hMXzlpQ1BsczB6OFFmaWNxMllYek9DSWFXYV9RRTBaaGpqRmxzbnFMMU8wNF9rVkRwaHhfZmFWLWFR?oc=5"
   },
   {
-   "time_vienna": "Mon 30 Nov 14:00",
-   "query": "Nasdaq",
-   "headline": "Nasdaq Brings Trajectory Trading to Europe to Help Institutional Investors Execute Large Orders More Efficiently",
-   "publisher": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xQ3loNXlDUEV2M2NUd2ZaTDFibDhlMnNaNHhhN0lGbThrRHR3cGhhVnh4YTc5bWVPV1NUSnpGTFpLTmRnOFN3b3RtbmlzMU5CMUd1UXRkcmRpaGRFN0g0M0hQZV8xLTdvMGY2YmRkbGswVmZIMGktbUxDQnlTZ0E?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 14:00",
-   "query": "Nasdaq",
-   "headline": "Texas Stock Exchange Sets IPO Rules to Challenge NYSE and Nasdaq",
-   "publisher": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcHRDcU1iUml3S3FwRzdXV2RheFJmdHNJSURGV1JXUkl4ZkdwYkNNXzFJR3dzaWF3emtNa2V3ZXdtNnhDNk1ENER2QXVCOXNnT1lpZUdEUXZUMlowVG1CTTlndXBySkRibGdscVFSTUxwVkRaN0JTd1BVbG9rdVp2Um5SM0Y0R3lYSWJPNVlXa0NOMXNCaUw1YVp5LUNYdlAteEtKdU9GNWVhSm54dVV6SHpyUjFhUQ?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 13:50",
-   "query": "Nasdaq futures",
-   "headline": "Global Stocks Rise as AI Trade Extends Comeback: Markets Wrap",
-   "publisher": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 13:39",
+   "time_vienna": "Tue 01 Dec 13:39",
    "query": "AI stocks Nvidia",
-   "headline": "AI Stocks Celebrate as ChatGPT Turns 4. The Party Could Get Messy.",
-   "publisher": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMF94MzFuRFB1S2FnZWdWUHBpaFJrMGRDTG5Ub00yWUV3WHgtOFBtb1NJZHJheTZlMWtHNkp1eEhFUTc4WF9RYzhPZ3ZHVU93bVI5TENhN29oR215aVdYTnpIRjMxa3Y5YXlqeG1BNTVlWFZhYm5oQjhDVXNXNm1XUw?oc=5"
+   "headline": "AI Stock Turbulence: How to Choose Tomorrow\u2019s Winners (and Avoid the Losers)",
+   "publisher": "The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUGNSSjAzU3ZTWHU4TV9qRUlVSXVyRElYUTB3NU5QeklSZkJfQlYwbE5scHBLTjAxMTlqR2ZxRDdnenpXZ2V3cFlxS3UyalZjYTB4RjlXSzZRcDc3U05ydXFqbXpZR3lfUm1oSHk1OERuR2ZlVFFOa000cmNkeHBSYzBFMXNkUjFjTWphWTA0bndhS1pyNG1mcGhrNm9WLVVZdlJFZ3RzOHVHeGFnamhqcGR2SExycDZFeGVSNzJGb2RkYTRoTlF3TVNjM05VVjlkZVBlaWtER0RnSmlUVkR6YzlIaDBpYVk0OGNTVjVB?oc=5"
   },
   {
-   "time_vienna": "Mon 30 Nov 13:32",
-   "query": "Treasury yields",
-   "headline": "The Fed Is About to Raise Rates Again. There\u2019s an $11 Trillion Problem That Comes With It",
-   "publisher": "24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYlhOR0gyeUFFZW5wRXRac29YOXZBMkZHOGdJWmF5UUJrQ0lYQWVnZGlzS2pTU3ZoY1pVVXNoVVpJRXJ3QVphMVVGY194RENGNHc2cTREc2ZjeVY2Slp6bzRkNGpnbkladjBuamRXZDk2OC15aFBkTkplQXpmVDFyTDgwRWZ2T2o3elpIRFY4VjRPN2FjZXl5ZEdpaXRROWc4bnZiMmlYZ1lPS0ZkbmJFSXNrUEJ0TUdDSWVrRDlmM2ZudjJIc0gwWVlR?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 13:30",
+   "time_vienna": "Tue 01 Dec 13:38",
    "query": "S&P 500 futures",
-   "headline": "S&P 500 Futures Rise in Premarket Trading; Dolby Laboratories, Applied Indl Techs Lead",
-   "publisher": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMTVKbzNVLUJOZGVCblNSVXhOZDdBdm5NbmlGREJuUkdOOHBXSWdkdUxEWW9lZEdqSUZobDFnWWdxdHBBZmdsM29EMzdUZTV4RE9Db3I2ZmNBeDIxcGJWUmZIUERmRW5KNkxIWWxDOE1HUnRtbW1rQXp5Ml8xMkppN3ItanYya3hxR0NzaEdGTFRyRFo5dFU3VVVxeDdIZ0lkc044SmhyTkZud1hNb1E5UDlHRWdCNWhCN2xDcmdELUVBQS0y?oc=5"
+   "headline": "US Futures Rally as Nvidia\u2019s Surge Ripples Across the AI Complex",
+   "publisher": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVhzaGdvRDJVdENKMXctUU5iVTBQenZYZWtidG95TUNNczdRYWc5S2xkUklKM2tWeWR0cERJbXlsMVR2YllnMlhOeXNJUzBWSFA1NEZvZjVWLVo0V1hoeXo5UUZ5ZkdjV2U5OE54VmdaQWlsNkQ5dlhlbG54bDI3WW5pSDlMaVNQODMxMHM1UUtZSGdfUHpURjZhRzR2a1NOZDJHOVhTNFZEXzh2WEJ4S3BtZGU2QQ?oc=5"
   },
   {
-   "time_vienna": "Mon 30 Nov 13:09",
-   "query": "Nasdaq futures",
-   "headline": "Nasdaq futures rise as Wall Street tries to build on last week\u2019s bounce",
-   "publisher": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ211OGVJTi1NUk9zZUs3VFY1bDU1N3ExNnNFUVNyU1d3MkpDUW8xUTdIemlOeXRWSmdUT2hpMmNkdzVrMFhVZWFreVcwdnIwNkxMN2VFQ1FGRlpDbktReWduZ2RENXBKNHdqQ0pnOFoyNHN1V2RsZUdzb2tDWTVnNFd6SXJUUGJfTWNhRHdTSVBNVG1kVHl0M2xGSzdtNG80c1FEYUY4QllHTjNNeEJtLW9WWQ?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 12:43",
-   "query": "AI stocks Nvidia",
-   "headline": "US Stock Futures Rise As AI Stocks Recover, Nvidia Shares Fall",
-   "publisher": "Forbes Middle East",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTGtER1NNb0c2OU8zYTcxSFc2SlpOQjNwUUpXa0pBMm1oNFI1S2ZDTUJhaDVXYjExMFJ6OHFWZTlrdUctMVMxbGVOXzQxVmNlOFpQVFlDdFludnJrUWFsQ1VOeXN6bm82QnpNY0V1Q2Q1ZTJIaUVkeS1NT3RqNzFCbEZWdUloQjVad3RVUU1vQXE5Um82QUwxaFJCWU5ybXBLLU1Dd3p1WDh4NExtT3ZjQ3N1eVVEYW1XdG9vRmJOMVFuYlkxVk43TGFGZWx4b2ZnUFVubmVLVnZnUQ?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 12:39",
-   "query": "Nasdaq",
-   "headline": "Is Pfizer Stock Outperforming the Nasdaq?",
-   "publisher": "Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaG4xTXhiUzZWMnlBOXJUMGpPRkdZR1ZqcU9WTnN2STZmWVViYjVLZlBvYlRLTzZWQW52QTZLdUh1V1UzS3ZnQS1XMjhGX0pNX1ZKRl8tYy02bjN5Zlc1Wk9CRG9XT2VjY292c0JucVRXLWtMYUp2OUhRS3lLVDlJcmRIT0xERWM2d3BsVg?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 12:32",
-   "query": "Nasdaq",
-   "headline": "Nasdaq Stock Market Sell-Off: 3 Companies With Enough Cash to Go Shopping",
-   "publisher": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdFBBSThRdURYNlhUX1RvTU9uSUplM3l3QURYSDB0NkhKb01RckdITllpWHVycjQxUGgtQ1ZKREFPNDdES0M5MFNGaFY3cF9TTEdoOXg3dUZZQ2l6LWtqbXRYd19USENHOXBtcG1xWFpMTzB3NnIxYnFtUXd2ejdBcDBMU2d6akFhSmt3U3E1YnU3TWxSZnJLZ3l4MGtSOFVUOUJqRE9mNFpWMnVYVklnTFY4cXg0Zw?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 12:32",
-   "query": "oil prices",
-   "headline": "Oil Prices Rise on Middle East Supply Risks but Head for Steep November Losses of Nearly 20%",
-   "publisher": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUXBjYTVLWXMyZjFudEt6R0cycnhQVExsV3RVdUwtd19YSzZoVGloUXdqc2pNYnJsbjlsdWFia0dLVkRvWmpaZnVsREJYelpRN29idEpLalBENFpuX3BvZFAwc0pBSmpNV0FrQ1NzWEt2NDEwMUZZNlJKTG5iZ2YxR2xtN3Racno3SjI2bllSeDUtQ0FNWGh5dEh6LUYzZVFOWklGNHhBMm9ya1RZS2stSkNYaFFNb0pjNU5DZnZ6MA?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 12:24",
-   "query": "Nasdaq",
-   "headline": "Nvidia-Backed CoreWeave, Nebius Face Nasdaq 100 Axe \u2014 Today, What About Strategy?",
-   "publisher": "Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQejRnMmdnUXd2VDF5Vk9xQ1lTb3NMMWJWanhnaTNSb252VFFEckFiQkhJVGVDVmNvNlpEU29BS2lRNFk3Qkxjc1RfVnpRLWpzQWlWbGFvcFE1SDdYZExfSlZEOU1mZHRKbmV5Szk3dmpaa0gtTWd1MXl6NldhM3VVRlJKeXNnZWoyWjJaaHhPUkNBcV8wdzA3V3hBTTlJWmhQUXY4MWtn?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 12:23",
-   "query": "Nasdaq futures",
-   "headline": "Nasdaq Futures Rally as Chip Stocks Extend Rebound; Jobs Data and Jensen Huang\u2019s Testimony in Focus",
-   "publisher": "Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcy0zelRfakJvSzBLZGtMbFlVTTBOeHctR2tJTjdqMmVZYnRKVThrTzZCb1loTzJpUHFOS0lPVmt0aXFnaTFGMmp1NklUN0JKa3ZHM2JMemxMemk0UXBVVzR4WmNqclpyTjhDbEozSmJTa3dPNktCa3NScGtqbVhWLVRWdW1OckFqS042SGx5ekJqVkNUcVhHaVhWZjVaWVVjZG56T3l3VWFaVHpqOXAtN3ZXcHFIdGprU2FOaWcxWElIOTJFWktYdWlZcHFQdGlhYW5zOWxQMVo?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 12:02",
+   "time_vienna": "Tue 01 Dec 13:30",
    "query": "S&P 500 futures",
-   "headline": "S&P500 Forecast: SPX falls as Anthropic drops post IPO",
+   "headline": "S&P 500 Futures Climb in Premarket Trading; Cerebras Systems, Vicor Lead",
+   "publisher": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSlB5b3JpVmd4S3pXeVh2em8zTzNCU1dGalVJMzd3b25xZU9ab2JRVXp0YV9scm51ZDk4eG5JWDJYTFVzQ3hqcE9zUGVKRmlnZ1JlLU1Yd3ByTGtacGZBS0VkN3puSDdsV2h4ZVV1M3VoMkIzVk5ISjVRdElhdVhhVWlBSUhhQnVMajJndDJ2YkdPWDM4bGNqQjFwMURoZWpFbGNXY0xOV1dfREx0WGxwT0Z3?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:27",
+   "query": "inflation CPI jobs report",
+   "headline": "investingLive European news wrap: RBA Bullock expects economic slowdown; Eurozone CPI eases",
+   "publisher": "investingLive",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcHdmYzJVWXRzVktYNlAyb2VMcUVDeTVqdEQxZzBEWUNNUmJOaUxGWldxaDU2MW5QS3lDdUlKYzdDTzRLS25Na2RwRXVuZnl0X1gwY1FFdHpON0dXTWFaejNvTlQ4MVU2QTlhX2RFM2lreDVVVzJSMkhSY21fcU5EV2VpMV90MmhVckR1cDdRR0ZFRHotUl91Q2U5YjdZMUFsS2VPRXR3czBJRGhmTF9FZ0VaUHROTWhySnpFYUZB?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:20",
+   "query": "Nasdaq",
+   "headline": "Nasdaq vs. S&P 500 in December Shows Tech Trailing the Broad Index",
    "publisher": "StoneX",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVk94U1hFbjNmMUNfOVRXUVR0YVQ3bUNVS29OTnA2U0c1aDNZV3pyVzdGaXdOR0xmT0ZpUmRaWjdHdFNla0psTlVhZGpOSG5lZk1fZ3hRV0pjNXZRSjZ3NTJzUEtBcG4wY3BpSFVocWFTZDkzcEQ2UTVsbWQzcmZ4ZEItR0RQbHNDcFJPNEZpb0p3c0I5dy15ZDVCZkpJUEV2QUVLek5n?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa1RlME14eS16S2tINGs2bVZRTWIzeUNiYmxPZnZzbHhEWVVDczgzaThGbkJ6blNnbGV1MHJseDNrVU9neVFwb0Z4TEZPTkluWTNmWlpkTjJyVmxrbDJ5UWZnY2prWE1wQl9WRmJBazdSNU1TejgtQmhGV0pXRlQxeUpNcUJrRTFkY3RfWTRDdk5NWkUwcFVTWDNXNmRCWEM2LTR3a3g1cHpSUQ?oc=5"
   },
   {
-   "time_vienna": "Mon 30 Nov 11:31",
-   "query": "Nasdaq futures",
-   "headline": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Tech Stocks Gain Ground \u2014 SNDK, TSLA, SPCX i",
-   "publisher": "Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb0ZwV0UwRzFCbzcydEZ6LU5FeFJKYVJ6MjNSRng4MHZPb3owUU1xeW1tdTBrdFRtVUE3bU1hVzRCRF94UUNCUjZCYjQwVkVfSmtwRDFhMWpJTjVvRER4blFrWEZRamFPSy1YR0NYclhYVl9CN3RIczd6LTF0dndaSmJzUHNyVWFvRkRfYzNjZy1jTDN5NVpBZS15TmowWFFaU0t5c1BhdGtSSnFicWc1alh4cTdIbldNZFZHakJ4amF2a2xNQ2tZemhxZWhjal9WTW9DSk56VEh6NDlGOFg1YVp5czkzd3dxckNDdGJmTUozX28?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 11:22",
+   "time_vienna": "Tue 01 Dec 13:09",
    "query": "AI stocks Nvidia",
-   "headline": "Stock Futures Rise As AI Shares Extend Recovery\u2014But Nvidia Dips Ahead Of CEO Congressional Testimony",
-   "publisher": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVHdSZlJwa09EenhVQVVXVmRuSk9UTnRGT25GMDlOT1Z6SzZMTThfTFJrd0NaN0VfdFF6b1lGOFJLdEI5bU5GamZDM3FMbVNockttU3ZKUllUWkt3aEZCa241RGQ5MEpacXl3aXdXSmpTbmtsZHZGbTFfdzR1aHZsS040Q3B4OWE5LUh5ektRVGI3bEFfMG9LaUpMem1ScWRocmFIelFYWDFTWWlmRnFCRkR5ZUNiMWZBaUhwZ2lhT3JLcG1HM3RqWFV0dW96c2xlb3pReFR6TVBPZFp3bWFkOF9DNlF0d1ZzU1E?oc=5"
+   "headline": "Anthropic, Nvidia, Bloom, Marvell, and More Stocks That Explain Today\u2019s Market",
+   "publisher": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBTFVqZHRjQUMyQV9ycnZxa0k2SVhFSGhESHRsRXB0OUpJMWFabmJFYUotNnIxTTRuZXUyeEU5ZzBPcFBDNF9WYXpXbEJsYXBycnZtWDJNSlZITVhDMFFDbGs2WnU?oc=5"
   },
   {
-   "time_vienna": "Mon 30 Nov 11:16",
-   "query": "Treasury yields",
-   "headline": "Treasury yields mixed on final November trading day as markets await jobs data",
-   "publisher": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxUG1KVlh2UkduSjB5X0oxX1BkeUVibXota292a2FDY1Q3aEYtM3RFQkxCRkVvcHNaWmNZNlM2aWp0ZzRxSHFianBiY1h4WlMwaXc5UnhtZUZ5T0l4U1RzdjNkWnRTNGNZUWNTcXRxd9IBdEFVX3lxTE0tXy13MV9RR1RzUTJQN1lwbUh4eWxKT3lWdW5FaGYzNVhMNEZPb0FFYnlxOHhpSTdXbGNXNVY3djVoNjUwbU1FNy1RUkFzY3NDTVhQeEk5X0dfVXgxaGppa2htX2xZZzc5MTAxQTItd0d1bHE1?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 11:16",
+   "time_vienna": "Tue 01 Dec 13:08",
    "query": "Fed interest rates",
-   "headline": "Core PCE at 3.3%: Is the December Fed Rate Hike Already Priced In?",
-   "publisher": "KuCoin",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUmVsbm1UUFZIN3JLT0c0U3ljcjlFclM5cGpiRzE3akZQSXBqVDdteHJFMjVUZl9mdmlKYThWZWxqM3pPQ0JGTk5TRHpBbnQzNGwxN01MbkxIZVJvenVJdG9VUmhDQkF1TUN0b1VhLTRwd3ltdXlTZ1l6bDJ0dl9JNW9WYWlTUzVFM3gwVTBFSU9TTmhUeUE?oc=5"
+   "headline": "Gold Futures Close Marginally Higher Despite US Interest Rate Hike Concerns",
+   "publisher": "BernamaBiz",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMODhObm85ZXRIRUkxWWpCZXdRUmoxLTJWaGFONWVnREVtX3laY3ZpZGh1cFRNcTBhd3FsVXdjN2c5R2ZObFRzUE9ZTEJuVXpYQnpGZkZZZDQyZw?oc=5"
   },
   {
-   "time_vienna": "Mon 30 Nov 11:00",
-   "query": "Nasdaq",
-   "headline": "U.S. Stocks Set to Extend Rally With Nvidia Conference in Focus",
-   "publisher": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVl6RnJ2VVVpRTJfdFlXQ3UwVDNlNnJUTVF4bFJXUFFkR0lLQjNobGVJc2RocWI4Rmh3eDlBOW5Nb3JmSmJPRVZfY0NQZ3J2VE5BeF9MdmNfVVd3Vmt5azRRV2F2UmpXc1MtNVRJZzhXQjI3Y2ZwTTJSUjVYX3hoRXJhRHFYUzNxQ3V0TlZSUGZmR2tLRnZZR3BoZkxjaU5YNnZhYm12WDRUQQ?oc=5"
-  },
-  {
-   "time_vienna": "Mon 30 Nov 10:42",
+   "time_vienna": "Tue 01 Dec 13:00",
    "query": "Treasury yields",
-   "headline": "Treasury, Eurozone Bond Yields Trade Mixed",
-   "publisher": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOby1pbWxYT3lPeVBsNGVsUFNBVFNxWURxZWxKOVduVEpPODdES1pDdkhxU1F4ZHdidlpEVnBfSC1pbk5TNTBDMnkzMTg3VTY0Q093S2JmYkpncFNhYURzbkZoWHdmdEhkcWktYi1HVFhkNVFUNEY3VEJiMm05SFRsLXNwRXdjQlhuV1lVaVlOWHRLTG5pdEpvOVQwWFhLQ0p1eVViakFIMm9xZlpx?oc=5"
+   "headline": "BlackRock Says Lofty Treasury Yields Should Limit Further Losses",
+   "publisher": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWmdkaEtpYWZxNGhzWmNXZEU5X0x6MW1CTnpFbUJuNHlLOVNHeUxZYmpYWXA5bEhsNUZLaV9OM0k5Vm93WHFIdXZBUUxHOE1JdUh2NVlMamZlZGxUTDVQdTRwZEtBUDZtazZPWXo0OVR2WmI2RXZ5NVl6QVFFZHkwcEJOV3lLUTVkeUtjUUdWeHlFSmdmdmlxNXRZTnFXSTk4YklLZHA3aGx0Z3ZhSTJpR2hlRk1KUQ?oc=5"
   },
   {
-   "time_vienna": "Mon 30 Nov 10:39",
-   "query": "S&P 500 futures",
-   "headline": "US Futures Rise as Tech-Led Rally Carries Into New Week",
-   "publisher": "kaohoon international",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmazBoNUh4S3BUelZKX0xOdmktTXRiS0JHaUtzTnVjRldXUlc2UjV2S2hHU3pJM1d2SmhmNTN3TDVnTVFQa2d4T0pTM1VfOTV2LVVYdm5XWER3Y0RTTGQtaw?oc=5"
+   "time_vienna": "Tue 01 Dec 12:06",
+   "query": "inflation CPI jobs report",
+   "headline": "AUD/USD: Bullish Signals Emerge Ahead of Inflation Showdown",
+   "publisher": "FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1JNWGF0djlraUZpTTZCeVBOVXBvaVhFamRDTjFRQmpNMHJVdXVOTjM3U2FMOGJMMWlvTGZQejBlMjMzc21DWWxJeXk2QzAwUF9RM21YQUM5QnVET3NIenZ1VElOalVOdTJ5R3Itc1lqOTBWQ1hmclZWd0gyRlRpZm9IMDcyNE1kZTZnWmhkWk5sUFJvODVLS19ZYktTSnB1eE0wdml3TEQ?oc=5"
   },
   {
-   "time_vienna": "Mon 30 Nov 10:34",
+   "time_vienna": "Tue 01 Dec 11:52",
    "query": "AI stocks Nvidia",
-   "headline": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
-   "publisher": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVjlPWm1xUzZ2R0E0X0VHNE9wX29WT2tQdGszeERpZ2NPUERoeEN4TEcxak1yZEpPQnllVFp1QlJ5SU5PVlNqTkFMRGlxVE9EYVFyYU5lRnJQVExFd09lZUtjUzdudkhrQTUwZGUwTEFWREFqeG1SNDVkYmxKZktKNVBVTHVzMkMtMi1RZXNvdzZRemVyU19uVTJ6czIyR0pnNXNjaG5meFpHZml5TzlBMFhSVjllWm8zY2ZwSHJrQ2RBeGJ5eUkyU19INGlMdUdyanlOT0REQjFheUZvUy14LV9Fbw?oc=5"
+   "headline": "NVDA Stock Surges 3% as Nvidia Teams Up With SpaceX to Bring AI Supercomputers to Space",
+   "publisher": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM1BEM25aRWJRYkFwMmlfb1dPNGVMMGl1NmdIMk03SklpUlRHdFgxZ2Etdy1hVnpncTJ4dkRMMFA5Yndvd2FybW5WajJRZDBld3lzUE5KQ1JiNzNSOXVfcXBrSFFVVEhnZF9nZlZaTTJnT2tHUjBjTGJqbWhXYVBRVnowanpCRDJXc0FiMFU3eVlONzNUWkVROGRUcFdrcHhva1dvVjJfV284eU52MTJ3THJlSnVlNHV6OFR3a011UnYxa2Y0czE0VUsyVmQyXzQ3X3RiUFJn?oc=5"
   },
   {
-   "time_vienna": "Mon 30 Nov 10:24",
-   "query": "oil prices",
-   "headline": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-   "publisher": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed0lSVFh4Q21ZQ2xQVW5KWkdYcGVPaFNCSkdySWRHZk04SGNJY1V2VFhOMjh3LXVZREJmQjNZRVh4ZnZDd0w1OEpnUVkwUnNMaG8yS082THpWSjZEcm00Mk5WU3lDaUV0YUxhVlVZZVZHY0Q4aWk0M3d0Y9IBgAFBVV95cUxNYnFuOUJRYmQ0SWYyc0NydlN6S0NsUGt1ZmVoNUdOc2FtQzRzSWFfYjM1SDc2cTk2U2tFUC0yYi1HTm5IUnB3YWoyUDlzdGNfVGZnWGJIRXRUUW9RM1hJdkxza3M4bEdESnlGdzM5eS01anJRVWdqMWROZTdIUU9TZA?oc=5"
+   "time_vienna": "Tue 01 Dec 11:33",
+   "query": "Nasdaq",
+   "headline": "Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings",
+   "publisher": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOVZId3A1ejVYcW11VEJNaFBlNk9PWlU3TVlfYk85S2oySnBKWDVZb2pSQm4wMXlzNUpIaHoxTFNIdmZlck5sdkVTMF9BUHdRSFhESWtldDVOTUlNelI5NktSVVNBZnhlVmo1V2Ric192eFpKZC1Cem84WWRSTVU3cDhmeUJsQjJwUjdieVg1RTgtVHZsSXlFeGVKOGdPR2NSQXJIbGJzOEVHVmpia2V6V0g3NnRCX0twSkR4VHRPNktTcU5JXy1kaHc1N3JfWHJ1RGtzRnBIZVRrQ2FGcFFVSEs3S09XNm5XYUp6bE5zamFNb3gzZVVmbjlkTEZNWUFkTmZSeS1mVVVYMHVOU0xqajlaOF8?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:26",
+   "query": "Treasury yields",
+   "headline": "Gold Trades Mixed as Rising Treasury Yields and Federal Reserve Rate Expectations Limit Recovery",
+   "publisher": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVluNllpRHlOdGlTUHZLYlNscDA1djliNTl6d1FwbUhDN1RvcWhzRVkzYnZhOEdnZmJyMVpZLXNnbFh4VlpCTDE4eVM5WUpSaTl6Tmc0X3VneU13d01ETWVQYWJTNlVpTV9fVVI2bUJfM2xsemt0VjRFUldkRVQ1eXhKWUtIV1FQMVE?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:13",
+   "query": "Treasury yields",
+   "headline": "Treasury Yields Snapshot: November 27, 2026",
+   "publisher": "Advisor Perspectives",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3EzRnBqMFBIT3VaaWNEWEVrVk4wY3F5TTQxQ1FmVHBjM0F4VWJ3ZWtfUDkzQUhkNVFxc0t4UDJTYURBcExNZjIxaVJCRC0wTDZMNnlFTnNmU2dFblZJZFFmX1FnZzhKdjdjaXZiYlJVVGZJZngtRzRKQ3RjTmM3eExpcWFodFl3UURMcFdER3BiN2xiblIyMUNMRzBlcTZxT1V1X0pR?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:06",
+   "query": "Nasdaq futures",
+   "headline": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
+   "publisher": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2M0eTNiWjc2eFRlLUdBeXlVQzVkOWxucU5CY3Q2a204V0h1ZlhpdFZERVFqdEVOSEpSeElKQ0hYNFQ3NUZXdkt0MUZzYmlRUF9QZUpwV0RlcG1xM09tZ3BJQXV4X2wtazB3WWxBZ3ctWU93Ul9aYnV2bHhGUlVSLXZiMGFSdmVlZERBZUI0YXpPWUZod1dyUU54WVktTlN1Sm9PQnVQVDdsQjY1VkE?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:06",
+   "query": "inflation CPI jobs report",
+   "headline": "Bitcoin Enters December 2026 at a Crossroads: Fed Policy, Reserve Legislation, and Market Catalysts to Watch",
+   "publisher": "SoSoValue",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tRkRxUG5qSVhFeU1qUWtTdktPZV8zbFZzRzFWUy1UZ2llS2VKRkdCeXdoTGtRcjZDTmtEVUQ2ejhpdXp6WnFkaTljSE5PaXlpbGdSOWIxOGRkZnc0NmdaMHRiTnhBRGVY?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:00",
+   "query": "inflation CPI jobs report",
+   "headline": "Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected",
+   "publisher": "investingLive",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm5NTWNTUENvTTdBcEs0aWFvV0lrV2QzeU5pOUpnQmYyaU9PNXVwYUtoN1k1REY4TXN2OXBnVFh1Q1RTWExvRjVTU3hJeWlUOUhmUVNNMVB3emU1QzZYSlRFcHlOMVJsQ0FPZnFRdVIzc2xpTXZCVXkwc21tc1lieVVkZ2ZycF9xbVNSM2VGQUl3MHc?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:00",
+   "query": "Fed interest rates",
+   "headline": "The Fed Shouldn't Raise Interest Rates? Get a Grip",
+   "publisher": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMnpTZFpJSmFoWk83MU43anRTbU1uVDZMVVRQSnVueFNjZ3hKbHlaOWJLSjdnZ1RkMVVRUDZldmhVMnQ1TGR2TTdzT3JfREVucmkxeWU0eVVKc29LMUE0M2VoT09ZVnExSUlhQWVKX2JKbmp6SXpkNUlUUjdiNThhdEs2dTlDckp4MmR6SEtPelI1YzhDeXhGZkNYWVJlYjNMY2JpZ3g5WHlHZWwzSHAxVWF5ZkREQlZiLWxabA?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 10:55",
+   "query": "Fed interest rates",
+   "headline": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery",
+   "publisher": "Beinsure",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM1hYVDJUd1dOdVo5NFE2WUxtRkJvb1U2NXQwOGhQZ3o1VFNaT3hJb3RhcmVRSVVCY1ZwQzk5YXFhdXFYME5OU2hCZmVvQ0NVbm56c3VPX2ZCbjFhQ1dJMkRqdF9LdEtUa0xhOFpibE50LVFpRkRHdWRhemNVQll5Q0lZWEctdw?oc=5"
   }
  ],
  "gdelt": null,

@@ -1,0 +1,1897 @@
+{
+ "generated_utc": "2026-12-01T13:31:48.218081+00:00",
+ "warnings": [
+  "GDELT global news unavailable: HTTP Error 429: Too Many Requests"
+ ],
+ "status": {
+  "cboe": {
+   "name": "Cboe Insights",
+   "ok": true,
+   "detail": "RSS 25 items; 3/3 pages; 2 new posts; newest Daily Take: Good Riddance November! Bring on a Fresh Start; newest Digest: Week of 11/30/2026: VIX\u00ae Falls, but the Options Market Isn't",
+   "latest": {
+    "todaysmarkettake": [
+     "good-riddance-november-bring-on-a-fresh-start",
+     "call-it-wall-streets-turkey-of-a-trading-day"
+    ],
+    "macro_volatility_digest": [
+     "week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound",
+     "week-of-11-23-2026-vix-jumps-to-1-year-high-but-no-panic-as-ai-trade-unwinds"
+    ]
+   }
+  },
+  "fred": {
+   "name": "FRED",
+   "ok": true,
+   "detail": "12/12 daily series, 2 monthly"
+  },
+  "treasury": {
+   "name": "US Treasury yield curve",
+   "ok": true,
+   "detail": "latest 2026-11-30"
+  },
+  "bls": {
+   "name": "BLS inflation and jobs",
+   "ok": true,
+   "detail": "6 series, latest month 2026-10"
+  },
+  "calendar": {
+   "name": "Official release calendars",
+   "ok": true,
+   "detail": "9 events next 14 days (BLS ok, FRED releases ok, FOMC ok)"
+  },
+  "consensus": {
+   "name": "Consensus calendar (unofficial)",
+   "ok": true,
+   "detail": "8 USD events with forecasts"
+  },
+  "earnings": {
+   "name": "Earnings dates (Alpha Vantage)",
+   "ok": true,
+   "detail": "4 reports from the 20 largest Nasdaq names in 45 days"
+  },
+  "kalshi_macro": {
+   "name": "Kalshi CPI, PCE and payrolls markets",
+   "ok": true,
+   "detail": "4 series"
+  },
+  "cot": {
+   "name": "CFTC positioning in Nasdaq-100 futures",
+   "ok": true,
+   "detail": "week of 2026-11-24"
+  },
+  "auctions": {
+   "name": "Treasury note and bond auctions",
+   "ok": true,
+   "detail": "3 results, 2 upcoming"
+  },
+  "gdpnow": {
+   "name": "Atlanta Fed GDPNow",
+   "ok": true,
+   "detail": "2.9% for the quarter starting 2026-10-01"
+  },
+  "eia": {
+   "name": "EIA weekly oil and gas inventories",
+   "ok": true,
+   "detail": "6 series, week of 2026-11-20"
+  },
+  "edgar": {
+   "name": "SEC EDGAR 8-K filings",
+   "ok": true,
+   "detail": "0 8-Ks in 4 days from 10 companies"
+  },
+  "odds": {
+   "name": "Fed odds (Kalshi, Polymarket)",
+   "ok": true,
+   "detail": "Kalshi, Polymarket, 6 events"
+  },
+  "gdelt": {
+   "name": "GDELT global news",
+   "ok": false,
+   "detail": "HTTP Error 429: Too Many Requests"
+  },
+  "headlines": {
+   "name": "Google News headlines",
+   "ok": true,
+   "detail": "8/8 searches, 25 headlines since the Mon 30 Nov close"
+  },
+  "fed": {
+   "name": "Federal Reserve releases",
+   "ok": true,
+   "detail": "5 items in 7 days"
+  },
+  "cboe_idx": {
+   "name": "Cboe index history",
+   "ok": true,
+   "detail": "VIX, VXN, VVIX, SKEW, VIX9D, COR1M"
+  },
+  "history": {
+   "name": "Price history for grading and base rates",
+   "ok": true,
+   "detail": "6769 Nasdaq-100 closes since 2000-01-03"
+  }
+ },
+ "fred": {
+  "NASDAQ100": {
+   "description": "Nasdaq-100 index close",
+   "unit": "index",
+   "observations": [
+    {
+     "date": "2026-11-16",
+     "value": 27197.15
+    },
+    {
+     "date": "2026-11-17",
+     "value": 27001.78,
+     "chg_pct": -0.72
+    },
+    {
+     "date": "2026-11-18",
+     "value": 27116.26,
+     "chg_pct": 0.42
+    },
+    {
+     "date": "2026-11-19",
+     "value": 26517.05,
+     "chg_pct": -2.21
+    },
+    {
+     "date": "2026-11-20",
+     "value": 25028.98,
+     "chg_pct": -5.61
+    },
+    {
+     "date": "2026-11-23",
+     "value": 26746.1,
+     "chg_pct": 6.86
+    },
+    {
+     "date": "2026-11-24",
+     "value": 26214.17,
+     "chg_pct": -1.99
+    },
+    {
+     "date": "2026-11-25",
+     "value": 26046.9,
+     "chg_pct": -0.64
+    },
+    {
+     "date": "2026-11-27",
+     "value": 26726.39,
+     "chg_pct": 2.61
+    },
+    {
+     "date": "2026-11-30",
+     "value": 27065.43,
+     "chg_pct": 1.27
+    }
+   ]
+  },
+  "SP500": {
+   "description": "S&P 500 index close",
+   "unit": "index",
+   "observations": [
+    {
+     "date": "2026-11-16",
+     "value": 7416.59
+    },
+    {
+     "date": "2026-11-17",
+     "value": 7340.53,
+     "chg_pct": -1.03
+    },
+    {
+     "date": "2026-11-18",
+     "value": 7323.63,
+     "chg_pct": -0.23
+    },
+    {
+     "date": "2026-11-19",
+     "value": 7175.83,
+     "chg_pct": -2.02
+    },
+    {
+     "date": "2026-11-20",
+     "value": 6910.39,
+     "chg_pct": -3.7
+    },
+    {
+     "date": "2026-11-23",
+     "value": 7237.17,
+     "chg_pct": 4.73
+    },
+    {
+     "date": "2026-11-24",
+     "value": 7201.09,
+     "chg_pct": -0.5
+    },
+    {
+     "date": "2026-11-25",
+     "value": 7182.78,
+     "chg_pct": -0.25
+    },
+    {
+     "date": "2026-11-27",
+     "value": 7297.49,
+     "chg_pct": 1.6
+    },
+    {
+     "date": "2026-11-30",
+     "value": 7344.73,
+     "chg_pct": 0.65
+    }
+   ]
+  },
+  "VIXCLS": {
+   "description": "VIX close",
+   "unit": "index",
+   "observations": [
+    {
+     "date": "2026-11-16",
+     "value": 22.91
+    },
+    {
+     "date": "2026-11-17",
+     "value": 25.46,
+     "chg_pct": 11.13
+    },
+    {
+     "date": "2026-11-18",
+     "value": 24.56,
+     "chg_pct": -3.53
+    },
+    {
+     "date": "2026-11-19",
+     "value": 28.44,
+     "chg_pct": 15.8
+    },
+    {
+     "date": "2026-11-20",
+     "value": 35.89,
+     "chg_pct": 26.2
+    },
+    {
+     "date": "2026-11-23",
+     "value": 26.62,
+     "chg_pct": -25.83
+    },
+    {
+     "date": "2026-11-24",
+     "value": 26.36,
+     "chg_pct": -0.98
+    },
+    {
+     "date": "2026-11-25",
+     "value": 28.29,
+     "chg_pct": 7.32
+    },
+    {
+     "date": "2026-11-26",
+     "value": 26.8,
+     "chg_pct": -5.27
+    },
+    {
+     "date": "2026-11-27",
+     "value": 23.81,
+     "chg_pct": -11.16
+    }
+   ]
+  },
+  "VXNCLS": {
+   "description": "VXN (Nasdaq-100 volatility) close",
+   "unit": "index",
+   "observations": [
+    {
+     "date": "2026-11-13",
+     "value": 29.38
+    },
+    {
+     "date": "2026-11-16",
+     "value": 32.9,
+     "chg_pct": 11.98
+    },
+    {
+     "date": "2026-11-17",
+     "value": 34.44,
+     "chg_pct": 4.68
+    },
+    {
+     "date": "2026-11-18",
+     "value": 33.12,
+     "chg_pct": -3.83
+    },
+    {
+     "date": "2026-11-19",
+     "value": 36.48,
+     "chg_pct": 10.14
+    },
+    {
+     "date": "2026-11-20",
+     "value": 45.25,
+     "chg_pct": 24.04
+    },
+    {
+     "date": "2026-11-23",
+     "value": 36.31,
+     "chg_pct": -19.76
+    },
+    {
+     "date": "2026-11-24",
+     "value": 36.42,
+     "chg_pct": 0.3
+    },
+    {
+     "date": "2026-11-25",
+     "value": 38.53,
+     "chg_pct": 5.79
+    },
+    {
+     "date": "2026-11-27",
+     "value": 33.34,
+     "chg_pct": -13.47
+    }
+   ]
+  },
+  "DGS10": {
+   "description": "10-year Treasury yield",
+   "unit": "%",
+   "observations": [
+    {
+     "date": "2026-11-13",
+     "value": 5.15
+    },
+    {
+     "date": "2026-11-16",
+     "value": 5.12,
+     "chg_bp": -3.0
+    },
+    {
+     "date": "2026-11-17",
+     "value": 5.1,
+     "chg_bp": -2.0
+    },
+    {
+     "date": "2026-11-18",
+     "value": 5.07,
+     "chg_bp": -3.0
+    },
+    {
+     "date": "2026-11-19",
+     "value": 5.04,
+     "chg_bp": -3.0
+    },
+    {
+     "date": "2026-11-20",
+     "value": 4.92,
+     "chg_bp": -12.0
+    },
+    {
+     "date": "2026-11-23",
+     "value": 4.92,
+     "chg_bp": 0.0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 4.91,
+     "chg_bp": -1.0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 4.85,
+     "chg_bp": -6.0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 4.94,
+     "chg_bp": 9.0
+    }
+   ]
+  },
+  "DGS2": {
+   "description": "2-year Treasury yield",
+   "unit": "%",
+   "observations": [
+    {
+     "date": "2026-11-13",
+     "value": 4.88
+    },
+    {
+     "date": "2026-11-16",
+     "value": 4.83,
+     "chg_bp": -5.0
+    },
+    {
+     "date": "2026-11-17",
+     "value": 4.8,
+     "chg_bp": -3.0
+    },
+    {
+     "date": "2026-11-18",
+     "value": 4.8,
+     "chg_bp": 0.0
+    },
+    {
+     "date": "2026-11-19",
+     "value": 4.76,
+     "chg_bp": -4.0
+    },
+    {
+     "date": "2026-11-20",
+     "value": 4.63,
+     "chg_bp": -13.0
+    },
+    {
+     "date": "2026-11-23",
+     "value": 4.63,
+     "chg_bp": 0.0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 4.63,
+     "chg_bp": 0.0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 4.61,
+     "chg_bp": -2.0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 4.69,
+     "chg_bp": 8.0
+    }
+   ]
+  },
+  "T10Y2Y": {
+   "description": "10y minus 2y spread",
+   "unit": "pct pts",
+   "observations": [
+    {
+     "date": "2026-11-16",
+     "value": 0.29
+    },
+    {
+     "date": "2026-11-17",
+     "value": 0.3,
+     "chg_bp": 1.0
+    },
+    {
+     "date": "2026-11-18",
+     "value": 0.27,
+     "chg_bp": -3.0
+    },
+    {
+     "date": "2026-11-19",
+     "value": 0.28,
+     "chg_bp": 1.0
+    },
+    {
+     "date": "2026-11-20",
+     "value": 0.29,
+     "chg_bp": 1.0
+    },
+    {
+     "date": "2026-11-23",
+     "value": 0.29,
+     "chg_bp": 0.0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 0.28,
+     "chg_bp": -1.0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 0.24,
+     "chg_bp": -4.0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 0.25,
+     "chg_bp": 1.0
+    },
+    {
+     "date": "2026-11-30",
+     "value": 0.19,
+     "chg_bp": -6.0
+    }
+   ]
+  },
+  "DFII10": {
+   "description": "10-year real yield (TIPS)",
+   "unit": "%",
+   "observations": [
+    {
+     "date": "2026-11-13",
+     "value": 2.91
+    },
+    {
+     "date": "2026-11-16",
+     "value": 2.92,
+     "chg_bp": 1.0
+    },
+    {
+     "date": "2026-11-17",
+     "value": 2.89,
+     "chg_bp": -3.0
+    },
+    {
+     "date": "2026-11-18",
+     "value": 2.88,
+     "chg_bp": -1.0
+    },
+    {
+     "date": "2026-11-19",
+     "value": 2.88,
+     "chg_bp": 0.0
+    },
+    {
+     "date": "2026-11-20",
+     "value": 2.77,
+     "chg_bp": -11.0
+    },
+    {
+     "date": "2026-11-23",
+     "value": 2.79,
+     "chg_bp": 2.0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 2.79,
+     "chg_bp": 0.0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 2.73,
+     "chg_bp": -6.0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 2.79,
+     "chg_bp": 6.0
+    }
+   ]
+  },
+  "T10YIE": {
+   "description": "10-year breakeven inflation",
+   "unit": "%",
+   "observations": [
+    {
+     "date": "2026-11-16",
+     "value": 2.2
+    },
+    {
+     "date": "2026-11-17",
+     "value": 2.21,
+     "chg_bp": 1.0
+    },
+    {
+     "date": "2026-11-18",
+     "value": 2.19,
+     "chg_bp": -2.0
+    },
+    {
+     "date": "2026-11-19",
+     "value": 2.16,
+     "chg_bp": -3.0
+    },
+    {
+     "date": "2026-11-20",
+     "value": 2.15,
+     "chg_bp": -1.0
+    },
+    {
+     "date": "2026-11-23",
+     "value": 2.13,
+     "chg_bp": -2.0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 2.12,
+     "chg_bp": -1.0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 2.12,
+     "chg_bp": 0.0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 2.15,
+     "chg_bp": 3.0
+    },
+    {
+     "date": "2026-11-30",
+     "value": 2.15,
+     "chg_bp": 0.0
+    }
+   ]
+  },
+  "BAMLH0A0HYM2": {
+   "description": "High-yield credit spread (OAS)",
+   "unit": "pct pts",
+   "observations": [
+    {
+     "date": "2026-11-16",
+     "value": 3.34
+    },
+    {
+     "date": "2026-11-17",
+     "value": 3.43,
+     "chg_bp": 9.0
+    },
+    {
+     "date": "2026-11-18",
+     "value": 3.47,
+     "chg_bp": 4.0
+    },
+    {
+     "date": "2026-11-19",
+     "value": 3.52,
+     "chg_bp": 5.0
+    },
+    {
+     "date": "2026-11-20",
+     "value": 3.76,
+     "chg_bp": 24.0
+    },
+    {
+     "date": "2026-11-23",
+     "value": 3.63,
+     "chg_bp": -13.0
+    },
+    {
+     "date": "2026-11-24",
+     "value": 3.72,
+     "chg_bp": 9.0
+    },
+    {
+     "date": "2026-11-25",
+     "value": 3.77,
+     "chg_bp": 5.0
+    },
+    {
+     "date": "2026-11-26",
+     "value": 3.77,
+     "chg_bp": 0.0
+    },
+    {
+     "date": "2026-11-27",
+     "value": 3.68,
+     "chg_bp": -9.0
+    }
+   ]
+  },
+  "DCOILWTICO": {
+   "description": "WTI crude oil",
+   "unit": "$/bbl",
+   "observations": [
+    {
+     "date": "2026-11-11",
+     "value": 89.62
+    },
+    {
+     "date": "2026-11-12",
+     "value": 92.3,
+     "chg_pct": 2.99
+    },
+    {
+     "date": "2026-11-13",
+     "value": 91.96,
+     "chg_pct": -0.37
+    },
+    {
+     "date": "2026-11-16",
+     "value": 89.24,
+     "chg_pct": -2.96
+    },
+    {
+     "date": "2026-11-17",
+     "value": 89.53,
+     "chg_pct": 0.32
+    },
+    {
+     "date": "2026-11-18",
+     "value": 86.81,
+     "chg_pct": -3.04
+    },
+    {
+     "date": "2026-11-19",
+     "value": 86.78,
+     "chg_pct": -0.03
+    },
+    {
+     "date": "2026-11-20",
+     "value": 87.59,
+     "chg_pct": 0.93
+    },
+    {
+     "date": "2026-11-23",
+     "value": 81.42,
+     "chg_pct": -7.04
+    },
+    {
+     "date": "2026-11-24",
+     "value": 82.24,
+     "chg_pct": 1.01
+    }
+   ]
+  },
+  "DCOILBRENTEU": {
+   "description": "Brent crude oil",
+   "unit": "$/bbl",
+   "observations": [
+    {
+     "date": "2026-11-11",
+     "value": 92.14
+    },
+    {
+     "date": "2026-11-12",
+     "value": 95.42,
+     "chg_pct": 3.56
+    },
+    {
+     "date": "2026-11-13",
+     "value": 95.17,
+     "chg_pct": -0.26
+    },
+    {
+     "date": "2026-11-16",
+     "value": 92.9,
+     "chg_pct": -2.39
+    },
+    {
+     "date": "2026-11-17",
+     "value": 92.94,
+     "chg_pct": 0.04
+    },
+    {
+     "date": "2026-11-18",
+     "value": 92.88,
+     "chg_pct": -0.06
+    },
+    {
+     "date": "2026-11-19",
+     "value": 95.17,
+     "chg_pct": 2.47
+    },
+    {
+     "date": "2026-11-20",
+     "value": 92.76,
+     "chg_pct": -2.53
+    },
+    {
+     "date": "2026-11-23",
+     "value": 91.2,
+     "chg_pct": -1.68
+    },
+    {
+     "date": "2026-11-24",
+     "value": 91.8,
+     "chg_pct": 0.66
+    }
+   ]
+  }
+ },
+ "fred_monthly": {
+  "PCEPI": {
+   "description": "PCE price index",
+   "label": "PCE inflation",
+   "month": "2026-10",
+   "mom_pct": 0.32,
+   "yoy_pct": 3.84
+  },
+  "PCEPILFE": {
+   "description": "Core PCE price index (ex food and energy)",
+   "label": "Core PCE inflation",
+   "month": "2026-10",
+   "mom_pct": 0.29,
+   "yoy_pct": 3.26
+  }
+ },
+ "treasury": [
+  {
+   "date": "2026-11-20",
+   "3 Mo": 4.32,
+   "2 Yr": 4.63,
+   "5 Yr": 4.71,
+   "10 Yr": 4.92,
+   "30 Yr": 5.31
+  },
+  {
+   "date": "2026-11-23",
+   "3 Mo": 4.37,
+   "3 Mo chg_bp": 5.0,
+   "2 Yr": 4.63,
+   "2 Yr chg_bp": 0.0,
+   "5 Yr": 4.74,
+   "5 Yr chg_bp": 3.0,
+   "10 Yr": 4.92,
+   "10 Yr chg_bp": 0.0,
+   "30 Yr": 5.29,
+   "30 Yr chg_bp": -2.0
+  },
+  {
+   "date": "2026-11-24",
+   "3 Mo": 4.36,
+   "3 Mo chg_bp": -1.0,
+   "2 Yr": 4.63,
+   "2 Yr chg_bp": 0.0,
+   "5 Yr": 4.69,
+   "5 Yr chg_bp": -5.0,
+   "10 Yr": 4.91,
+   "10 Yr chg_bp": -1.0,
+   "30 Yr": 5.3,
+   "30 Yr chg_bp": 1.0
+  },
+  {
+   "date": "2026-11-25",
+   "3 Mo": 4.34,
+   "3 Mo chg_bp": -2.0,
+   "2 Yr": 4.61,
+   "2 Yr chg_bp": -2.0,
+   "5 Yr": 4.65,
+   "5 Yr chg_bp": -4.0,
+   "10 Yr": 4.85,
+   "10 Yr chg_bp": -6.0,
+   "30 Yr": 5.24,
+   "30 Yr chg_bp": -6.0
+  },
+  {
+   "date": "2026-11-27",
+   "3 Mo": 4.35,
+   "3 Mo chg_bp": 1.0,
+   "2 Yr": 4.69,
+   "2 Yr chg_bp": 8.0,
+   "5 Yr": 4.74,
+   "5 Yr chg_bp": 9.0,
+   "10 Yr": 4.94,
+   "10 Yr chg_bp": 9.0,
+   "30 Yr": 5.33,
+   "30 Yr chg_bp": 9.0
+  },
+  {
+   "date": "2026-11-30",
+   "3 Mo": 4.32,
+   "3 Mo chg_bp": -3.0,
+   "2 Yr": 4.74,
+   "2 Yr chg_bp": 5.0,
+   "5 Yr": 4.76,
+   "5 Yr chg_bp": 2.0,
+   "10 Yr": 4.93,
+   "10 Yr chg_bp": -1.0,
+   "30 Yr": 5.31,
+   "30 Yr chg_bp": -2.0
+  }
+ ],
+ "bls": {
+  "CUSR0000SA0": {
+   "description": "CPI, all items (seasonally adjusted)",
+   "month": "2026-10",
+   "value": 337.476,
+   "mom_pct": 0.35,
+   "yoy_pct": null,
+   "prev_mom_pct": 0.65
+  },
+  "CUSR0000SA0L1E": {
+   "description": "Core CPI, ex food and energy (SA)",
+   "month": "2026-10",
+   "value": 339.9,
+   "mom_pct": 0.3,
+   "yoy_pct": null,
+   "prev_mom_pct": 0.33
+  },
+  "WPSFD4": {
+   "description": "PPI final demand (SA)",
+   "month": "2026-10",
+   "value": 160.254,
+   "mom_pct": 0.35,
+   "yoy_pct": 6.52,
+   "prev_mom_pct": 1.41
+  },
+  "WPSFD49116": {
+   "description": "PPI final demand ex food, energy, trade (SA)",
+   "month": "2026-10",
+   "value": 144.911,
+   "mom_pct": 0.49,
+   "yoy_pct": 4.86,
+   "prev_mom_pct": 0.47
+  },
+  "LNS14000000": {
+   "description": "Unemployment rate",
+   "month": "2026-10",
+   "value": 4.1,
+   "previous": 4.2
+  },
+  "CES0000000001": {
+   "description": "Nonfarm payrolls, thousands",
+   "month": "2026-10",
+   "value": 159293.0,
+   "change": 165.0
+  }
+ },
+ "calendar": [
+  {
+   "when_vienna": "Tue 01 Dec 16:00",
+   "when_new_york": "Tue 01 Dec 10:00",
+   "event": "Job Openings and Labor Turnover Survey",
+   "source": "BLS release schedule",
+   "time_note": ""
+  },
+  {
+   "when_vienna": "Thu 03 Dec 14:30",
+   "when_new_york": "Thu 03 Dec 08:30",
+   "event": "Unemployment Insurance Weekly Claims Report",
+   "source": "FRED release calendar",
+   "time_note": "usual release time"
+  },
+  {
+   "when_vienna": "Fri 04 Dec 14:30",
+   "when_new_york": "Fri 04 Dec 08:30",
+   "event": "Employment Situation",
+   "source": "BLS release schedule",
+   "time_note": ""
+  },
+  {
+   "when_vienna": "Tue 08 Dec 14:30",
+   "when_new_york": "Tue 08 Dec 08:30",
+   "event": "Productivity and Costs",
+   "source": "BLS release schedule",
+   "time_note": ""
+  },
+  {
+   "when_vienna": "Wed 09 Dec 20:00",
+   "when_new_york": "Wed 09 Dec 14:00",
+   "event": "FOMC decision (with projections)",
+   "source": "Federal Reserve FOMC calendar",
+   "time_note": "statement time 14:00 ET"
+  },
+  {
+   "when_vienna": "Thu 10 Dec 14:30",
+   "when_new_york": "Thu 10 Dec 08:30",
+   "event": "Consumer Price Index",
+   "source": "BLS release schedule",
+   "time_note": ""
+  },
+  {
+   "when_vienna": "Thu 10 Dec 14:30",
+   "when_new_york": "Thu 10 Dec 08:30",
+   "event": "Real Earnings",
+   "source": "BLS release schedule",
+   "time_note": ""
+  },
+  {
+   "when_vienna": "Thu 10 Dec 14:30",
+   "when_new_york": "Thu 10 Dec 08:30",
+   "event": "Unemployment Insurance Weekly Claims Report",
+   "source": "FRED release calendar",
+   "time_note": "usual release time"
+  },
+  {
+   "when_vienna": "Tue 15 Dec 14:30",
+   "when_new_york": "Tue 15 Dec 08:30",
+   "event": "Producer Price Index",
+   "source": "BLS release schedule",
+   "time_note": ""
+  }
+ ],
+ "consensus": [
+  {
+   "when_vienna": "Tue 01 Dec 16:00",
+   "event": "ISM Manufacturing PMI",
+   "forecast": "55.0",
+   "previous": "55.5"
+  },
+  {
+   "when_vienna": "Tue 01 Dec 16:00",
+   "event": "JOLTS Job Openings",
+   "forecast": "7.44M",
+   "previous": "7.52M"
+  },
+  {
+   "when_vienna": "Thu 03 Dec 16:00",
+   "event": "ISM Services PMI",
+   "forecast": "54.6",
+   "previous": "54.5"
+  },
+  {
+   "when_vienna": "Fri 04 Dec 14:30",
+   "event": "Average Hourly Earnings m/m",
+   "forecast": "0.3%",
+   "previous": "0.4%"
+  },
+  {
+   "when_vienna": "Fri 04 Dec 14:30",
+   "event": "Non-Farm Employment Change",
+   "forecast": "94K",
+   "previous": "165K"
+  },
+  {
+   "when_vienna": "Fri 04 Dec 14:30",
+   "event": "Unemployment Rate",
+   "forecast": "4.1%",
+   "previous": "4.1%"
+  },
+  {
+   "when_vienna": "Fri 04 Dec 16:00",
+   "event": "Prelim UoM Consumer Sentiment",
+   "forecast": "53.4",
+   "previous": "51.0"
+  },
+  {
+   "when_vienna": "Fri 04 Dec 16:00",
+   "event": "Prelim UoM Inflation Expectations",
+   "forecast": null,
+   "previous": "4.3%"
+  }
+ ],
+ "earnings": [
+  {
+   "date": "2026-12-09",
+   "day": "Wed 09 Dec",
+   "ticker": "AVGO",
+   "name": "BROADCOM INCORPORATED",
+   "timing": "after the close",
+   "estimate_eps": 3.45
+  },
+  {
+   "date": "2026-12-09",
+   "day": "Wed 09 Dec",
+   "ticker": "ADBE",
+   "name": "ADOBE INCORPORATED",
+   "timing": "after the close",
+   "estimate_eps": 5.11
+  },
+  {
+   "date": "2026-12-10",
+   "day": "Thu 10 Dec",
+   "ticker": "COST",
+   "name": "COSTCO WHOLESALE CORPORATION",
+   "timing": "after the close",
+   "estimate_eps": 4.89
+  },
+  {
+   "date": "2026-12-17",
+   "day": "Thu 17 Dec",
+   "ticker": "MU",
+   "name": "MICRON TECHNOLOGY INCORPORATED",
+   "timing": "after the close",
+   "estimate_eps": 37.95
+  }
+ ],
+ "kalshi_macro": [
+  {
+   "series": "CPI month over month",
+   "event": "KXECONSTATCPI-26NOV",
+   "closes": "2026-12-10",
+   "outcomes": [
+    {
+     "outcome": "Exactly -0.1%",
+     "yes_pct": 47.0
+    },
+    {
+     "outcome": "Exactly 0.0%",
+     "yes_pct": 21.0
+    },
+    {
+     "outcome": "Exactly -0.2%",
+     "yes_pct": 19.0
+    },
+    {
+     "outcome": "Exactly 0.5%",
+     "yes_pct": 7.0
+    },
+    {
+     "outcome": "Exactly 0.1%",
+     "yes_pct": 5.0
+    },
+    {
+     "outcome": "Exactly 0.6%",
+     "yes_pct": 1.0
+    }
+   ]
+  },
+  {
+   "series": "Core CPI month over month",
+   "event": "KXECONSTATCPICORE-26NOV",
+   "closes": "2026-12-10",
+   "outcomes": [
+    {
+     "outcome": "Exactly 0.3%",
+     "yes_pct": 43.0
+    },
+    {
+     "outcome": "Exactly 0.2%",
+     "yes_pct": 39.0
+    },
+    {
+     "outcome": "Exactly 0.4%",
+     "yes_pct": 9.0
+    },
+    {
+     "outcome": "Exactly -0.2%",
+     "yes_pct": 6.0
+    },
+    {
+     "outcome": "Exactly 0.1%",
+     "yes_pct": 4.0
+    },
+    {
+     "outcome": "Exactly 0.0%",
+     "yes_pct": 2.0
+    }
+   ]
+  },
+  {
+   "series": "Headline PCE inflation",
+   "event": "KXPCEHEAD-26DEC23",
+   "closes": "2026-12-23",
+   "outcomes": [
+    {
+     "outcome": "Above 0.0%",
+     "yes_pct": 69.0
+    },
+    {
+     "outcome": "Above 0.1%",
+     "yes_pct": 35.0
+    },
+    {
+     "outcome": "Above 0.2%",
+     "yes_pct": 7.0
+    },
+    {
+     "outcome": "Above 0.3%",
+     "yes_pct": 4.0
+    },
+    {
+     "outcome": "Above 0.7%",
+     "yes_pct": 1.0
+    },
+    {
+     "outcome": "Above 0.6%",
+     "yes_pct": 1.0
+    }
+   ]
+  },
+  {
+   "series": "Nonfarm payrolls",
+   "event": "KXPAYROLLS-26NOV",
+   "closes": "2026-12-04",
+   "outcomes": [
+    {
+     "outcome": "Above -100,000",
+     "yes_pct": 99.0
+    },
+    {
+     "outcome": "Above -75,000",
+     "yes_pct": 99.0
+    },
+    {
+     "outcome": "Above -50,000",
+     "yes_pct": 98.0
+    },
+    {
+     "outcome": "Above -25,000",
+     "yes_pct": 97.0
+    },
+    {
+     "outcome": "Above 0",
+     "yes_pct": 93.0
+    },
+    {
+     "outcome": "Above 10,000",
+     "yes_pct": 92.0
+    }
+   ]
+  }
+ ],
+ "cot": {
+  "market": "NASDAQ-100 Consolidated - CHICAGO MERCANTILE EXCHANGE",
+  "week": "2026-11-24",
+  "open_interest": 340451.0,
+  "groups": {
+   "Leveraged funds": {
+    "net_contracts": -3576.0,
+    "change": 8892.0
+   },
+   "Asset managers": {
+    "net_contracts": 88059.0,
+    "change": 3678.0
+   },
+   "Dealers": {
+    "net_contracts": -106175.0,
+    "change": -19428.0
+   }
+  }
+ },
+ "auctions": {
+  "results": [
+   {
+    "date": "2026-11-25",
+    "term": "7-Year",
+    "high_yield": 4.708,
+    "bid_to_cover": 2.43,
+    "indirect_share_pct": null,
+    "previous_same_term": {
+     "date": "2026-10-29",
+     "bid_to_cover": 2.46,
+     "high_yield": 4.894
+    }
+   },
+   {
+    "date": "2026-11-24",
+    "term": "5-Year",
+    "high_yield": 4.719,
+    "bid_to_cover": 2.37,
+    "indirect_share_pct": null,
+    "previous_same_term": {
+     "date": "2026-10-27",
+     "bid_to_cover": 2.33,
+     "high_yield": 4.845
+    }
+   },
+   {
+    "date": "2026-11-23",
+    "term": "2-Year",
+    "high_yield": 4.7,
+    "bid_to_cover": 2.65,
+    "indirect_share_pct": null,
+    "previous_same_term": {
+     "date": "2026-10-26",
+     "bid_to_cover": 2.59,
+     "high_yield": 4.708
+    }
+   }
+  ],
+  "upcoming": [
+   {
+    "date": "2026-12-07",
+    "term": "3-Year",
+    "size_usd": null
+   },
+   {
+    "date": "2026-12-08",
+    "term": "9-Year 11-Month",
+    "size_usd": null
+   }
+  ]
+ },
+ "gdpnow": {
+  "quarter_starting": "2026-10-01",
+  "estimate_pct": 2.9,
+  "previous_quarter_final_estimate_pct": 3.27
+ },
+ "eia": [
+  {
+   "series": "Crude stocks ex SPR",
+   "week": "2026-11-20",
+   "value": 418906.0,
+   "unit": "thousand barrels",
+   "change": 1109.0
+  },
+  {
+   "series": "Gasoline stocks",
+   "week": "2026-11-20",
+   "value": 217682.0,
+   "unit": "thousand barrels",
+   "change": 1733.0
+  },
+  {
+   "series": "Distillate stocks",
+   "week": "2026-11-20",
+   "value": 105616.0,
+   "unit": "thousand barrels",
+   "change": 715.0
+  },
+  {
+   "series": "Refinery utilization",
+   "week": "2026-11-20",
+   "value": 97.5,
+   "unit": "%",
+   "change": 1.8
+  },
+  {
+   "series": "SPR stocks",
+   "week": "2026-11-20",
+   "value": 273465.0,
+   "unit": "thousand barrels",
+   "change": -2896.0
+  },
+  {
+   "series": "Natural gas storage",
+   "week": "2026-11-20",
+   "value": 3858.0,
+   "unit": "bcf",
+   "change": -24.0
+  }
+ ],
+ "edgar": [],
+ "odds": [
+  {
+   "venue": "Kalshi",
+   "event": "Fed decision in Dec 2026?",
+   "close": "2026-12-09T19:00:00Z",
+   "markets": [
+    {
+     "outcome": "Hike 25bps",
+     "prob_pct": 94.5
+    },
+    {
+     "outcome": "Fed maintains rate",
+     "prob_pct": 3.5
+    },
+    {
+     "outcome": "Hike >25bps",
+     "prob_pct": 3.5
+    },
+    {
+     "outcome": "Cut >25bps",
+     "prob_pct": 1.0
+    },
+    {
+     "outcome": "Cut 25bps",
+     "prob_pct": 1.0
+    }
+   ]
+  },
+  {
+   "venue": "Kalshi",
+   "event": "Fed decision in Jan 2027?",
+   "close": "2027-01-27T19:00:00Z",
+   "markets": [
+    {
+     "outcome": "Hike 25bps",
+     "prob_pct": 54.5
+    },
+    {
+     "outcome": "Fed maintains rate",
+     "prob_pct": 42.0
+    },
+    {
+     "outcome": "Cut 25bps",
+     "prob_pct": 2.5
+    },
+    {
+     "outcome": "Cut >25bps",
+     "prob_pct": 1.5
+    },
+    {
+     "outcome": "Hike >25bps",
+     "prob_pct": 1.5
+    }
+   ]
+  },
+  {
+   "venue": "Kalshi",
+   "event": "Fed decision in Mar 2027?",
+   "close": "2027-03-17T18:00:00Z",
+   "markets": [
+    {
+     "outcome": "Hike 25bps",
+     "prob_pct": 54.0
+    },
+    {
+     "outcome": "Fed maintains rate",
+     "prob_pct": 41.0
+    },
+    {
+     "outcome": "Cut 25bps",
+     "prob_pct": 4.5
+    },
+    {
+     "outcome": "Hike >25bps",
+     "prob_pct": 3.0
+    },
+    {
+     "outcome": "Cut >25bps",
+     "prob_pct": 1.5
+    }
+   ]
+  },
+  {
+   "venue": "Polymarket",
+   "event": "Fed decisions (Sep\u2013Dec)",
+   "close": "2026-12-09",
+   "markets": [
+    {
+     "outcome": "Hike\u2013Pause\u2013Hike",
+     "prob_pct": 97.6
+    },
+    {
+     "outcome": "Hike\u2013Pause\u2013Pause",
+     "prob_pct": 1.6
+    },
+    {
+     "outcome": "Other",
+     "prob_pct": 0.6
+    },
+    {
+     "outcome": "Hike\u2013Hike\u2013Hike",
+     "prob_pct": 0.0
+    },
+    {
+     "outcome": "Hike\u2013Hike\u2013Pause",
+     "prob_pct": 0.0
+    },
+    {
+     "outcome": "Pause\u2013Pause\u2013Hike",
+     "prob_pct": 0.0
+    }
+   ]
+  },
+  {
+   "venue": "Polymarket",
+   "event": "Fed Decision in December?",
+   "close": "2026-12-10",
+   "markets": [
+    {
+     "outcome": "25 bps increase",
+     "prob_pct": 95.2
+    },
+    {
+     "outcome": "50+ bps increase",
+     "prob_pct": 2.6
+    },
+    {
+     "outcome": "No change",
+     "prob_pct": 1.8
+    },
+    {
+     "outcome": "50+ bps decrease",
+     "prob_pct": 0.1
+    },
+    {
+     "outcome": "25 bps decrease",
+     "prob_pct": 0.1
+    }
+   ]
+  },
+  {
+   "venue": "Polymarket",
+   "event": "How many dissent at the December Fed meeting?",
+   "close": "2026-12-10",
+   "markets": [
+    {
+     "outcome": "0",
+     "prob_pct": 73.5
+    },
+    {
+     "outcome": "1",
+     "prob_pct": 14.1
+    },
+    {
+     "outcome": "2",
+     "prob_pct": 6.6
+    },
+    {
+     "outcome": "3",
+     "prob_pct": 2.9
+    },
+    {
+     "outcome": "4+",
+     "prob_pct": 0.9
+    }
+   ]
+  }
+ ],
+ "gdelt": null,
+ "headlines": [
+  {
+   "time_vienna": "Tue 01 Dec 14:09",
+   "query": "Nasdaq",
+   "headline": "BOK Financial expert explains NASDAQ\u2019s move to 23-hour trading",
+   "publisher": "News On 6",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMW56cUcwbXRwQTI3eFFFMi1nTTRrbG0wNmJuNzl4b0NqN2dKUlF4aHNPdUdCT1l3ajhkOUlHb3h5UkhQX05vUXJDRTBTa1NsVzFwRGZIYWtEeWE2X1lKMHRvTEZLUzlGNkRnS2lVcnJ6NE5SME9FbjZ5MlpnTDVzdWRuSEhYYjZGV1R1UmZrTQ?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 14:04",
+   "query": "S&P 500 futures",
+   "headline": "Stock futures rise after the S&P 500 posts a 3.1% loss for November",
+   "publisher": "Quartz",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjUktfMmc2anpJWmtqR2pkRW4yRWNWOEVFV0N4eFFDbGhDVmxucWZQNVhWb204bTFRRGlvYVp6OGZwNmFmNEhMcTJDMUVoNmlsZ04yRWhXTmZLY0p1aVBmNVlPYlEzLTNpbkkxRVZR?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:59",
+   "query": "oil prices",
+   "headline": "Oil prices edge up amid fresh attacks, surplus warnings",
+   "publisher": "Transport Topics",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0X0pBSklYNnVyckp0ckVadDB1WmRpSjVFMXJYSXdseVYxdnBxR2k0OEZBOEI3NzJqU1R4QjNBTS1qOVc3dndRQlhaa29DalBXbi11V0dLN1VnU3c2aUJpSVo0S3pfaG1WTWVr?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:56",
+   "query": "Nasdaq futures",
+   "headline": "Stocks Rise on Report Trump Floats US Nvidia Stake: Markets Wrap",
+   "publisher": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:56",
+   "query": "Treasury yields",
+   "headline": "U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data",
+   "publisher": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:50",
+   "query": "AI stocks Nvidia",
+   "headline": "AI Stocks Start December Steadier After November\u2019s Selloff",
+   "publisher": "Finimize",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRFpSUVJ6UDJxaHc2eVBDbC1zc1l4TWN3eXpCRDhpaDVyQW9DV2xqeGJkMUtXb21PSFFTd1U4WENickVDa2pVZXQxV0FIUkN6QUM2QmYwTWRpQjNhcnhRNlhEZWE1OUJaV0FSakFPMkRRam9IUzRkLVZfdW1zT3RKRnhXbl8xOXo2S2xnemQ5UQ?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:50",
+   "query": "oil prices",
+   "headline": "Current price of oil as of Dec. 1, 2026",
+   "publisher": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tVk9uSlZMWndYdGpVU1dFVmlGaG54b21BR19qcXI0T3hMXzlpQ1BsczB6OFFmaWNxMllYek9DSWFXYV9RRTBaaGpqRmxzbnFMMU8wNF9rVkRwaHhfZmFWLWFR?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:39",
+   "query": "AI stocks Nvidia",
+   "headline": "AI Stock Turbulence: How to Choose Tomorrow\u2019s Winners (and Avoid the Losers)",
+   "publisher": "The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUGNSSjAzU3ZTWHU4TV9qRUlVSXVyRElYUTB3NU5QeklSZkJfQlYwbE5scHBLTjAxMTlqR2ZxRDdnenpXZ2V3cFlxS3UyalZjYTB4RjlXSzZRcDc3U05ydXFqbXpZR3lfUm1oSHk1OERuR2ZlVFFOa000cmNkeHBSYzBFMXNkUjFjTWphWTA0bndhS1pyNG1mcGhrNm9WLVVZdlJFZ3RzOHVHeGFnamhqcGR2SExycDZFeGVSNzJGb2RkYTRoTlF3TVNjM05VVjlkZVBlaWtER0RnSmlUVkR6YzlIaDBpYVk0OGNTVjVB?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:38",
+   "query": "S&P 500 futures",
+   "headline": "US Futures Rally as Nvidia\u2019s Surge Ripples Across the AI Complex",
+   "publisher": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVhzaGdvRDJVdENKMXctUU5iVTBQenZYZWtidG95TUNNczdRYWc5S2xkUklKM2tWeWR0cERJbXlsMVR2YllnMlhOeXNJUzBWSFA1NEZvZjVWLVo0V1hoeXo5UUZ5ZkdjV2U5OE54VmdaQWlsNkQ5dlhlbG54bDI3WW5pSDlMaVNQODMxMHM1UUtZSGdfUHpURjZhRzR2a1NOZDJHOVhTNFZEXzh2WEJ4S3BtZGU2QQ?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:30",
+   "query": "S&P 500 futures",
+   "headline": "S&P 500 Futures Climb in Premarket Trading; Cerebras Systems, Vicor Lead",
+   "publisher": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSlB5b3JpVmd4S3pXeVh2em8zTzNCU1dGalVJMzd3b25xZU9ab2JRVXp0YV9scm51ZDk4eG5JWDJYTFVzQ3hqcE9zUGVKRmlnZ1JlLU1Yd3ByTGtacGZBS0VkN3puSDdsV2h4ZVV1M3VoMkIzVk5ISjVRdElhdVhhVWlBSUhhQnVMajJndDJ2YkdPWDM4bGNqQjFwMURoZWpFbGNXY0xOV1dfREx0WGxwT0Z3?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:27",
+   "query": "inflation CPI jobs report",
+   "headline": "investingLive European news wrap: RBA Bullock expects economic slowdown; Eurozone CPI eases",
+   "publisher": "investingLive",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcHdmYzJVWXRzVktYNlAyb2VMcUVDeTVqdEQxZzBEWUNNUmJOaUxGWldxaDU2MW5QS3lDdUlKYzdDTzRLS25Na2RwRXVuZnl0X1gwY1FFdHpON0dXTWFaejNvTlQ4MVU2QTlhX2RFM2lreDVVVzJSMkhSY21fcU5EV2VpMV90MmhVckR1cDdRR0ZFRHotUl91Q2U5YjdZMUFsS2VPRXR3czBJRGhmTF9FZ0VaUHROTWhySnpFYUZB?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:20",
+   "query": "Nasdaq",
+   "headline": "Nasdaq vs. S&P 500 in December Shows Tech Trailing the Broad Index",
+   "publisher": "StoneX",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa1RlME14eS16S2tINGs2bVZRTWIzeUNiYmxPZnZzbHhEWVVDczgzaThGbkJ6blNnbGV1MHJseDNrVU9neVFwb0Z4TEZPTkluWTNmWlpkTjJyVmxrbDJ5UWZnY2prWE1wQl9WRmJBazdSNU1TejgtQmhGV0pXRlQxeUpNcUJrRTFkY3RfWTRDdk5NWkUwcFVTWDNXNmRCWEM2LTR3a3g1cHpSUQ?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:09",
+   "query": "AI stocks Nvidia",
+   "headline": "Anthropic, Nvidia, Bloom, Marvell, and More Stocks That Explain Today\u2019s Market",
+   "publisher": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBTFVqZHRjQUMyQV9ycnZxa0k2SVhFSGhESHRsRXB0OUpJMWFabmJFYUotNnIxTTRuZXUyeEU5ZzBPcFBDNF9WYXpXbEJsYXBycnZtWDJNSlZITVhDMFFDbGs2WnU?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:08",
+   "query": "Fed interest rates",
+   "headline": "Gold Futures Close Marginally Higher Despite US Interest Rate Hike Concerns",
+   "publisher": "BernamaBiz",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMODhObm85ZXRIRUkxWWpCZXdRUmoxLTJWaGFONWVnREVtX3laY3ZpZGh1cFRNcTBhd3FsVXdjN2c5R2ZObFRzUE9ZTEJuVXpYQnpGZkZZZDQyZw?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 13:00",
+   "query": "Treasury yields",
+   "headline": "BlackRock Says Lofty Treasury Yields Should Limit Further Losses",
+   "publisher": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWmdkaEtpYWZxNGhzWmNXZEU5X0x6MW1CTnpFbUJuNHlLOVNHeUxZYmpYWXA5bEhsNUZLaV9OM0k5Vm93WHFIdXZBUUxHOE1JdUh2NVlMamZlZGxUTDVQdTRwZEtBUDZtazZPWXo0OVR2WmI2RXZ5NVl6QVFFZHkwcEJOV3lLUTVkeUtjUUdWeHlFSmdmdmlxNXRZTnFXSTk4YklLZHA3aGx0Z3ZhSTJpR2hlRk1KUQ?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 12:06",
+   "query": "inflation CPI jobs report",
+   "headline": "AUD/USD: Bullish Signals Emerge Ahead of Inflation Showdown",
+   "publisher": "FOREX.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS1JNWGF0djlraUZpTTZCeVBOVXBvaVhFamRDTjFRQmpNMHJVdXVOTjM3U2FMOGJMMWlvTGZQejBlMjMzc21DWWxJeXk2QzAwUF9RM21YQUM5QnVET3NIenZ1VElOalVOdTJ5R3Itc1lqOTBWQ1hmclZWd0gyRlRpZm9IMDcyNE1kZTZnWmhkWk5sUFJvODVLS19ZYktTSnB1eE0wdml3TEQ?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:52",
+   "query": "AI stocks Nvidia",
+   "headline": "NVDA Stock Surges 3% as Nvidia Teams Up With SpaceX to Bring AI Supercomputers to Space",
+   "publisher": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM1BEM25aRWJRYkFwMmlfb1dPNGVMMGl1NmdIMk03SklpUlRHdFgxZ2Etdy1hVnpncTJ4dkRMMFA5Yndvd2FybW5WajJRZDBld3lzUE5KQ1JiNzNSOXVfcXBrSFFVVEhnZF9nZlZaTTJnT2tHUjBjTGJqbWhXYVBRVnowanpCRDJXc0FiMFU3eVlONzNUWkVROGRUcFdrcHhva1dvVjJfV284eU52MTJ3THJlSnVlNHV6OFR3a011UnYxa2Y0czE0VUsyVmQyXzQ3X3RiUFJn?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:33",
+   "query": "Nasdaq",
+   "headline": "Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings",
+   "publisher": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOVZId3A1ejVYcW11VEJNaFBlNk9PWlU3TVlfYk85S2oySnBKWDVZb2pSQm4wMXlzNUpIaHoxTFNIdmZlck5sdkVTMF9BUHdRSFhESWtldDVOTUlNelI5NktSVVNBZnhlVmo1V2Ric192eFpKZC1Cem84WWRSTVU3cDhmeUJsQjJwUjdieVg1RTgtVHZsSXlFeGVKOGdPR2NSQXJIbGJzOEVHVmpia2V6V0g3NnRCX0twSkR4VHRPNktTcU5JXy1kaHc1N3JfWHJ1RGtzRnBIZVRrQ2FGcFFVSEs3S09XNm5XYUp6bE5zamFNb3gzZVVmbjlkTEZNWUFkTmZSeS1mVVVYMHVOU0xqajlaOF8?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:26",
+   "query": "Treasury yields",
+   "headline": "Gold Trades Mixed as Rising Treasury Yields and Federal Reserve Rate Expectations Limit Recovery",
+   "publisher": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVluNllpRHlOdGlTUHZLYlNscDA1djliNTl6d1FwbUhDN1RvcWhzRVkzYnZhOEdnZmJyMVpZLXNnbFh4VlpCTDE4eVM5WUpSaTl6Tmc0X3VneU13d01ETWVQYWJTNlVpTV9fVVI2bUJfM2xsemt0VjRFUldkRVQ1eXhKWUtIV1FQMVE?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:13",
+   "query": "Treasury yields",
+   "headline": "Treasury Yields Snapshot: November 27, 2026",
+   "publisher": "Advisor Perspectives",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3EzRnBqMFBIT3VaaWNEWEVrVk4wY3F5TTQxQ1FmVHBjM0F4VWJ3ZWtfUDkzQUhkNVFxc0t4UDJTYURBcExNZjIxaVJCRC0wTDZMNnlFTnNmU2dFblZJZFFmX1FnZzhKdjdjaXZiYlJVVGZJZngtRzRKQ3RjTmM3eExpcWFodFl3UURMcFdER3BiN2xiblIyMUNMRzBlcTZxT1V1X0pR?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:06",
+   "query": "Nasdaq futures",
+   "headline": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
+   "publisher": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2M0eTNiWjc2eFRlLUdBeXlVQzVkOWxucU5CY3Q2a204V0h1ZlhpdFZERVFqdEVOSEpSeElKQ0hYNFQ3NUZXdkt0MUZzYmlRUF9QZUpwV0RlcG1xM09tZ3BJQXV4X2wtazB3WWxBZ3ctWU93Ul9aYnV2bHhGUlVSLXZiMGFSdmVlZERBZUI0YXpPWUZod1dyUU54WVktTlN1Sm9PQnVQVDdsQjY1VkE?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:06",
+   "query": "inflation CPI jobs report",
+   "headline": "Bitcoin Enters December 2026 at a Crossroads: Fed Policy, Reserve Legislation, and Market Catalysts to Watch",
+   "publisher": "SoSoValue",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4tRkRxUG5qSVhFeU1qUWtTdktPZV8zbFZzRzFWUy1UZ2llS2VKRkdCeXdoTGtRcjZDTmtEVUQ2ejhpdXp6WnFkaTljSE5PaXlpbGdSOWIxOGRkZnc0NmdaMHRiTnhBRGVY?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:00",
+   "query": "inflation CPI jobs report",
+   "headline": "Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected",
+   "publisher": "investingLive",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm5NTWNTUENvTTdBcEs0aWFvV0lrV2QzeU5pOUpnQmYyaU9PNXVwYUtoN1k1REY4TXN2OXBnVFh1Q1RTWExvRjVTU3hJeWlUOUhmUVNNMVB3emU1QzZYSlRFcHlOMVJsQ0FPZnFRdVIzc2xpTXZCVXkwc21tc1lieVVkZ2ZycF9xbVNSM2VGQUl3MHc?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 11:00",
+   "query": "Fed interest rates",
+   "headline": "The Fed Shouldn't Raise Interest Rates? Get a Grip",
+   "publisher": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMnpTZFpJSmFoWk83MU43anRTbU1uVDZMVVRQSnVueFNjZ3hKbHlaOWJLSjdnZ1RkMVVRUDZldmhVMnQ1TGR2TTdzT3JfREVucmkxeWU0eVVKc29LMUE0M2VoT09ZVnExSUlhQWVKX2JKbmp6SXpkNUlUUjdiNThhdEs2dTlDckp4MmR6SEtPelI1YzhDeXhGZkNYWVJlYjNMY2JpZ3g5WHlHZWwzSHAxVWF5ZkREQlZiLWxabA?oc=5"
+  },
+  {
+   "time_vienna": "Tue 01 Dec 10:55",
+   "query": "Fed interest rates",
+   "headline": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery",
+   "publisher": "Beinsure",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM1hYVDJUd1dOdVo5NFE2WUxtRkJvb1U2NXQwOGhQZ3o1VFNaT3hJb3RhcmVRSVVCY1ZwQzk5YXFhdXFYME5OU2hCZmVvQ0NVbm56c3VPX2ZCbjFhQ1dJMkRqdF9LdEtUa0xhOFpibE50LVFpRkRHdWRhemNVQll5Q0lZWEctdw?oc=5"
+  }
+ ],
+ "fed": [
+  {
+   "time_vienna": "Mon 30 Nov 23:00",
+   "title": "Bowman, Supervision and Regulation",
+   "category": "Testimony",
+   "summary": "Testimony Before the Committee on Financial Services, U.S. House of Representatives, Washington, D.C.",
+   "link": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm"
+  },
+  {
+   "time_vienna": "Wed 25 Nov 21:00",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "category": "Banking and Consumer Regulatory Policy",
+   "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
+  },
+  {
+   "time_vienna": "Wed 25 Nov 21:00",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "category": "Banking and Consumer Regulatory Policy",
+   "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
+  },
+  {
+   "time_vienna": "Wed 25 Nov 13:25",
+   "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
+   "category": "Speech",
+   "summary": "Speech At the ASBA\u2013BCBS\u2013FSI High-Level Meeting for the Americas on Banking Supervision, Bras&iacute;lia, Brazil (via pre-recorded video)",
+   "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm"
+  },
+  {
+   "time_vienna": "Tue 24 Nov 20:00",
+   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "category": "Monetary Policy",
+   "summary": "Minutes of the Board&#39;s discount rate meetings on October 19 and October 28, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
+  }
+ ],
+ "cboe_idx": {
+  "VIX": {
+   "description": "VIX",
+   "observations": [
+    {
+     "date": "2026-11-23",
+     "value": 26.62
+    },
+    {
+     "date": "2026-11-24",
+     "value": 26.36,
+     "chg_pct": -0.98
+    },
+    {
+     "date": "2026-11-25",
+     "value": 28.29,
+     "chg_pct": 7.32
+    },
+    {
+     "date": "2026-11-26",
+     "value": 26.8,
+     "chg_pct": -5.27
+    },
+    {
+     "date": "2026-11-27",
+     "value": 23.81,
+     "chg_pct": -11.16
+    },
+    {
+     "date": "2026-11-30",
+     "value": 21.96,
+     "chg_pct": -7.77
+    }
+   ]
+  },
+  "VXN": {
+   "description": "VXN (Nasdaq-100 vol)",
+   "observations": [
+    {
+     "date": "2026-11-20",
+     "value": 45.25
+    },
+    {
+     "date": "2026-11-23",
+     "value": 36.31,
+     "chg_pct": -19.76
+    },
+    {
+     "date": "2026-11-24",
+     "value": 36.42,
+     "chg_pct": 0.3
+    },
+    {
+     "date": "2026-11-25",
+     "value": 38.53,
+     "chg_pct": 5.79
+    },
+    {
+     "date": "2026-11-27",
+     "value": 33.34,
+     "chg_pct": -13.47
+    },
+    {
+     "date": "2026-11-30",
+     "value": 30.46,
+     "chg_pct": -8.64
+    }
+   ]
+  },
+  "VVIX": {
+   "description": "VVIX (vol of VIX)",
+   "observations": [
+    {
+     "date": "2026-11-20",
+     "value": 138.03
+    },
+    {
+     "date": "2026-11-23",
+     "value": 117.36,
+     "chg_pct": -14.98
+    },
+    {
+     "date": "2026-11-24",
+     "value": 114.07,
+     "chg_pct": -2.8
+    },
+    {
+     "date": "2026-11-25",
+     "value": 115.38,
+     "chg_pct": 1.15
+    },
+    {
+     "date": "2026-11-27",
+     "value": 107.84,
+     "chg_pct": -6.53
+    },
+    {
+     "date": "2026-11-30",
+     "value": 100.91,
+     "chg_pct": -6.43
+    }
+   ]
+  },
+  "SKEW": {
+   "description": "SKEW",
+   "observations": [
+    {
+     "date": "2026-11-20",
+     "value": 138.84
+    },
+    {
+     "date": "2026-11-23",
+     "value": 140.37,
+     "chg_pct": 1.1
+    },
+    {
+     "date": "2026-11-24",
+     "value": 139.16,
+     "chg_pct": -0.86
+    },
+    {
+     "date": "2026-11-25",
+     "value": 142.06,
+     "chg_pct": 2.08
+    },
+    {
+     "date": "2026-11-27",
+     "value": 145.9,
+     "chg_pct": 2.7
+    },
+    {
+     "date": "2026-11-30",
+     "value": 148.46,
+     "chg_pct": 1.75
+    }
+   ]
+  },
+  "VIX9D": {
+   "description": "VIX9D (9-day vol)",
+   "observations": [
+    {
+     "date": "2026-11-20",
+     "value": 40.72
+    },
+    {
+     "date": "2026-11-23",
+     "value": 27.76,
+     "chg_pct": -31.83
+    },
+    {
+     "date": "2026-11-24",
+     "value": 26.68,
+     "chg_pct": -3.89
+    },
+    {
+     "date": "2026-11-25",
+     "value": 29.61,
+     "chg_pct": 10.98
+    },
+    {
+     "date": "2026-11-27",
+     "value": 24.1,
+     "chg_pct": -18.61
+    },
+    {
+     "date": "2026-11-30",
+     "value": 22.89,
+     "chg_pct": -5.02
+    }
+   ]
+  },
+  "COR1M": {
+   "description": "COR1M (1-month implied correlation)",
+   "observations": [
+    {
+     "date": "2026-11-20",
+     "value": 36.05
+    },
+    {
+     "date": "2026-11-23",
+     "value": 25.68,
+     "chg_pct": -28.77
+    },
+    {
+     "date": "2026-11-24",
+     "value": 24.62,
+     "chg_pct": -4.13
+    },
+    {
+     "date": "2026-11-25",
+     "value": 25.45,
+     "chg_pct": 3.37
+    },
+    {
+     "date": "2026-11-27",
+     "value": 19.96,
+     "chg_pct": -21.57
+    },
+    {
+     "date": "2026-11-30",
+     "value": 18.25,
+     "chg_pct": -8.57
+    }
+   ]
+  }
+ }
+}

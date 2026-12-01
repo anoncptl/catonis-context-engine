@@ -1,0 +1,266 @@
+{
+ "headline": "Tech rebound extends, VIX at 21.96; Nvidia hearings and JOLTS next",
+ "what_happened": {
+  "summary": "The Nasdaq-100 closed at 27065.43 on 30 Nov, up 1.27%. All three major indices finished higher. Technology, semiconductors and AI names led, with industrials and financials also firm. Month-end rebalancing may have distorted the move.",
+  "market_action": "The S&P 500 rose 0.65% to 7344.73 and the Dow added 0.10%. Nvidia was not a leading gainer, which marks a change from earlier rebounds. Nvidia closed up 1.3% on options volume at about 35% of average.",
+  "macro": "The 2-year yield rose 5.0 bp to 4.74% and the 10-year slipped 1.0 bp to 4.93%, so the 10y minus 2y spread narrowed to 0.19 pct pts. A 25 bp December hike is priced at 94.5% on Kalshi and 95.2% on Polymarket. January hike odds are 54.5% on Kalshi against 42.0% for no change.",
+  "geopolitics": "Not covered by the sources. Official oil data stops at 24 Nov.",
+  "company_news": "Jensen Huang testifies in a closed-door meeting on 1 Dec and in a public hearing on Thursday. Nvidia's general counsel appears in a closed-door meeting on Wednesday. The topics are export controls, alleged AI chip smuggling to China and national security. Anthropic rose nearly 16% to over $106, Google rose 7.1% to $291.78, Palo Alto rose 10%, and Western Digital and Seagate each gained nearly 11%."
+ },
+ "unconfirmed": [
+  "Headline: stocks rise on a report that Trump floats a US stake in Nvidia.",
+  "Headline: Nvidia up about 3% on a tie-up with SpaceX for space AI supercomputers.",
+  "Headline: US futures higher in premarket after the S&P 500 posted a 3.1% loss for November."
+ ],
+ "dominant_driver": "Single-stock or sector news",
+ "driver_reason": "Nvidia's hearings and the AI trade set the tone for the Nasdaq-100, and the 30 Nov rally was led by cybersecurity, storage and AI infrastructure names. VIX fell 7.77% to 21.96 and VXN fell 8.64% to 30.46, both as of 30 Nov. Engine read: broad-market stress is easing and Nasdaq-specific stress is easing slightly faster, but the VXN premium of 8.5 pts over VIX shows tech still carries more of the risk.",
+ "leader": "QQQ",
+ "leader_reason": "The Nasdaq-100 beat the S&P 500 by 0.62 pct pts last session and by 1.85 pct pts over 5 sessions. VXN minus VIX is 8.5 pts (same date, 30 Nov) and COR1M fell 8.57% to 18.25, which points to stock-specific moves rather than broad selling.",
+ "overlap_with_previous": {
+  "continuing": [
+   "Nvidia scrutiny: hearings, probes, succession and credit actions remain open",
+   "A 25 bp December hike is priced at about 95%",
+   "Volatility easing from the 20 Nov spike, with a VXN premium over VIX",
+   "Rebound extending after the 27 Nov half-day gain"
+  ],
+  "new": [
+   "Rebound without Nvidia as a leading gainer",
+   "Month-end rebalancing as a possible distortion",
+   "Dated Capitol Hill testimony: 1 Dec closed-door, 2 Dec closed-door, 3 Dec public",
+   "Anthropic up nearly 16% to over $106 after trading below its IPO price"
+  ],
+  "fading": [
+   "Oil and Gulf risks: official data stale to 24 Nov",
+   "Extreme implied correlation: COR1M 18.25 versus 36.05 on 20 Nov"
+  ],
+  "echo_check": "The hike-path theme is an echo. The odds are about 95% for December and 54.5% for January on Kalshi, with no new evidence beyond the jobs data this week. The Nvidia theme has new evidence in the dated hearings, but the premarket Nvidia stake and SpaceX items are headlines only."
+ },
+ "scheduled_events": [
+  {
+   "when_vienna": "Tue 01 Dec 16:00",
+   "event": "JOLTS job openings (consensus 7.44M, previous 7.52M, unofficial)",
+   "why_it_matters": "Labor demand data ahead of Friday's jobs report and the 9 Dec FOMC. A hike is already priced, so the read is on the January path.",
+   "source": "BLS"
+  },
+  {
+   "when_vienna": "Tue 01 Dec 16:00",
+   "event": "ISM Manufacturing PMI (consensus 55.0, previous 55.5, unofficial)",
+   "why_it_matters": "Growth read that can move yields and rate expectations.",
+   "source": "Consensus (unofficial)"
+  },
+  {
+   "when_vienna": "Tue 01 Dec (time not stated)",
+   "event": "Jensen Huang closed-door congressional testimony",
+   "why_it_matters": "Governance and export-control scrutiny can drive Nvidia and AI-complex volatility. Nvidia options activity is running well below normal.",
+   "source": "Cboe post"
+  },
+  {
+   "when_vienna": "Wed 02 Dec (time not stated)",
+   "event": "Nvidia general counsel closed-door meeting; Five Below earnings",
+   "why_it_matters": "Further Nvidia scrutiny headlines. Five Below is a retail read with heavy call buying ahead of the report.",
+   "source": "Cboe post"
+  }
+ ],
+ "outlook": {
+  "next_day": {
+   "lower_pct": -1.6,
+   "upper_pct": 1.6,
+   "confidence": "Low",
+   "confidence_reason": "VIX is 21.96 and VXN is 30.46, so both are still elevated after falling. Recent daily moves have been large and Nvidia testimony headlines can hit any time. The base rate for the 20 to 25 VIX regime has wide tails.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 26,
+     "text": "Nvidia testimony or hawkish jobs data revives the AI selloff and the Nasdaq-100 gives back the three-session rebound.",
+     "invalidation": "Nvidia and semiconductors hold firm through the testimony and VXN keeps falling."
+    },
+    {
+     "name": "Base",
+     "prob": 46,
+     "text": "Choppy trade between the cut points as month-end flows fade and traders wait for Thursday's public hearing and Friday's payrolls.",
+     "invalidation": "A close beyond either cut point."
+    },
+    {
+     "name": "Bull",
+     "prob": 28,
+     "text": "Rebound continues with AI infrastructure and software leading and vol compressing further.",
+     "invalidation": "JOLTS or ISM pushes the 2-year yield sharply higher and tech reverses."
+    }
+   ],
+   "history_probs": {
+    "bear": 18.3,
+    "base": 66.0,
+    "bull": 15.7,
+    "n": 1286
+   },
+   "probs_normalized": {
+    "bear": 26.0,
+    "base": 46.0,
+    "bull": 28.0
+   }
+  },
+  "next_week": {
+   "lower_pct": -4.0,
+   "upper_pct": 4.5,
+   "confidence": "Low",
+   "confidence_reason": "The week holds the public Nvidia hearing, Friday's payrolls and the run-up to the 9 Dec FOMC. VXN at 30.46 is well above calm levels and VIX at 21.96 is still above 20.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 25,
+     "text": "Hearing fallout, a strong jobs print that lifts January hike odds, or a failed rebound drives a renewed tech selloff.",
+     "invalidation": "Payrolls near the 94K consensus (unofficial) with yields steady and Nvidia stable."
+    },
+    {
+     "name": "Base",
+     "prob": 46,
+     "text": "Range trade with tech leading modestly as vol keeps easing into the FOMC.",
+     "invalidation": "A weekly move beyond either cut point."
+    },
+    {
+     "name": "Bull",
+     "prob": 29,
+     "text": "Hearings pass without new damage and dip buying continues, with SPX skew and short-dated vol fading further.",
+     "invalidation": "New credit or regulatory action against Nvidia, or VXN reversing higher."
+    }
+   ],
+   "history_probs": {
+    "bear": 15.6,
+    "base": 73.8,
+    "bull": 10.7,
+    "n": 1285
+   },
+   "probs_normalized": {
+    "bear": 25.0,
+    "base": 46.0,
+    "bull": 29.0
+   }
+  },
+  "next_month": {
+   "lower_pct": -6.0,
+   "upper_pct": 7.0,
+   "confidence": "Low",
+   "confidence_reason": "The same-regime base rate has a fat left tail. Credit spreads and rate expectations remain restrictive, and the 9 Dec FOMC, 10 Dec CPI and AI-trade questions all fall inside the month.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 25,
+     "text": "AI unwind resumes, hikes extend beyond December and credit spreads widen again.",
+     "invalidation": "Inflation data cools and the January hike odds fall well below 54.5%."
+    },
+    {
+     "name": "Base",
+     "prob": 42,
+     "text": "Choppy recovery as volatility normalises and the market digests the December hike.",
+     "invalidation": "A monthly move beyond either cut point."
+    },
+    {
+     "name": "Bull",
+     "prob": 33,
+     "text": "Governance fears around Nvidia fade, the hike is absorbed and the rebound extends into year-end.",
+     "invalidation": "VIX back above 28 or the 10-year yield rising well above 4.94%."
+    }
+   ],
+   "history_probs": {
+    "bear": 24.6,
+    "base": 59.0,
+    "bull": 16.4,
+    "n": 1281
+   },
+   "probs_normalized": {
+    "bear": 25.0,
+    "base": 42.0,
+    "bull": 33.0
+   }
+  }
+ },
+ "fan_reason": "VIX at 21.96 and VXN at 30.46 are both lower but still elevated, and the options market is pricing wider moves than a calm tape. Nvidia hearings and the jobs data are bear risks, while falling vol and dip buying support the bull side.",
+ "record_comment": "Next-day Brier is 0.637 against 0.647 for history, so the record is slightly better than history. The top pick was right 5 of 11 times, and the heavy base-case weights missed the large bull days of +2.61%.",
+ "watch_list": [
+  "JOLTS and ISM at 16:00 CET and the 2-year yield reaction",
+  "Nvidia testimony headlines on 1 Dec and the public hearing on 3 Dec",
+  "VXN versus VIX gap and COR1M after the rebound",
+  "Whether the Nasdaq-100 can lead without Nvidia"
+ ],
+ "memory_update": {
+  "running_thesis": "The AI trade and Nvidia scrutiny drive the Nasdaq-100. It closed at 27065.43 (+1.27%) on 30 Nov, led by tech without Nvidia. VIX 21.96, VXN 30.46, COR1M 18.25, all falling. The 10-year is 4.93%. A December hike is priced at 94.5% (Kalshi) and 95.2% (Polymarket); January hike 54.5% on Kalshi. Huang testifies 1 Dec (closed) and 3 Dec (public). JOLTS 1 Dec, jobs 4 Dec, FOMC 9 Dec, CPI 10 Dec.",
+  "open_questions": [
+   "Does the rebound hold through the Nvidia hearings?",
+   "Do JOLTS and payrolls move January hike odds above 54.5%?",
+   "Does the VXN premium over VIX keep narrowing?",
+   "Does the 10-year rise above 4.94% and pressure tech?"
+  ],
+  "themes": {
+   "Nvidia leadership, scrutiny and credit": "Active; Huang hearings 1 and 3 Dec, general counsel 2 Dec, CreditWatch negative, outlook cut",
+   "AI trade rebound": "Active; tech led on 30 Nov without Nvidia, Anthropic up nearly 16%, premarket Nvidia stake and SpaceX items are headlines",
+   "Fed hikes and yields": "Echo; December hike about 95% priced, January 54.5% on Kalshi, 10-year 4.93%",
+   "Volatility and implied correlation": "Easing; VIX 21.96, VXN 30.46, COR1M 18.25, SKEW 148.46 rising, VXN premium persists",
+   "Month-end and holiday flows": "30 Nov rally may include rebalancing distortion",
+   "Oil and Gulf risks": "Fading; official data stale to 24 Nov, headlines unverified",
+   "Credit": "HY OAS 3.68 on 27 Nov, down from 3.77"
+  }
+ },
+ "id": "2026-12-01-daily",
+ "slot": "daily",
+ "slot_label": "Daily (08:30 New York)",
+ "made_utc": "2026-12-01T13:31:48.218081+00:00",
+ "ref_date": "2026-11-30",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 38169,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 7001
+ },
+ "number_flags": [],
+ "posts_used": [
+  {
+   "title": "Good Riddance November! Bring on a Fresh Start",
+   "url": "https://www.cboe.com/insights/posts/good-riddance-november-bring-on-a-fresh-start",
+   "date": "2026-11-30",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Daily Take"
+  },
+  {
+   "title": "Call It Wall Street\u2019s Turkey of a Trading Day",
+   "url": "https://www.cboe.com/insights/posts/call-it-wall-streets-turkey-of-a-trading-day/",
+   "date": "2026-11-25",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Daily Take"
+  },
+  {
+   "title": "Week of 11/30/2026: VIX\u00ae Falls, but the Options Market Isn't Buying the Rebound",
+   "url": "https://www.cboe.com/insights/posts/week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound",
+   "date": "2026-11-30",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Macro Volatility Digest"
+  },
+  {
+   "title": "Week of 11/23/2026: VIX\u00ae Jumps to 1-Year High, but No Panic as AI Trade Unwinds",
+   "url": "https://www.cboe.com/insights/posts/week-of-11-23-2026-vix-jumps-to-1-year-high-but-no-panic-as-ai-trade-unwinds/",
+   "date": "2026-11-23",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Macro Volatility Digest"
+  },
+  {
+   "title": "Liquidity, Success Rates and Mark-Outs: An Evolving Picture in European Periodic Auctions",
+   "url": "https://www.cboe.com/insights/posts/liquidity-success-rates-and-mark-outs-an-evolving-picture-in-european-periodic-auctions/",
+   "date": "2026-11-24",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  },
+  {
+   "title": "Monday\u2019s Euphoria Ends with Tuesday\u2019s Hangover",
+   "url": "https://www.cboe.com/insights/posts/mondays-euphoria-ends-with-tuesdays-hangover/",
+   "date": "2026-11-24",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  }
+ ]
+}
