@@ -1,10 +1,10 @@
 {
- "running_thesis": "AI trade rebound with Nvidia scrutiny. The Nasdaq-100 closed at 27523.77 (+1.69%) on 1 Dec, led by chips. VIX 19.26, VXN 27.26, COR1M 14.42, SKEW 152.58 rising. S&P 500 and Dow back above 200-day averages. December hike about 94% priced; January hike 60.5% on Kalshi. 10-year 4.93% on 30 Nov. Huang public hearing 3 Dec, jobs 4 Dec, FOMC 9 Dec, CPI 10 Dec. Premarket weakness on 2 Dec is headline-only.",
+ "running_thesis": "The AI rebound stalled on 2 Dec. The Nasdaq-100 closed at 27367.56 (-0.57%) as Nvidia led a retreat after Huang's closed-door testimony. VIX 18.38, VXN 26.46, VXN minus VIX 8.08, COR1M 12.38, SKEW 152.8. The Dow gained seven straight days and the broad market is rotating. The 10-year was 5.06% on 1 Dec. December hike about 95% priced, January 60.5% on Kalshi. Huang public hearing 3 Dec, ISM Services 3 Dec, jobs 4 Dec, FOMC 9 Dec, CPI 10 Dec. Premarket weakness is headline-only.",
  "open_questions": [
-  "Does the rebound hold through the Nvidia hearings?",
+  "Does the Huang public hearing add Nvidia scrutiny or ease it?",
   "Do ISM Services and payrolls lift January hike odds above 60.5%?",
-  "Does the VXN premium over VIX keep narrowing from 8.0 pts?",
-  "Does the 10-year move above 4.94% and pressure tech?"
+  "Does the VXN premium over VIX (8.08 pts) narrow again?",
+  "Does the 10-year above 5% pressure tech?"
  ],
  "themes": {
   "Fed hikes and rising yields": "continuing but echo; 9 Dec hike priced, yields fell on 19 Nov",
@@ -15,21 +15,21 @@
   "AI trade test (NVDA earnings, Anthropic IPO)": "new, headline-only so far",
   "NVDA leadership change and earnings": "strengthening, price and options evidence on 16 Nov",
   "AI trade test (Nvidia earnings, Anthropic IPO)": "active; Anthropic IPO is headline-only",
-  "Volatility and implied correlation": "Easing; VIX 19.26, VXN 27.26, COR1M 14.42, SKEW rising",
+  "Volatility and implied correlation": "Easing; VIX 18.38, VXN 26.46, COR1M 12.38, SKEW 152.8",
   "Nvidia leadership change and earnings": "strengthening; price, options and retail-positioning evidence; earnings after the close Tue 17 Nov",
   "Tech volatility and implied correlation": "elevated; VXN 33.12, COR1M 23.24 rising",
   "Nvidia earnings and leadership change": "new evidence: results and guidance beat; succession questions remain",
   "AI trade test (Anthropic IPO)": "active; debut Thursday",
-  "Oil": "fading; official data stale to 17 Nov, shipping-risk headlines unverified",
-  "Credit": "HY OAS 3.6 on 30 Nov, easing",
+  "Oil": "Fading; WTI 86.72 and Brent 98.28 on 1 Dec, official inventory data stale to 20 Nov",
+  "Credit": "HY OAS 3.51 on 1 Dec, easing",
   "Nvidia leadership, earnings and scrutiny": "continuing; probes and succession open, overshadowed by wider AI selloff",
   "Healthcare and Dow weakness": "continuing; healthcare lost 2% or more on 19 Nov per Cboe",
   "AI trade test (Anthropic IPO, Nvidia, AMD)": "active; Anthropic debut reversed into a broad selloff, AMD allegations new",
   "Oil and Iran": "fading; official data stale to 17 Nov, Gulf headlines unverified",
   "AI trade unwind (Nvidia, Anthropic, AMD)": "active; rebound faded on 24 Nov, dip buying on 25 Nov, premarket rebound headlines unverified",
-  "Fed hikes and yields": "Echo; December hike about 94% priced, January 60.5% on Kalshi",
+  "Fed hikes and yields": "Echo; December hike about 95% priced, January 60.5%, 10-year 5.06% on 1 Dec",
   "Broad index correction": "S&P 500 and Dow back out of correction per Cboe; Nasdaq Composite still about 13% below peak",
-  "Nvidia leadership and scrutiny": "Continuing; hearings 2 and 3 Dec, credit actions open",
+  "Nvidia leadership and scrutiny": "Active; hearings, general counsel, CreditWatch negative, Moody's outlook cut, Nvidia volume light, Alphabet scrutiny new",
   "Broad index correction and volatility": "VIX 35.89, VXN 45.25, COR1M 36.05; contagion broad",
   "ANT options": "listed 23 Nov; weeklies expected 25 Nov",
   "Nvidia leadership and the AI trade": "active; Huang reinstated per 8-K, Nvidia +31.5% on 23 Nov per Cboe, premarket fade headlines unverified",
@@ -42,8 +42,10 @@
   "Nvidia leadership, scrutiny and credit": "Active; Huang hearings 1 and 3 Dec, general counsel 2 Dec, CreditWatch negative, outlook cut",
   "Holiday thin trading": "27 Nov half-day gain may reverse; first full session is 30 Nov",
   "AI trade unwind and rebound": "Active; rebound on 27 Nov, Anthropic IPO weak after debut, testimony headlines unverified",
-  "AI trade rebound": "Active; chips led on 1 Dec, third up session, premarket fade headlines unverified",
+  "AI trade rebound": "Stalled on 2 Dec after three up sessions; premarket weakness headline-only",
   "Month-end and holiday flows": "30 Nov rally may include rebalancing distortion",
-  "Technical recovery": "S&P 500 and Dow above 200-day averages; Nasdaq Composite 1.6% below"
+  "Technical recovery": "S&P 500 and Dow above 200-day averages; Nasdaq Composite 1.6% below as of 1 Dec",
+  "Rotation and breadth": "Dow seven straight gains, two-thirds of S&P 500 stocks advanced on 2 Dec",
+  "Earnings reactions": "Macy's and MongoDB fell on outlook despite beats"
  }
 }

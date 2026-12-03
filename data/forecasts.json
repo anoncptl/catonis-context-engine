@@ -646,7 +646,15 @@
    "bull": 19.4,
    "n": 963
   },
-  "status": "open"
+  "status": "resolved",
+  "ref_close": 26214.17,
+  "end_date": "2026-12-02",
+  "end_close": 27367.56,
+  "change_pct": 4.4,
+  "outcome": "base",
+  "brier": 0.5222,
+  "brier_equal": 0.6667,
+  "brier_history": 0.1845
  },
  {
   "id": "2026-11-24|next_month",
@@ -1000,7 +1008,15 @@
    "bull": 6.5,
    "n": 2091
   },
-  "status": "open"
+  "status": "resolved",
+  "ref_close": 27523.77,
+  "end_date": "2026-12-02",
+  "end_close": 27367.56,
+  "change_pct": -0.57,
+  "outcome": "base",
+  "brier": 0.2906,
+  "brier_equal": 0.6667,
+  "brier_history": 0.034
  },
  {
   "id": "2026-12-01|next_week",
@@ -1039,6 +1055,75 @@
    "bear": 22.0,
    "base": 54.0,
    "bull": 24.0
+  },
+  "history_probs": {
+   "bear": 12.8,
+   "base": 79.7,
+   "bull": 7.6,
+   "n": 2085
+  },
+  "status": "open"
+ },
+ {
+  "id": "2026-12-02|next_day",
+  "brief": "2026-12-03-daily",
+  "made_utc": "2026-12-03T13:32:14.780383+00:00",
+  "horizon": "next_day",
+  "sessions": 1,
+  "metric": "Nasdaq-100 % change",
+  "ref_date": "2026-12-02",
+  "lower_pct": -1.8,
+  "upper_pct": 1.8,
+  "probs": {
+   "bear": 25.0,
+   "base": 51.0,
+   "bull": 24.0
+  },
+  "history_probs": {
+   "bear": 8.5,
+   "base": 85.0,
+   "bull": 6.5,
+   "n": 2092
+  },
+  "status": "open"
+ },
+ {
+  "id": "2026-12-02|next_week",
+  "brief": "2026-12-03-daily",
+  "made_utc": "2026-12-03T13:32:14.780383+00:00",
+  "horizon": "next_week",
+  "sessions": 5,
+  "metric": "Nasdaq-100 % change",
+  "ref_date": "2026-12-02",
+  "lower_pct": -4.0,
+  "upper_pct": 4.5,
+  "probs": {
+   "bear": 25.0,
+   "base": 48.0,
+   "bull": 27.0
+  },
+  "history_probs": {
+   "bear": 6.6,
+   "base": 90.1,
+   "bull": 3.3,
+   "n": 2091
+  },
+  "status": "open"
+ },
+ {
+  "id": "2026-12-02|next_month",
+  "brief": "2026-12-03-daily",
+  "made_utc": "2026-12-03T13:32:14.780383+00:00",
+  "horizon": "next_month",
+  "sessions": 21,
+  "metric": "Nasdaq-100 % change",
+  "ref_date": "2026-12-02",
+  "lower_pct": -6.0,
+  "upper_pct": 7.0,
+  "probs": {
+   "bear": 23.0,
+   "base": 52.0,
+   "bull": 25.0
   },
   "history_probs": {
    "bear": 12.8,
