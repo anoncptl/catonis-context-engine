@@ -1,10 +1,10 @@
 {
- "running_thesis": "The AI rebound stalled on 2 Dec. The Nasdaq-100 closed at 27367.56 (-0.57%) as Nvidia led a retreat after Huang's closed-door testimony. VIX 18.38, VXN 26.46, VXN minus VIX 8.08, COR1M 12.38, SKEW 152.8. The Dow gained seven straight days and the broad market is rotating. The 10-year was 5.06% on 1 Dec. December hike about 95% priced, January 60.5% on Kalshi. Huang public hearing 3 Dec, ISM Services 3 Dec, jobs 4 Dec, FOMC 9 Dec, CPI 10 Dec. Premarket weakness is headline-only.",
+ "running_thesis": "The AI rebound resumed on 3 Dec: the Nasdaq-100 closed at 27610.99 (+0.89%) after Huang's Senate hearing, led by chips and cybersecurity. VIX 18.46, VXN 26.46, gap 8.0, COR1M 11.36, SKEW 155.07. The 10-year is 5.08%. BLS November payrolls show -6 thousand with unemployment at 4.0%. December hike about 94% priced, January 60.5% on Kalshi. An unverified OpenAI revenue headline weighs on premarket. FOMC 9 Dec, Broadcom 9 Dec after close, CPI 10 Dec.",
  "open_questions": [
-  "Does the Huang public hearing add Nvidia scrutiny or ease it?",
-  "Do ISM Services and payrolls lift January hike odds above 60.5%?",
-  "Does the VXN premium over VIX (8.08 pts) narrow again?",
-  "Does the 10-year above 5% pressure tech?"
+  "Does the weak payroll print cut January hike odds below 60.5%?",
+  "Does the OpenAI headline get confirmed and extend the AI selloff?",
+  "Does the 10-year above 5% pressure tech into the FOMC?",
+  "Does the VXN premium over VIX (8.0 pts) narrow?"
  ],
  "themes": {
   "Fed hikes and rising yields": "continuing but echo; 9 Dec hike priced, yields fell on 19 Nov",
@@ -20,14 +20,14 @@
   "Tech volatility and implied correlation": "elevated; VXN 33.12, COR1M 23.24 rising",
   "Nvidia earnings and leadership change": "new evidence: results and guidance beat; succession questions remain",
   "AI trade test (Anthropic IPO)": "active; debut Thursday",
-  "Oil": "Fading; WTI 86.72 and Brent 98.28 on 1 Dec, official inventory data stale to 20 Nov",
-  "Credit": "HY OAS 3.51 on 1 Dec, easing",
+  "Oil": "Fading; official data stale to 1 Dec, Middle East headlines unverified",
+  "Credit": "HY OAS 3.48 on 2 Dec, easing",
   "Nvidia leadership, earnings and scrutiny": "continuing; probes and succession open, overshadowed by wider AI selloff",
   "Healthcare and Dow weakness": "continuing; healthcare lost 2% or more on 19 Nov per Cboe",
   "AI trade test (Anthropic IPO, Nvidia, AMD)": "active; Anthropic debut reversed into a broad selloff, AMD allegations new",
   "Oil and Iran": "fading; official data stale to 17 Nov, Gulf headlines unverified",
   "AI trade unwind (Nvidia, Anthropic, AMD)": "active; rebound faded on 24 Nov, dip buying on 25 Nov, premarket rebound headlines unverified",
-  "Fed hikes and yields": "Echo; December hike about 95% priced, January 60.5%, 10-year 5.06% on 1 Dec",
+  "Fed hikes and yields": "Echo; December hike about 94% priced, January 60.5%, 10-year 5.08%",
   "Broad index correction": "S&P 500 and Dow back out of correction per Cboe; Nasdaq Composite still about 13% below peak",
   "Nvidia leadership and scrutiny": "Active; hearings, general counsel, CreditWatch negative, Moody's outlook cut, Nvidia volume light, Alphabet scrutiny new",
   "Broad index correction and volatility": "VIX 35.89, VXN 45.25, COR1M 36.05; contagion broad",
@@ -45,7 +45,11 @@
   "AI trade rebound": "Stalled on 2 Dec after three up sessions; premarket weakness headline-only",
   "Month-end and holiday flows": "30 Nov rally may include rebalancing distortion",
   "Technical recovery": "S&P 500 and Dow above 200-day averages; Nasdaq Composite 1.6% below as of 1 Dec",
-  "Rotation and breadth": "Dow seven straight gains, two-thirds of S&P 500 stocks advanced on 2 Dec",
-  "Earnings reactions": "Macy's and MongoDB fell on outlook despite beats"
+  "Rotation and breadth": "Dow streak ended at seven on 3 Dec",
+  "Earnings reactions": "Strong results with softer guidance punished, e.g. Macy's and MongoDB on 2 Dec",
+  "Nvidia scrutiny and AI trade test": "Continuing; Nvidia -0.76% on 3 Dec while AMD, Micron and SanDisk rose, OpenAI headline unverified",
+  "Volatility and correlation": "VIX 18.46, VXN 26.46, COR1M 11.36 low, SKEW 155.07 rising",
+  "Quantum scare and crypto": "New; Bitcoin below $51,000, cybersecurity rallied",
+  "Labor data": "New; BLS November payrolls -6 thousand, unemployment 4.0%"
  }
 }

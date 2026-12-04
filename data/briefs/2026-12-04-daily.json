@@ -1,0 +1,296 @@
+{
+ "headline": "AI stocks rebound on 3 Dec; payrolls print and an OpenAI headline test the open",
+ "what_happened": {
+  "summary": "The Nasdaq-100 closed at 27610.99 on 3 Dec, up 0.89%. An early selloff on quantum-encryption fears and Huang's Senate hearing reversed as buyers took cybersecurity and AI names. The S&P 500 gained 0.06% and the Dow fell 0.20%, ending a seven-day winning streak.",
+  "market_action": "Nvidia recovered most of its early losses and closed down 0.76%. AMD rose 7%, Micron 5.8% and SanDisk more than 12%, so the AI bid reached beyond Nvidia. VIX closed at 18.46 (+0.44%), VXN was flat at 26.46 and COR1M fell to 11.36.",
+  "macro": "The BLS data block shows November payrolls at -6 thousand and unemployment at 4.0%, down from 4.1%. The unofficial consensus was 92K and 4.1%. Weekly jobless claims fell to 181,000. The 10-year yield closed at 5.08% and a December 25 bp hike is priced at 94.5% on Kalshi and 94.3% on Polymarket.",
+  "geopolitics": "Not covered by the sources. Official oil data is stale to 1 Dec: WTI 86.72 and Brent 98.28.",
+  "company_news": "Anthropic rose 8.28% to a record close of 121.04. Bitcoin fell below $51,000 after an NSA quantum warning. Strategy lost 15.5% and Coinbase 10%. Palo Alto gained 14% and Cloudflare 13%. Gold rose 2.5%."
+ },
+ "unconfirmed": [
+  "Headlines say futures are lower and Nvidia, Oracle, Broadcom and AMD are falling on a report that OpenAI revenue stalled at $50 billion.",
+  "A headline says Congress needs a funding deal by the weekend to avoid a government shutdown.",
+  "A headline says Trump will resume Israeli strikes on Iran after a new government forms."
+ ],
+ "dominant_driver": "Single-stock or sector news",
+ "driver_reason": "AI and crypto-linked single stocks set the 3 Dec tape, and the unverified OpenAI headline points to more of the same at the open. VIX at 18.46 (+0.44%) and VXN at 26.46 (flat) share the same 3 Dec date, and the 8.0 point gap says tech carries more of the stress than the broad market. SKEW rose to 155.07 (+1.49%) while VIX stayed low, so tail hedging is building.",
+ "leader": "QQQ",
+ "leader_reason": "The Nasdaq-100 rose 0.89% on 3 Dec against 0.06% for the S&P 500. The five-session lead is 1.62 pct pts, though the last FRED-measured session (2 Dec) was -0.53 pct pts. VXN minus VIX is 8.0 and COR1M is low at 11.36, which points to stock-specific moves led by tech.",
+ "overlap_with_previous": {
+  "continuing": [
+   "Nvidia scrutiny and the AI trade test",
+   "Fed hike pricing: December about 94% priced, January 60.5% on Kalshi",
+   "Volatility easing from the 20 Nov peak, with VXN still far above VIX",
+   "Rotation and breadth, with the Dow's seven-day streak now broken"
+  ],
+  "new": [
+   "Quantum-encryption scare hitting crypto and lifting cybersecurity",
+   "BLS November payrolls at -6 thousand with unemployment at 4.0%",
+   "Premarket OpenAI revenue headline (unverified)",
+   "SKEW rising to 155.07"
+  ],
+  "fading": [
+   "Huang hearing as a standalone driver, since Nvidia recovered in the session",
+   "Oil, with official data stale"
+  ],
+  "echo_check": "The Nvidia scrutiny and Fed hike themes repeat with little new evidence. The OpenAI headline is new but unverified, so it carries no weight on its own."
+ },
+ "scheduled_events": [
+  {
+   "when_vienna": "Fri 04 Dec 14:30",
+   "event": "Employment Situation (November)",
+   "why_it_matters": "The BLS data block shows payrolls -6 thousand and unemployment 4.0%. The unofficial consensus was 92K and 4.1%. January hike odds of 60.5% may react to this mix.",
+   "source": "BLS"
+  },
+  {
+   "when_vienna": "Fri 04 Dec 16:00",
+   "event": "Prelim UoM Consumer Sentiment and inflation expectations",
+   "why_it_matters": "Unofficial consensus is 53.4 against a prior of 51.0. Inflation expectations were previously 4.3% and feed the rate path.",
+   "source": "Consensus (unofficial)"
+  },
+  {
+   "when_vienna": "Mon 07 Dec 19:00",
+   "event": "3-Year Treasury auction",
+   "why_it_matters": "With the 10-year at 5.08%, weak demand could push yields higher and pressure long-duration tech.",
+   "source": "Treasury auction schedule"
+  },
+  {
+   "when_vienna": "Tue 08 Dec 14:30",
+   "event": "Productivity and Costs",
+   "why_it_matters": "Labor-cost data adds to the inflation picture before the FOMC.",
+   "source": "BLS"
+  },
+  {
+   "when_vienna": "Tue 08 Dec 19:00",
+   "event": "9-Year 11-Month Treasury auction ($39 billion)",
+   "why_it_matters": "A second read on yield demand ahead of the FOMC and CPI.",
+   "source": "Treasury auction schedule"
+  },
+  {
+   "when_vienna": "Wed 09 Dec 20:00",
+   "event": "FOMC decision with projections (Broadcom and Adobe report after the close)",
+   "why_it_matters": "A 25 bp hike is near fully priced. Projections and tone matter more, and Broadcom is an AI read-through the same evening. CPI follows Thu 10 Dec 14:30.",
+   "source": "FOMC calendar and earnings calendar"
+  }
+ ],
+ "outlook": {
+  "next_day": {
+   "lower_pct": -1.6,
+   "upper_pct": 1.6,
+   "confidence": "Low",
+   "confidence_reason": "VIX at 18.46 matches a regime whose same-regime 10th to 90th percentile range is -1.62 to 1.51. VXN at 26.46 is higher than that regime implies for tech, and the payrolls print plus the unverified OpenAI headline widen the spread of outcomes.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 26,
+     "text": "AI payoff worries spread from the OpenAI headline and tech sells off. The payrolls mix pushes yields higher.",
+     "invalidation": "Nvidia, Broadcom and AMD hold up and VXN falls below VIX plus 8."
+    },
+    {
+     "name": "Base",
+     "prob": 49,
+     "text": "Dip buyers absorb the premarket weakness again and the index finishes inside the range. Pre-FOMC caution caps follow-through.",
+     "invalidation": "A close beyond either cut point."
+    },
+    {
+     "name": "Bull",
+     "prob": 25,
+     "text": "Softer payrolls trim January hike odds, yields ease and the 3 Dec chip and cybersecurity bid extends.",
+     "invalidation": "The 10-year climbs further above 5.08% and Nvidia leads lower."
+    }
+   ],
+   "history_probs": {
+    "bear": 10.3,
+    "base": 81.1,
+    "bull": 8.6,
+    "n": 2093
+   },
+   "probs_normalized": {
+    "bear": 26.0,
+    "base": 49.0,
+    "bull": 25.0
+   }
+  },
+  "next_week": {
+   "lower_pct": -4.0,
+   "upper_pct": 4.5,
+   "confidence": "Low",
+   "confidence_reason": "The FOMC on 9 Dec, CPI on 10 Dec, Broadcom earnings and a possible funding-deadline headline all fall in the window. VIX at 18.46 is calm and VXN at 26.46 is not, and SKEW at 155.07 shows hedging demand.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 24,
+     "text": "A hawkish FOMC or hot CPI lifts yields, and AI worries return after a weak Broadcom read.",
+     "invalidation": "A dovish dot plot with yields falling."
+    },
+    {
+     "name": "Base",
+     "prob": 50,
+     "text": "The hike is delivered as priced and the index drifts within the range as it digests events.",
+     "invalidation": "A weekly move beyond either cut point."
+    },
+    {
+     "name": "Bull",
+     "prob": 26,
+     "text": "A hike without hawkish surprises removes event risk, and AI leaders extend the rebound with VXN falling toward VIX.",
+     "invalidation": "VXN rises back toward 30."
+    }
+   ],
+   "history_probs": {
+    "bear": 6.6,
+    "base": 90.1,
+    "bull": 3.3,
+    "n": 2091
+   },
+   "probs_normalized": {
+    "bear": 24.0,
+    "base": 50.0,
+    "bull": 26.0
+   }
+  },
+  "next_month": {
+   "lower_pct": -6.0,
+   "upper_pct": 7.0,
+   "confidence": "Low",
+   "confidence_reason": "The window holds a hike cycle with a 10-year yield above 5%, the AI scrutiny story and the year-end calendar. Same-regime history leans slightly positive with a median of 1.46, but VXN at 26.46 argues for wide cuts.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 24,
+     "text": "Hikes continue, yields rise and the AI spending debate drives another leg down in tech.",
+     "invalidation": "Hike odds for January and March fall and the 10-year moves back under 5%."
+    },
+    {
+     "name": "Base",
+     "prob": 50,
+     "text": "Range trading with rotation between AI leaders and the broad market.",
+     "invalidation": "A monthly move beyond either cut point."
+    },
+    {
+     "name": "Bull",
+     "prob": 26,
+     "text": "Hike pricing peaks and AI leaders recover as volatility keeps easing.",
+     "invalidation": "Credit spreads widen from 3.48 and VIX returns above 25."
+    }
+   ],
+   "history_probs": {
+    "bear": 12.8,
+    "base": 79.7,
+    "bull": 7.6,
+    "n": 2085
+   },
+   "probs_normalized": {
+    "bear": 24.0,
+    "base": 50.0,
+    "bull": 26.0
+   }
+  }
+ },
+ "fan_reason": "VIX at 18.46 is calm, but VXN at 26.46 and SKEW at 155.07 show tech risk and hedging demand, so the lean is toward a wide, symmetric range. Bear risks are the AI headline and yields above 5%. Bull risks are softer payrolls and continued chip buying.",
+ "record_comment": "Next-day Brier is 0.604 against 0.598 for history, so calibration is in line. Next-week Brier is 0.615 against 0.668 for history, and two recent weekly calls missed a +6.00% bull outcome.",
+ "watch_list": [
+  "Reaction of Nvidia, AMD and Broadcom to the OpenAI headline at the open",
+  "Two-year and 10-year yields after payrolls versus the 5.08% close",
+  "January hike odds on Kalshi versus 60.5%",
+  "VXN minus VIX versus the 8.0 gap"
+ ],
+ "memory_update": {
+  "running_thesis": "The AI rebound resumed on 3 Dec: the Nasdaq-100 closed at 27610.99 (+0.89%) after Huang's Senate hearing, led by chips and cybersecurity. VIX 18.46, VXN 26.46, gap 8.0, COR1M 11.36, SKEW 155.07. The 10-year is 5.08%. BLS November payrolls show -6 thousand with unemployment at 4.0%. December hike about 94% priced, January 60.5% on Kalshi. An unverified OpenAI revenue headline weighs on premarket. FOMC 9 Dec, Broadcom 9 Dec after close, CPI 10 Dec.",
+  "open_questions": [
+   "Does the weak payroll print cut January hike odds below 60.5%?",
+   "Does the OpenAI headline get confirmed and extend the AI selloff?",
+   "Does the 10-year above 5% pressure tech into the FOMC?",
+   "Does the VXN premium over VIX (8.0 pts) narrow?"
+  ],
+  "themes": {
+   "Nvidia scrutiny and AI trade test": "Continuing; Nvidia -0.76% on 3 Dec while AMD, Micron and SanDisk rose, OpenAI headline unverified",
+   "Fed hikes and yields": "Echo; December hike about 94% priced, January 60.5%, 10-year 5.08%",
+   "Volatility and correlation": "VIX 18.46, VXN 26.46, COR1M 11.36 low, SKEW 155.07 rising",
+   "Quantum scare and crypto": "New; Bitcoin below $51,000, cybersecurity rallied",
+   "Labor data": "New; BLS November payrolls -6 thousand, unemployment 4.0%",
+   "Rotation and breadth": "Dow streak ended at seven on 3 Dec",
+   "Oil": "Fading; official data stale to 1 Dec, Middle East headlines unverified",
+   "Credit": "HY OAS 3.48 on 2 Dec, easing",
+   "Earnings reactions": "Strong results with softer guidance punished, e.g. Macy's and MongoDB on 2 Dec"
+  }
+ },
+ "id": "2026-12-04-daily",
+ "slot": "daily",
+ "slot_label": "Daily (08:30 New York)",
+ "made_utc": "2026-12-04T13:32:11.046797+00:00",
+ "ref_date": "2026-12-03",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read_input_tokens": 0,
+  "input_tokens": 86383,
+  "cache_creation_input_tokens": 0,
+  "output_tokens": 13045
+ },
+ "number_flags": [],
+ "posts_used": [
+  {
+   "title": "Crypto\u2019s Pain is Cybersecurity\u2019s Gain",
+   "url": "https://www.cboe.com/insights/posts/cryptos-pain-is-cybersecuritys-gain/",
+   "date": "2026-12-03",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Daily Take"
+  },
+  {
+   "title": "Nvidia Keeps Wall Street on Edge",
+   "url": "https://www.cboe.com/insights/posts/nvidia-keeps-wall-street-on-edge/",
+   "date": "2026-12-02",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Daily Take"
+  },
+  {
+   "title": "Week of 11/30/2026: VIX\u00ae Falls, but the Options Market Isn't Buying the Rebound",
+   "url": "https://www.cboe.com/insights/posts/week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound",
+   "date": "2026-11-30",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Macro Volatility Digest"
+  },
+  {
+   "title": "Week of 11/23/2026: VIX\u00ae Jumps to 1-Year High, but No Panic as AI Trade Unwinds",
+   "url": "https://www.cboe.com/insights/posts/week-of-11-23-2026-vix-jumps-to-1-year-high-but-no-panic-as-ai-trade-unwinds/",
+   "date": "2026-11-23",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Macro Volatility Digest"
+  },
+  {
+   "title": "Index Insights: November 2026",
+   "url": "https://www.cboe.com/insights/posts/index-insights-november-2026/",
+   "date": "2026-12-03",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "new"
+  },
+  {
+   "title": "Introducing Level Up with LIZ & JNY: Live from the Floor at Cboe",
+   "url": "https://www.cboe.com/insights/posts/introducing-level-up-with-liz-jny-live-from-the-floor-at-cboe/",
+   "date": "2026-12-03",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "new"
+  },
+  {
+   "title": "Cboe Unveils New Customer Experience Center at Chicago Trading Floor",
+   "url": "https://www.cboe.com/insights/posts/cboe-unveils-new-customer-experience-center-at-chicago-trading-floor/",
+   "date": "2026-12-03",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "new"
+  },
+  {
+   "title": "From the Shadows: Cboe\u2019s RPI and the Advantage of Premium Products in a Non-Displayed World",
+   "url": "https://www.cboe.com/insights/posts/from-the-shadows-cboes-rpi-and-the-advantage-of-premium-products-in-a-non-displayed-world/",
+   "date": "2026-12-03",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "new"
+  }
+ ]
+}
