@@ -1,10 +1,10 @@
 {
- "running_thesis": "The AI rebound resumed on 3 Dec: the Nasdaq-100 closed at 27610.99 (+0.89%) after Huang's Senate hearing, led by chips and cybersecurity. VIX 18.46, VXN 26.46, gap 8.0, COR1M 11.36, SKEW 155.07. The 10-year is 5.08%. BLS November payrolls show -6 thousand with unemployment at 4.0%. December hike about 94% priced, January 60.5% on Kalshi. An unverified OpenAI revenue headline weighs on premarket. FOMC 9 Dec, Broadcom 9 Dec after close, CPI 10 Dec.",
+ "running_thesis": "The AI rebound failed on 4 Dec. The Nasdaq-100 closed at 26895.39 (-2.59%) after the OpenAI revenue report, payrolls of -6.0k and Nvidia's disclosure of material control weaknesses (about -8%). The S&P 500 fell 1.5%. VIX 21.67, VXN 30.33, gap 8.66, COR1M 15.0. December hike about 97% priced, January 56.5% Kalshi. Tesla and SpaceX ended merger talks (8-K). Next: 10-year auction 8 Dec, FOMC and Broadcom 9 Dec, CPI 10 Dec.",
  "open_questions": [
-  "Does the weak payroll print cut January hike odds below 60.5%?",
-  "Does the OpenAI headline get confirmed and extend the AI selloff?",
-  "Does the 10-year above 5% pressure tech into the FOMC?",
-  "Does the VXN premium over VIX (8.0 pts) narrow?"
+  "Does Nvidia's filing problem spread further across AI names?",
+  "Does the weak payroll print cut January hike odds below 56.5%?",
+  "Does the FOMC signal a pause after December?",
+  "Does Broadcom's outlook calm or deepen AI spending doubts?"
  ],
  "themes": {
   "Fed hikes and rising yields": "continuing but echo; 9 Dec hike priced, yields fell on 19 Nov",
@@ -20,7 +20,7 @@
   "Tech volatility and implied correlation": "elevated; VXN 33.12, COR1M 23.24 rising",
   "Nvidia earnings and leadership change": "new evidence: results and guidance beat; succession questions remain",
   "AI trade test (Anthropic IPO)": "active; debut Thursday",
-  "Oil": "Fading; official data stale to 1 Dec, Middle East headlines unverified",
+  "Oil": "Fading; official data stale to 1 Dec, tanker headlines unverified",
   "Credit": "HY OAS 3.48 on 2 Dec, easing",
   "Nvidia leadership, earnings and scrutiny": "continuing; probes and succession open, overshadowed by wider AI selloff",
   "Healthcare and Dow weakness": "continuing; healthcare lost 2% or more on 19 Nov per Cboe",
@@ -48,8 +48,13 @@
   "Rotation and breadth": "Dow streak ended at seven on 3 Dec",
   "Earnings reactions": "Strong results with softer guidance punished, e.g. Macy's and MongoDB on 2 Dec",
   "Nvidia scrutiny and AI trade test": "Continuing; Nvidia -0.76% on 3 Dec while AMD, Micron and SanDisk rose, OpenAI headline unverified",
-  "Volatility and correlation": "VIX 18.46, VXN 26.46, COR1M 11.36 low, SKEW 155.07 rising",
+  "Volatility and correlation": "VIX 21.67, VXN 30.33, COR1M 15.0, all jumped on 4 Dec",
   "Quantum scare and crypto": "New; Bitcoin below $51,000, cybersecurity rallied",
-  "Labor data": "New; BLS November payrolls -6 thousand, unemployment 4.0%"
+  "Labor data": "Payrolls -6.0k, unemployment 4.0%, labor force shrank",
+  "Nvidia scrutiny and filing weakness": "Escalated; material weaknesses disclosed, hearings and probes open",
+  "AI spending doubts": "Active; OpenAI revenue report, Broadcom test on 9 Dec",
+  "Fed hikes and rates": "Echo; December hike priced near 97%, January 56.5%",
+  "Crypto": "Bitcoin below 50,000 on quantum and AI fears",
+  "Tesla and SpaceX": "New; merger talks ended per 8-K"
  }
 }
