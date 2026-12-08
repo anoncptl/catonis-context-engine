@@ -986,7 +986,15 @@
    "bull": 10.7,
    "n": 1285
   },
-  "status": "open"
+  "status": "resolved",
+  "ref_close": 27065.43,
+  "end_date": "2026-12-07",
+  "end_close": 26454.18,
+  "change_pct": -2.26,
+  "outcome": "base",
+  "brier": 0.4382,
+  "brier_equal": 0.6667,
+  "brier_history": 0.1044
  },
  {
   "id": "2026-11-30|next_month",
@@ -1263,7 +1271,15 @@
    "bull": 13.6,
    "n": 1287
   },
-  "status": "open"
+  "status": "resolved",
+  "ref_close": 26895.39,
+  "end_date": "2026-12-07",
+  "end_close": 26454.18,
+  "change_pct": -1.64,
+  "outcome": "base",
+  "brier": 0.4538,
+  "brier_equal": 0.6667,
+  "brier_history": 0.1308
  },
  {
   "id": "2026-12-04|next_week",
@@ -1302,6 +1318,75 @@
    "bear": 27.0,
    "base": 49.0,
    "bull": 24.0
+  },
+  "history_probs": {
+   "bear": 24.6,
+   "base": 59.1,
+   "bull": 16.4,
+   "n": 1283
+  },
+  "status": "open"
+ },
+ {
+  "id": "2026-12-07|next_day",
+  "brief": "2026-12-08-daily",
+  "made_utc": "2026-12-08T13:31:46.715365+00:00",
+  "horizon": "next_day",
+  "sessions": 1,
+  "metric": "Nasdaq-100 % change",
+  "ref_date": "2026-12-07",
+  "lower_pct": -1.8,
+  "upper_pct": 1.8,
+  "probs": {
+   "bear": 24.0,
+   "base": 50.0,
+   "bull": 26.0
+  },
+  "history_probs": {
+   "bear": 15.9,
+   "base": 70.5,
+   "bull": 13.6,
+   "n": 1288
+  },
+  "status": "open"
+ },
+ {
+  "id": "2026-12-07|next_week",
+  "brief": "2026-12-08-daily",
+  "made_utc": "2026-12-08T13:31:46.715365+00:00",
+  "horizon": "next_week",
+  "sessions": 5,
+  "metric": "Nasdaq-100 % change",
+  "ref_date": "2026-12-07",
+  "lower_pct": -4.0,
+  "upper_pct": 4.5,
+  "probs": {
+   "bear": 25.0,
+   "base": 49.0,
+   "bull": 26.0
+  },
+  "history_probs": {
+   "bear": 15.5,
+   "base": 73.8,
+   "bull": 10.6,
+   "n": 1287
+  },
+  "status": "open"
+ },
+ {
+  "id": "2026-12-07|next_month",
+  "brief": "2026-12-08-daily",
+  "made_utc": "2026-12-08T13:31:46.715365+00:00",
+  "horizon": "next_month",
+  "sessions": 21,
+  "metric": "Nasdaq-100 % change",
+  "ref_date": "2026-12-07",
+  "lower_pct": -6.0,
+  "upper_pct": 7.0,
+  "probs": {
+   "bear": 26.0,
+   "base": 49.0,
+   "bull": 25.0
   },
   "history_probs": {
    "bear": 24.6,
