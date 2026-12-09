@@ -1,10 +1,10 @@
 {
- "running_thesis": "The AI selloff extended on 7 Dec. The Nasdaq-100 closed at 26454.18 (-1.64%) and the S&P 500 fell 1.02%. Nvidia lost 6% and Micron fell on a downgrade. Tesla and SpaceX ended merger talks. VIX 23.26, VXN 32.44, gap 9.18, COR1M 18.4. December hike about 97.5% priced, January 55.5% on Kalshi. Next: FOMC Wed 9 Dec 20:00 CET, Broadcom and Adobe after the close, CPI Thu 10 Dec.",
+ "running_thesis": "The Nasdaq-100 rebounded 0.90% to 26691.38 on 8 Dec after losing 2.59% and 1.64% on 4 and 7 Dec. VIX 21.83, VXN 30.5, gap 8.67, COR1M 17.07. December hike priced about 98.5% (Kalshi), January 56.0%. Today: FOMC 20:00 CET, press conference 20:30 CET, Broadcom and Adobe after the close. Thursday: CPI 14:30 CET (consensus -0.1% m/m, unofficial), 29-year auction 19:00 CET, Costco after the close. AI spending doubts and Nvidia control weaknesses remain open.",
  "open_questions": [
-  "Does Nvidia's filing problem spread further across AI names?",
   "Does the FOMC signal a pause after December?",
   "Does Broadcom's outlook calm or deepen AI spending doubts?",
-  "Does CPI on 10 Dec move January hike odds from 55.5%?"
+  "Does CPI move January hike odds from 56.0%?",
+  "Does the Nvidia filing problem spread across AI names?"
  ],
  "themes": {
   "Fed hikes and rising yields": "continuing but echo; 9 Dec hike priced, yields fell on 19 Nov",
@@ -48,18 +48,19 @@
   "Rotation and breadth": "Dow streak ended at seven on 3 Dec",
   "Earnings reactions": "Strong results with softer guidance punished, e.g. Macy's and MongoDB on 2 Dec",
   "Nvidia scrutiny and AI trade test": "Continuing; Nvidia -0.76% on 3 Dec while AMD, Micron and SanDisk rose, OpenAI headline unverified",
-  "Volatility and correlation": "VIX 23.26, VXN 32.44, COR1M 18.4, all rising; skew steep in SPX and RTY",
+  "Volatility and correlation": "VIX 21.83, VXN 30.5, COR1M 17.07, all easing on 8 Dec; VIX9D 23.37 above VIX",
   "Quantum scare and crypto": "New; Bitcoin below $51,000, cybersecurity rallied",
   "Labor data": "Payrolls -6.0k, unemployment 4.0%, labor force shrank",
   "Nvidia scrutiny and filing weakness": "Escalated; material weaknesses disclosed, hearings and probes open",
   "AI spending doubts": "Active; OpenAI revenue report, Broadcom test on 9 Dec",
-  "Fed hikes and rates": "Echo; December hike about 97.5%, January 55.5%, 10-year 5.01%",
+  "Fed hikes and rates": "Echo; December hike about 98.5%, January 56.0%, 10-year 5.01%, 2-year 4.83%",
   "Crypto": "Bitcoin below 50,000 on quantum and AI fears",
-  "Tesla and SpaceX": "Talks ended per 8-K; Tesla fell more than 10%",
-  "AI spending doubts and Nvidia scrutiny": "Active echo; Nvidia -6% on 7 Dec, Micron downgrade new, Broadcom test on 9 Dec",
+  "Tesla and SpaceX": "Talks ended per 8-K; fading",
+  "AI spending doubts and Nvidia scrutiny": "Active echo; Broadcom test on 9 Dec, Micron downgrade on 7 Dec, no new Nvidia facts since 4 Dec",
   "Rotation to small caps": "RTY +12% YTD vs SPX +6%; RTY skew at 99th percentile",
-  "Oil and Hormuz": "Fading; official data stale to 1 Dec, Hormuz headlines unverified",
+  "Oil and Hormuz": "Fading; official data stale to 1 Dec, headlines unverified",
   "Anthropic Nasdaq-100 entry": "Headline-only: 21 Dec entry, state leaders want a delay",
-  "23x5 trading": "Started 7 Dec; overnight liquidity may be thin"
+  "23x5 trading": "Started 7 Dec; overnight liquidity may be thin",
+  "Treasury demand": "10-year auction bid-to-cover 2.64 vs 2.71 in September; 29-year auction 10 Dec"
  }
 }

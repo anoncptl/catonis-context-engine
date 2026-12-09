@@ -1,0 +1,288 @@
+{
+ "headline": "Fed hike day: Nasdaq-100 rebounds 0.90% as Broadcom and CPI loom",
+ "what_happened": {
+  "summary": "The Nasdaq-100 closed at 26691.38 on 8 Dec, up 0.90%, after losses of 2.59% on 4 Dec and 1.64% on 7 Dec. The S&P 500 close for 8 Dec is not yet in the data. On 7 Dec it fell 1.02% to 7222.54 as Nvidia lost another 6% and chip and AI names sold off. Tesla and SpaceX ended merger talks, and Tesla fell more than 10%.",
+  "market_action": "On 8 Dec VIX fell 6.15% to 21.83, VXN fell 5.98% to 30.5 and COR1M fell 7.23% to 17.07. The 2-year yield rose 4.0 bp to 4.83%, the 10-year was flat at 5.01% and the 30-year rose 1.0 bp to 5.38%.",
+  "macro": "A 25 bp December hike is priced at 98.5% on Kalshi and 97.2% on Polymarket. January hike odds are 56.0% on Kalshi. CPI is due tomorrow at 14:30 CET.",
+  "geopolitics": "Not covered by the sources. Official oil data stops at 1 Dec (Brent 98.28 $/bbl, WTI 86.72 $/bbl).",
+  "company_news": "Broadcom and Adobe report after the close today. Micron fell 6.7% on 7 Dec after a Bernstein downgrade, and Nvidia's disclosure of material weaknesses in internal control over financial reporting remains unresolved."
+ },
+ "unconfirmed": [
+  "Headlines say US index futures slid premarket ahead of the Fed decision.",
+  "Headline: Trump makes a demand on the Fed before the hike (no detail given).",
+  "Headlines say oil eased on a US crude and fuel inventory rise. Official EIA data in the inputs stops at the week of 27 Nov."
+ ],
+ "dominant_driver": "Fed and rates",
+ "driver_reason": "The FOMC statement and projections land at 20:00 CET, mid-session. With the hike near fully priced, the dissent count (Polymarket: 63.5% for zero), the projections and the press conference carry the information, and CPI follows tomorrow. VIX 21.83 and VXN 30.5 both fell about 6% on 8 Dec (same date), and the 8.67 gap says tech still carries more stress than the broad market. Engine read: VIX9D at 23.37 sits above VIX, so short-dated event premium remains.",
+ "leader": "QQQ",
+ "leader_reason": "Engine read: tech sets the tone. VXN 30.5 is 8.67 pts above VIX 21.83, and on 7 Dec the Nasdaq-100 trailed the S&P 500 by 0.62 pct pts (0.59 over five sessions). COR1M at 17.07 fell 7.23%, which suggests the stress is concentrated in AI names more than spread across the whole index.",
+ "overlap_with_previous": {
+  "continuing": [
+   "AI spending doubts and Nvidia scrutiny",
+   "Fed hike priced, focus on the path after December",
+   "Elevated tech volatility (VXN above 30)",
+   "Rotation toward small caps (RTY +12% YTD vs SPX +6%)"
+  ],
+  "new": [
+   "Nasdaq-100 rebound of 0.90% on 8 Dec with VIX and VXN both lower",
+   "10-year auction on 8 Dec: bid-to-cover 2.64 vs 2.71 in September, high yield 4.977 vs 4.834",
+   "Unofficial consensus and Kalshi both lean to a negative headline CPI",
+   "Meta 8-K: Bosworth no longer a designated officer, still CTO (routine)"
+  ],
+  "fading": [
+   "Tesla and SpaceX talks (ended, 8-K filed)",
+   "Oil and Gulf risk (official data stale to 1 Dec)"
+  ],
+  "echo_check": "Fed hike pricing and AI spending doubts repeat from the last brief. Nothing new on Nvidia since the 4 Dec filing. The new facts are the 8 Dec rebound, lower volatility and the auction result."
+ },
+ "scheduled_events": [
+  {
+   "when_vienna": "Wed 09 Dec 20:00",
+   "event": "FOMC decision with projections and statement",
+   "why_it_matters": "Hike is 98.5% priced on Kalshi and 97.2% on Polymarket. Unofficial consensus has the rate at 4.25% vs 4.00% previous. Engine read: dissents, projections and January guidance can move yields and tech. January hike odds are 56.0%.",
+   "source": "FOMC calendar"
+  },
+  {
+   "when_vienna": "Wed 09 Dec 20:30",
+   "event": "FOMC press conference",
+   "why_it_matters": "Tone on a pause after December can shift yield-sensitive tech. Time comes from the unofficial calendar.",
+   "source": "Consensus (unofficial)"
+  },
+  {
+   "when_vienna": "Wed 09 Dec after the US close",
+   "event": "Broadcom and Adobe earnings (Broadcom EPS estimate 3.45, Adobe 5.11)",
+   "why_it_matters": "Broadcom's outlook on customer AI spending is the next test of the AI trade after the OpenAI revenue report and the Micron downgrade.",
+   "source": "Earnings calendar"
+  },
+  {
+   "when_vienna": "Thu 10 Dec 14:30",
+   "event": "Consumer Price Index (consensus, unofficial: CPI m/m -0.1%, previous 0.4%; core m/m 0.2%, previous 0.3%; CPI y/y 3.7%)",
+   "why_it_matters": "Kalshi (market-implied) puts exactly -0.1% at 39% and exactly -0.2% at 30% for headline, and exactly 0.2% at 45% for core. Engine read: a soft print could pull January hike odds below 56.0%. A hot print would do the opposite.",
+   "source": "BLS"
+  },
+  {
+   "when_vienna": "Thu 10 Dec 14:30",
+   "event": "Weekly unemployment claims",
+   "why_it_matters": "Follows the November payrolls print of -6.0k and unemployment of 4.0%.",
+   "source": "FRED release calendar"
+  },
+  {
+   "when_vienna": "Thu 10 Dec 19:00",
+   "event": "29-year 11-month Treasury auction results (22 billion USD)",
+   "why_it_matters": "The 10-year auction showed weaker bid-to-cover than September. Weak long-end demand could lift yields, which weighs on long-duration tech.",
+   "source": "Treasury auction schedule"
+  },
+  {
+   "when_vienna": "Thu 10 Dec after the US close",
+   "event": "Costco earnings (EPS estimate 4.9)",
+   "why_it_matters": "Large Nasdaq-100 member. Consumer read after the CPI print.",
+   "source": "Earnings calendar"
+  }
+ ],
+ "outlook": {
+  "next_day": {
+   "lower_pct": -1.8,
+   "upper_pct": 1.8,
+   "confidence": "Low",
+   "confidence_reason": "VIX 21.83 and VXN 30.5 are elevated, VIX9D at 23.37 is above VIX, and the FOMC lands mid-session. The Nasdaq-100 moved more than 1.6% in three of the last five sessions.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 26,
+     "text": "Hawkish projections or a firm press conference lift yields, and AI selling resumes into Broadcom.",
+     "invalidation": "Fed leans toward a pause after December and VXN keeps falling."
+    },
+    {
+     "name": "Base",
+     "prob": 48,
+     "text": "The hike is delivered as expected and the tone is balanced. Nasdaq-100 stays inside the cut points while traders wait for Broadcom and CPI.",
+     "invalidation": "Dissents or projections surprise in either direction."
+    },
+    {
+     "name": "Bull",
+     "prob": 26,
+     "text": "A softer Fed tone and calmer volatility extend the 8 Dec rebound.",
+     "invalidation": "2-year yield rises and VXN climbs back above its 7 Dec level of 32.44."
+    }
+   ],
+   "history_probs": {
+    "bear": 15.9,
+    "base": 70.5,
+    "bull": 13.6,
+    "n": 1289
+   },
+   "probs_normalized": {
+    "bear": 26.0,
+    "base": 48.0,
+    "bull": 26.0
+   }
+  },
+  "next_week": {
+   "lower_pct": -4.0,
+   "upper_pct": 4.5,
+   "confidence": "Low",
+   "confidence_reason": "The week holds the Fed, Broadcom, CPI and PPI on 15 Dec. VIX at 21.83 sits in a regime where history shows wide weekly ranges, and VXN at 30.5 points to wider swings in tech.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 24,
+     "text": "AI spending doubts deepen after Broadcom and a hot CPI keeps hike odds high.",
+     "invalidation": "CPI comes in soft and Broadcom guidance reassures."
+    },
+    {
+     "name": "Base",
+     "prob": 52,
+     "text": "Event risk clears and the index chops between the cut points as volatility eases.",
+     "invalidation": "A close beyond either cut point after CPI."
+    },
+    {
+     "name": "Bull",
+     "prob": 24,
+     "text": "A soft CPI and a solid Broadcom outlook revive dip buying in AI names.",
+     "invalidation": "Nvidia filing or probe news renews the selloff."
+    }
+   ],
+   "history_probs": {
+    "bear": 15.5,
+    "base": 73.8,
+    "bull": 10.6,
+    "n": 1287
+   },
+   "probs_normalized": {
+    "bear": 24.0,
+    "base": 52.0,
+    "bull": 24.0
+   }
+  },
+  "next_month": {
+   "lower_pct": -6.0,
+   "upper_pct": 7.0,
+   "confidence": "Low",
+   "confidence_reason": "VIX 21.83 and VXN 30.5 show unsettled risk. The path of hikes after December (March 2027 hike 56.5% on Kalshi) and the AI spending debate stay open.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 26,
+     "text": "Rate hikes continue into 2027 and AI capital spending doubts spread beyond Nvidia.",
+     "invalidation": "The Fed signals a pause and HY spreads tighten from 3.63."
+    },
+    {
+     "name": "Base",
+     "prob": 50,
+     "text": "Volatile range with rebounds and pullbacks around AI headlines.",
+     "invalidation": "VXN falls well below 26 or rises above the 7 Dec level of 32.44 and stays there."
+    },
+    {
+     "name": "Bull",
+     "prob": 24,
+     "text": "Rates stabilise and AI results calm spending fears, helping Nasdaq-100 recover the early-December drop.",
+     "invalidation": "Weak labor data turns into a broader growth scare."
+    }
+   ],
+   "history_probs": {
+    "bear": 24.6,
+    "base": 59.1,
+    "bull": 16.4,
+    "n": 1283
+   },
+   "probs_normalized": {
+    "bear": 26.0,
+    "base": 50.0,
+    "bull": 24.0
+   }
+  }
+ },
+ "fan_reason": "VIX 21.83 and VXN 30.5 both fell about 6% on 8 Dec but stay high, with VXN 8.67 above VIX, so tech risk keeps the tails wide. Fed and Broadcom risk keeps the bear side slightly heavier near term, while falling vol and a soft CPI could support a bounce.",
+ "record_comment": "Next-day Brier is 0.596 vs 0.594 for history and 0.667 for equal odds, with the top pick right 9 of 17. Next-week Brier is 0.575, worse than history at 0.531. The -2.59% shock on 4 Dec shows the cut points can be too tight when AI news hits.",
+ "watch_list": [
+  "Fed projections, dissent count and January hint at 20:00 CET",
+  "Broadcom guidance on AI customer spending after the close",
+  "CPI at 14:30 CET Thursday vs consensus of -0.1% (unofficial)",
+  "VXN minus VIX gap (8.67) and VIX9D premium over VIX"
+ ],
+ "memory_update": {
+  "running_thesis": "The Nasdaq-100 rebounded 0.90% to 26691.38 on 8 Dec after losing 2.59% and 1.64% on 4 and 7 Dec. VIX 21.83, VXN 30.5, gap 8.67, COR1M 17.07. December hike priced about 98.5% (Kalshi), January 56.0%. Today: FOMC 20:00 CET, press conference 20:30 CET, Broadcom and Adobe after the close. Thursday: CPI 14:30 CET (consensus -0.1% m/m, unofficial), 29-year auction 19:00 CET, Costco after the close. AI spending doubts and Nvidia control weaknesses remain open.",
+  "open_questions": [
+   "Does the FOMC signal a pause after December?",
+   "Does Broadcom's outlook calm or deepen AI spending doubts?",
+   "Does CPI move January hike odds from 56.0%?",
+   "Does the Nvidia filing problem spread across AI names?"
+  ],
+  "themes": {
+   "Fed hikes and rates": "Echo; December hike about 98.5%, January 56.0%, 10-year 5.01%, 2-year 4.83%",
+   "AI spending doubts and Nvidia scrutiny": "Active echo; Broadcom test on 9 Dec, Micron downgrade on 7 Dec, no new Nvidia facts since 4 Dec",
+   "Volatility and correlation": "VIX 21.83, VXN 30.5, COR1M 17.07, all easing on 8 Dec; VIX9D 23.37 above VIX",
+   "Rotation to small caps": "RTY +12% YTD vs SPX +6%; RTY skew at 99th percentile",
+   "Labor data": "Payrolls -6.0k, unemployment 4.0%, labor force shrank",
+   "Treasury demand": "10-year auction bid-to-cover 2.64 vs 2.71 in September; 29-year auction 10 Dec",
+   "Tesla and SpaceX": "Talks ended per 8-K; fading",
+   "Oil and Hormuz": "Fading; official data stale to 1 Dec, headlines unverified",
+   "Anthropic Nasdaq-100 entry": "Headline-only: 21 Dec entry, state leaders want a delay",
+   "23x5 trading": "Started 7 Dec; overnight liquidity may be thin",
+   "Crypto": "Bitcoin below 50,000 on quantum and AI fears"
+  }
+ },
+ "id": "2026-12-09-daily",
+ "slot": "daily",
+ "slot_label": "Daily (08:30 New York)",
+ "made_utc": "2026-12-09T13:31:46.171278+00:00",
+ "ref_date": "2026-12-08",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 38021,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 11289
+ },
+ "number_flags": [],
+ "posts_used": [
+  {
+   "title": "Nvidia Falls and Market Takes Another Hit",
+   "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Daily Take"
+  },
+  {
+   "title": "Market Gets a One-Two Punch",
+   "url": "https://www.cboe.com/insights/posts/market-gets-a-one-two-punch",
+   "date": "2026-12-04",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Daily Take"
+  },
+  {
+   "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Macro Volatility Digest"
+  },
+  {
+   "title": "Week of 11/30/2026: VIX\u00ae Falls, but the Options Market Isn't Buying the Rebound",
+   "url": "https://www.cboe.com/insights/posts/week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound",
+   "date": "2026-11-30",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Macro Volatility Digest"
+  },
+  {
+   "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+   "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  },
+  {
+   "title": "Market Metrics That Matter: Cboe FX November Volume Highlights",
+   "url": "https://www.cboe.com/insights/posts/market-metrics-that-matter-cboe-fx-november-volume-highlights/",
+   "date": "2026-12-04",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  }
+ ]
+}
