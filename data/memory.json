@@ -1,10 +1,10 @@
 {
- "running_thesis": "The Nasdaq-100 rebounded 0.90% to 26691.38 on 8 Dec after losing 2.59% and 1.64% on 4 and 7 Dec. VIX 21.83, VXN 30.5, gap 8.67, COR1M 17.07. December hike priced about 98.5% (Kalshi), January 56.0%. Today: FOMC 20:00 CET, press conference 20:30 CET, Broadcom and Adobe after the close. Thursday: CPI 14:30 CET (consensus -0.1% m/m, unofficial), 29-year auction 19:00 CET, Costco after the close. AI spending doubts and Nvidia control weaknesses remain open.",
+ "running_thesis": "The Nasdaq-100 closed 26852.44 (+0.60%) on 9 Dec. The Fed hiked 25 bp, and the dots show two 2027 hikes. Yields fell: 10-year 4.92%. November CPI -0.08% m/m, core 0.24% m/m, near the unofficial consensus. Kalshi January hike 67.0%, March 61.0%. VIX 20.73, VXN 28.87, gap 8.14, COR1M 15.46, SKEW 137.02. Open: Huang testimony today, the 29-year auction, Costco after the close, Waller on Fri 11 Dec, and the Broadcom outlook.",
  "open_questions": [
-  "Does the FOMC signal a pause after December?",
-  "Does Broadcom's outlook calm or deepen AI spending doubts?",
-  "Does CPI move January hike odds from 56.0%?",
-  "Does the Nvidia filing problem spread across AI names?"
+  "Does the market keep the post-CPI reaction after the cash open?",
+  "Does Huang's testimony add to Nvidia scrutiny?",
+  "Does Waller on Fri 11 Dec move hike odds from 67.0% for January?",
+  "Does Broadcom's outlook calm AI spending doubts?"
  ],
  "themes": {
   "Fed hikes and rising yields": "continuing but echo; 9 Dec hike priced, yields fell on 19 Nov",
@@ -20,7 +20,7 @@
   "Tech volatility and implied correlation": "elevated; VXN 33.12, COR1M 23.24 rising",
   "Nvidia earnings and leadership change": "new evidence: results and guidance beat; succession questions remain",
   "AI trade test (Anthropic IPO)": "active; debut Thursday",
-  "Oil": "Fading; official data stale to 1 Dec, tanker headlines unverified",
+  "Oil": "Brent 101.36 after +6.48% on 8 Dec; official data lags, no verified catalyst",
   "Credit": "HY OAS 3.48 on 2 Dec, easing",
   "Nvidia leadership, earnings and scrutiny": "continuing; probes and succession open, overshadowed by wider AI selloff",
   "Healthcare and Dow weakness": "continuing; healthcare lost 2% or more on 19 Nov per Cboe",
@@ -48,19 +48,22 @@
   "Rotation and breadth": "Dow streak ended at seven on 3 Dec",
   "Earnings reactions": "Strong results with softer guidance punished, e.g. Macy's and MongoDB on 2 Dec",
   "Nvidia scrutiny and AI trade test": "Continuing; Nvidia -0.76% on 3 Dec while AMD, Micron and SanDisk rose, OpenAI headline unverified",
-  "Volatility and correlation": "VIX 21.83, VXN 30.5, COR1M 17.07, all easing on 8 Dec; VIX9D 23.37 above VIX",
+  "Volatility and correlation": "Easing: VIX 20.73, VXN 28.87, COR1M 15.46, SKEW 137.02; VIX9D 21.69 above VIX",
   "Quantum scare and crypto": "New; Bitcoin below $51,000, cybersecurity rallied",
   "Labor data": "Payrolls -6.0k, unemployment 4.0%, labor force shrank",
   "Nvidia scrutiny and filing weakness": "Escalated; material weaknesses disclosed, hearings and probes open",
   "AI spending doubts": "Active; OpenAI revenue report, Broadcom test on 9 Dec",
-  "Fed hikes and rates": "Echo; December hike about 98.5%, January 56.0%, 10-year 5.01%, 2-year 4.83%",
-  "Crypto": "Bitcoin below 50,000 on quantum and AI fears",
+  "Fed hikes and rates": "Echo with new evidence: December hike delivered, dots show two 2027 hikes, Kalshi January 67.0%, 10-year 4.92%",
+  "Crypto": "Headline-only: Bitcoin near $48K",
   "Tesla and SpaceX": "Talks ended per 8-K; fading",
-  "AI spending doubts and Nvidia scrutiny": "Active echo; Broadcom test on 9 Dec, Micron downgrade on 7 Dec, no new Nvidia facts since 4 Dec",
-  "Rotation to small caps": "RTY +12% YTD vs SPX +6%; RTY skew at 99th percentile",
+  "AI spending doubts and Nvidia scrutiny": "Active echo; Huang hearing 10 Dec, compensation 8-K filed 9 Dec, Broadcom outlook not in the inputs",
+  "Rotation to small caps": "RTY +12% YTD vs SPX +6% as of the 7 Dec digest",
   "Oil and Hormuz": "Fading; official data stale to 1 Dec, headlines unverified",
   "Anthropic Nasdaq-100 entry": "Headline-only: 21 Dec entry, state leaders want a delay",
   "23x5 trading": "Started 7 Dec; overnight liquidity may be thin",
-  "Treasury demand": "10-year auction bid-to-cover 2.64 vs 2.71 in September; 29-year auction 10 Dec"
+  "Treasury demand": "10-year auction bid-to-cover 2.64 vs 2.71 in September; 29-year auction 10 Dec per earlier brief",
+  "Inflation data": "November CPI -0.08% m/m, core 0.24% m/m, near the unofficial consensus",
+  "Memory and chips": "Micron up more than 11% on buyback; SanDisk, Western Digital and Seagate up",
+  "Megacap tech": "Microsoft -4% on 9 Dec, Meta -1.4%"
  }
 }

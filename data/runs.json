@@ -1,9 +1,9 @@
 {
  "done": {
   "manual": "2026-11-27",
-  "daily": "2026-12-09"
+  "daily": "2026-12-10"
  },
- "last_fingerprint": "5bf4b211b5b4fb9d",
+ "last_fingerprint": "285faad5bc49d647",
  "log": [
   {
    "utc": "2026-11-15T14:50:50.096252+00:00",
@@ -171,6 +171,13 @@
    "slot": "daily",
    "ai_call": true,
    "sources_ok": 20,
+   "sources_total": 21
+  },
+  {
+   "utc": "2026-12-10T13:31:46.830048+00:00",
+   "slot": "daily",
+   "ai_call": true,
+   "sources_ok": 21,
    "sources_total": 21
   }
  ]

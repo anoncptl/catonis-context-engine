@@ -1,0 +1,276 @@
+{
+ "headline": "CPI out near consensus after hawkish Fed dots; Huang testifies today",
+ "what_happened": {
+  "summary": "The Nasdaq-100 closed at 26852.44 on 9 Dec, up 0.60%. The Fed raised rates 25 bp, and the dot plot showed two more hikes in 2027, against none at September's meeting. Eight of 18 policymakers see a third hike as possible. Stocks sold off during the press conference, then recovered most of the loss by the close.",
+  "market_action": "Treasury yields fell after the hawkish dots: 2-year 4.78% (-5.0 bp), 10-year 4.92% (-9.0 bp), 30-year 5.31% (-7.0 bp). Micron rose more than 11% after its buyback restriction expired. Microsoft fell 4% and Meta fell 1.4%. The S&P 500 close for 9 Dec is not yet in the data.",
+  "macro": "November CPI is out: -0.08% m/m and 3.73% y/y. Core CPI is 0.24% m/m and 2.93% y/y. Unofficial consensus was -0.1% for headline m/m and 0.2% for core m/m. Engine read: the print is close to forecasts, with core a touch firmer. Kalshi puts a January hike at 67.0%, up from 56.0% in the last brief, and a March hike at 61.0%.",
+  "geopolitics": "Brent rose 6.48% to 101.36 $/bbl on 8 Dec and WTI rose 0.75% to 84.21 $/bbl. Official oil data lags a day. The sources give no verified cause for the Brent jump.",
+  "company_news": "Nvidia filed an 8-K on 9 Dec. It says Huang resigned on 11 Nov over Code of Conduct violations and forfeited about $189 million of unvested equity. Huang testifies before the House Intelligence Committee today. Broadcom filed its fiscal Q4 results 8-K after the close on 9 Dec. The outlook figures are not in the inputs."
+ },
+ "unconfirmed": [
+  "Headline: stock futures fall ahead of CPI on AI funding strain (Nscale) and a hawkish Fed.",
+  "Headline: an NVIDIA-backed data center delay rattled markets.",
+  "Headline: Nvidia may owe large fines tied to Taiwan deliveries; Bitcoin near $48K."
+ ],
+ "dominant_driver": "Fed and rates",
+ "driver_reason": "The hawkish dot plot, falling yields and the CPI print set the rate path, and the January hike odds rose to 67.0%. VIX 20.73 (-5.04%) and VXN 28.87 (-5.34%) both eased on 9 Dec, so the broad market and tech relaxed together. The VXN minus VIX gap of 8.14 is narrower than 8.67 the day before but still shows tech carries more stress. VIX9D at 21.69 sits above VIX, so short-dated event risk is still priced.",
+ "leader": "QQQ",
+ "leader_reason": "Nasdaq-100 minus S&P 500 was +0.42 pct pts on 8 Dec but -1.04 pct pts over five sessions, so the one-day edge has not repaired the weekly lag. VXN minus VIX is 8.14 pts and COR1M is 15.46 (-9.43%), so stress is concentrated in tech and AI names rather than spread across the whole market.",
+ "overlap_with_previous": {
+  "continuing": [
+   "Fed hikes and rates: December hike delivered, January hike odds higher at 67.0%",
+   "AI spending doubts and Nvidia scrutiny: Huang hearing today, new 8-K on pay",
+   "Vol easing: VIX, VXN, SKEW and COR1M all fell on 9 Dec"
+  ],
+  "new": [
+   "Dot plot with two 2027 hikes and an eight-of-18 third-hike lean",
+   "November CPI print: -0.08% m/m, core 0.24% m/m",
+   "Micron buyback restriction expired, shares up more than 11%",
+   "Microsoft down 4%, erasing Tuesday's gain"
+  ],
+  "fading": [
+   "December hike uncertainty, now resolved",
+   "Oil: official data lags and the sources give no verified catalyst"
+  ],
+  "echo_check": "The AI doubt and Nvidia scrutiny theme repeats with little new fact beyond the compensation 8-K. The Fed hike theme has new evidence in the dots and CPI. Broadcom's outlook is not in the inputs, so it cannot be judged."
+ },
+ "scheduled_events": [
+  {
+   "when_vienna": "Thu 10 Dec 14:30",
+   "event": "November CPI and weekly jobless claims (CPI already out)",
+   "why_it_matters": "CPI was the first test of the Fed's 2027 hike path. Headline -0.08% m/m and core 0.24% m/m sit near the unofficial consensus of -0.1% and 0.2%.",
+   "source": "BLS"
+  },
+  {
+   "when_vienna": "Thu 10 Dec (time not given)",
+   "event": "Huang testifies before the House Intelligence Committee",
+   "why_it_matters": "Nvidia has lost about 45% from its October high. Hearing headlines have moved AI names before.",
+   "source": "Cboe post"
+  },
+  {
+   "when_vienna": "Thu 10 Dec 19:00",
+   "event": "29-year Treasury auction",
+   "why_it_matters": "Long-end demand matters for tech after the 10-year auction bid-to-cover of 2.64, against 2.71 in September. The current auction block does not list it, so the date comes from the earlier brief.",
+   "source": "Earlier brief"
+  },
+  {
+   "when_vienna": "Thu 10 Dec after the close",
+   "event": "Costco earnings, EPS estimate 4.9",
+   "why_it_matters": "A large Nasdaq-100 consumer name. It sets Friday's single-stock tone.",
+   "source": "Earnings calendar"
+  },
+  {
+   "when_vienna": "Fri 11 Dec 20:00",
+   "event": "FOMC member Waller speaks",
+   "why_it_matters": "First Fed comment after the hawkish dots. It may move hike odds.",
+   "source": "Consensus (unofficial)"
+  }
+ ],
+ "outlook": {
+  "next_day": {
+   "lower_pct": -1.8,
+   "upper_pct": 1.8,
+   "confidence": "Low",
+   "confidence_reason": "VIX 20.73 and VXN 28.87 are still elevated, and VIX9D at 21.69 sits above VIX. CPI is out, but the Huang hearing, the 29-year auction and Costco remain. The last four sessions moved -2.59%, -1.64%, +0.90% and +0.60%.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 25,
+     "text": "A drop of more than 1.8% on AI funding worries, a poor Huang hearing or a weak long-bond auction.",
+     "invalidation": "Yields keep falling and chip names hold the Micron-led bounce."
+    },
+    {
+     "name": "Base",
+     "prob": 52,
+     "text": "A move inside the band as CPI near consensus leaves the Fed path unchanged and vol keeps easing.",
+     "invalidation": "Core CPI or Huang headlines break the range in either direction."
+    },
+    {
+     "name": "Bull",
+     "prob": 23,
+     "text": "A gain of more than 1.8% if falling yields and easing vol pull tech into a squeeze.",
+     "invalidation": "The 10-year yield turns up and Microsoft-style weakness spreads to megacaps."
+    }
+   ],
+   "history_probs": {
+    "bear": 15.9,
+    "base": 70.5,
+    "bull": 13.6,
+    "n": 1290
+   },
+   "probs_normalized": {
+    "bear": 25.0,
+    "base": 52.0,
+    "bull": 23.0
+   }
+  },
+  "next_week": {
+   "lower_pct": -4.0,
+   "upper_pct": 4.5,
+   "confidence": "Low",
+   "confidence_reason": "Same-regime history for VIX 20 to 25 has fat tails, and VXN 28.87 stays high. The Fed projects two hikes against falling yields, which is a split signal. My weekly Brier of 0.563 trails the historical 0.494.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 22,
+     "text": "A drop of more than 4.0% if AI spending doubts return and hike pricing keeps rising.",
+     "invalidation": "Broadcom and Micron-style AI demand evidence steadies chips."
+    },
+    {
+     "name": "Base",
+     "prob": 54,
+     "text": "A range outcome as vol keeps easing and rate pricing stabilizes after CPI.",
+     "invalidation": "VIX back above 23 or a Nvidia filing surprise."
+    },
+    {
+     "name": "Bull",
+     "prob": 24,
+     "text": "A gain of more than 4.5% if yields keep falling and the AI trade rebuilds.",
+     "invalidation": "Hotter PPI on Tue 15 Dec or a higher January hike probability."
+    }
+   ],
+   "history_probs": {
+    "bear": 15.5,
+    "base": 73.8,
+    "bull": 10.6,
+    "n": 1287
+   },
+   "probs_normalized": {
+    "bear": 22.0,
+    "base": 54.0,
+    "bull": 24.0
+   }
+  },
+  "next_month": {
+   "lower_pct": -6.0,
+   "upper_pct": 7.0,
+   "confidence": "Low",
+   "confidence_reason": "History in this VIX regime shows a wide spread over 21 sessions. The Fed leans toward 2027 hikes, AI doubts are open and Nvidia scrutiny continues, so I tilt slightly toward the bear side versus history.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 26,
+     "text": "A decline of more than 6.0% if hikes weigh on growth and AI spending doubts spread.",
+     "invalidation": "Inflation data soften enough to lower March hike odds from 61.0%."
+    },
+    {
+     "name": "Base",
+     "prob": 52,
+     "text": "A mixed path inside the band as inflation cools but the Fed stays hawkish.",
+     "invalidation": "A credit spread jump from the 3.6 pct pts level."
+    },
+    {
+     "name": "Bull",
+     "prob": 22,
+     "text": "A gain of more than 7.0% on easing inflation and a recovered AI trade.",
+     "invalidation": "Long yields move higher again and Nvidia problems spread."
+    }
+   ],
+   "history_probs": {
+    "bear": 24.6,
+    "base": 59.1,
+    "bull": 16.4,
+    "n": 1283
+   },
+   "probs_normalized": {
+    "bear": 26.0,
+    "base": 52.0,
+    "bull": 22.0
+   }
+  }
+ },
+ "fan_reason": "VIX 20.73 and VXN 28.87 both eased, and the 8.14 gap shows tech still carries the stress. Falling yields and easing vol lean bullish. A hawkish Fed, AI doubts and the Huang hearing keep the bear tail open.",
+ "record_comment": "Next-day Brier is 0.586 against 0.568 for history, with 10 of 18 top picks right. Next-week Brier is 0.563 against 0.494 for history. The base bucket has held, and I have kept probabilities close to history.",
+ "watch_list": [
+  "Whether the market reaction to CPI holds or fades by the cash open",
+  "Huang's House Intelligence Committee testimony and Nvidia headlines",
+  "29-year auction at 19:00 CET and the 10-year yield after the 4.92% close",
+  "Broadcom outlook details and the Costco report after the close"
+ ],
+ "memory_update": {
+  "running_thesis": "The Nasdaq-100 closed 26852.44 (+0.60%) on 9 Dec. The Fed hiked 25 bp, and the dots show two 2027 hikes. Yields fell: 10-year 4.92%. November CPI -0.08% m/m, core 0.24% m/m, near the unofficial consensus. Kalshi January hike 67.0%, March 61.0%. VIX 20.73, VXN 28.87, gap 8.14, COR1M 15.46, SKEW 137.02. Open: Huang testimony today, the 29-year auction, Costco after the close, Waller on Fri 11 Dec, and the Broadcom outlook.",
+  "open_questions": [
+   "Does the market keep the post-CPI reaction after the cash open?",
+   "Does Huang's testimony add to Nvidia scrutiny?",
+   "Does Waller on Fri 11 Dec move hike odds from 67.0% for January?",
+   "Does Broadcom's outlook calm AI spending doubts?"
+  ],
+  "themes": {
+   "Fed hikes and rates": "Echo with new evidence: December hike delivered, dots show two 2027 hikes, Kalshi January 67.0%, 10-year 4.92%",
+   "Inflation data": "November CPI -0.08% m/m, core 0.24% m/m, near the unofficial consensus",
+   "AI spending doubts and Nvidia scrutiny": "Active echo; Huang hearing 10 Dec, compensation 8-K filed 9 Dec, Broadcom outlook not in the inputs",
+   "Volatility and correlation": "Easing: VIX 20.73, VXN 28.87, COR1M 15.46, SKEW 137.02; VIX9D 21.69 above VIX",
+   "Memory and chips": "Micron up more than 11% on buyback; SanDisk, Western Digital and Seagate up",
+   "Megacap tech": "Microsoft -4% on 9 Dec, Meta -1.4%",
+   "Treasury demand": "10-year auction bid-to-cover 2.64 vs 2.71 in September; 29-year auction 10 Dec per earlier brief",
+   "Oil": "Brent 101.36 after +6.48% on 8 Dec; official data lags, no verified catalyst",
+   "Rotation to small caps": "RTY +12% YTD vs SPX +6% as of the 7 Dec digest",
+   "23x5 trading": "Started 7 Dec; overnight liquidity may be thin",
+   "Crypto": "Headline-only: Bitcoin near $48K",
+   "Anthropic Nasdaq-100 entry": "Headline-only: 21 Dec entry, state leaders want a delay"
+  }
+ },
+ "id": "2026-12-10-daily",
+ "slot": "daily",
+ "slot_label": "Daily (08:30 New York)",
+ "made_utc": "2026-12-10T13:31:46.830048+00:00",
+ "ref_date": "2026-12-09",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 39959,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 9200
+ },
+ "number_flags": [],
+ "posts_used": [
+  {
+   "title": "No Surprise on Rate Hike, Plenty on What\u2019s Ahead",
+   "url": "https://www.cboe.com/insights/posts/no-surprise-on-rate-hike-plenty-on-whats-ahead/",
+   "date": "2026-12-09",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Daily Take"
+  },
+  {
+   "title": "Stocks Rise Ahead of Fed Decision",
+   "url": "https://www.cboe.com/insights/posts/stocks-rise-ahead-of-fed-decision/",
+   "date": "2026-12-08",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Daily Take"
+  },
+  {
+   "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Macro Volatility Digest"
+  },
+  {
+   "title": "Week of 11/30/2026: VIX\u00ae Falls, but the Options Market Isn't Buying the Rebound",
+   "url": "https://www.cboe.com/insights/posts/week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound",
+   "date": "2026-11-30",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Macro Volatility Digest"
+  },
+  {
+   "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+   "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  },
+  {
+   "title": "Nvidia Falls and Market Takes Another Hit",
+   "url": "https://www.cboe.com/insights/posts/nvidia-falls-and-market-takes-another-hit",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  }
+ ]
+}
