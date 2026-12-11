@@ -1,0 +1,257 @@
+{
+ "headline": "AI financing scare drives broad selloff; Nasdaq-100 -3.25%, VIX 26.23",
+ "what_happened": {
+  "summary": "The Nasdaq-100 closed at 25980.12 on 10 Dec, down 3.25%. Nscale paused construction of a West Virginia data center mostly earmarked for Anthropic. That reopened the question of who pays for the AI buildout. The Fed hike on 9 Dec and the CPI print added to concern about borrowing costs.",
+  "market_action": "The selloff was broad. The Dow lost 3.13% with 29 of 30 components lower, the S&P 500 lost 2.9% and the Nasdaq Composite lost 3%. All 11 S&P 500 sectors fell. Only McDonald's gained among the Dow stocks, up 0.36%.",
+  "macro": "November CPI was -0.08% m/m and core was 0.24% m/m, close to the unofficial consensus of -0.1% and 0.2%. The 10-year yield was 4.93% (+1.0 bp) and the 2-year was 4.78% (unchanged). The 29-year auction had a bid-to-cover of 2.57 against 2.61 in September, with a high yield of 5.3%. Kalshi puts a January hike at 64.5% and March at 61.5%.",
+  "geopolitics": "Official oil data stops at 8 Dec, with Brent at 101.36 after +6.48%. Nothing verified covers Iran or the Gulf.",
+  "company_news": "Nvidia fell 5.5% while its CEO spent most of the day in a classified House Intelligence Committee meeting. Nebius lost 10%, CoreWeave 6.4%, Caterpillar 7.8% and Anthropic 1.9%. Amazon fell 3% and Target fell close to 4% after a second analyst downgrade. Costco filed its first-quarter results 8-K after the close. The excerpt has no figures."
+ },
+ "unconfirmed": [
+  "Headlines: Nasdaq futures lead a narrow bounce as oil slumps, with Fed speakers on tap.",
+  "Headline (Reuters): oil falls over 5% after a US House vote to curb the Iran war.",
+  "Headline (Investing.com): Nvidia shares test post-Huang departure lows."
+ ],
+ "dominant_driver": "Single-stock or sector news",
+ "driver_reason": "The AI financing scare triggered the selloff. VIX jumped to 26.23 (+26.53%) and VXN to 34.14 (+18.25%), so both the broad market and tech are stressed. VIX9D at 28.34 is above VIX, and COR1M at 26.25 (+69.79%) shows stocks moving together. The hike and CPI worked as amplifiers.",
+ "leader": "QQQ",
+ "leader_reason": "AI names started the selloff, and the Nasdaq-100 fell 3.25% against 2.9% for the S&P 500. VXN minus VIX is 7.91, narrower than 8.14 on 9 Dec, because VIX rose more in percent. Stress has spread beyond tech, with all 11 sectors lower. The 0.59 point Nasdaq-100 lead over the S&P 500 is dated 9 Dec and does not cover the selloff.",
+ "overlap_with_previous": {
+  "continuing": [
+   "AI spending doubts, now with a concrete financing failure at Nscale",
+   "Nvidia scrutiny, with the CEO's House Intelligence Committee meeting held 10 Dec",
+   "Fed hike path: January hike odds 64.5%, down from 67.0% in the last brief"
+  ],
+  "new": [
+   "Neocloud financing stress (Nscale, Nebius, CoreWeave)",
+   "Broad all-sector selloff with Dow -3.13%",
+   "VIX +26.53%, VXN +18.25%, COR1M +69.79%",
+   "Retail weakness: Target, Lululemon, TJX, Amazon"
+  ],
+  "fading": [
+   "CPI as a driver, now released and near consensus",
+   "Waller risk is the last Fed item for the week",
+   "Dow strength as a defensive rotation"
+  ],
+  "echo_check": "AI spending doubts and Fed hikes have appeared in earlier briefs. The Nscale pause is new evidence for the first. Fed hike odds moved little, so that theme is an echo."
+ },
+ "scheduled_events": [
+  {
+   "when_vienna": "Fri 11 Dec 20:00",
+   "event": "FOMC member Waller speaks",
+   "why_it_matters": "January hike odds are 64.5% after the dot plot showed two 2027 hikes. A tone on the hike path could move rate expectations while tech is under stress. Source is the unofficial calendar and no forecast is listed.",
+   "source": "Consensus (unofficial)"
+  },
+  {
+   "when_vienna": "Tue 15 Dec 14:30",
+   "event": "Producer Price Index",
+   "why_it_matters": "Not in the next two sessions. No official events are listed for Mon 14 Dec. October PPI was 6.52% y/y, so this is the next inflation test after CPI.",
+   "source": "BLS"
+  }
+ ],
+ "outlook": {
+  "next_day": {
+   "lower_pct": -2.0,
+   "upper_pct": 2.0,
+   "confidence": "Low",
+   "confidence_reason": "VIX at 26.23 and VXN at 34.14 are both up sharply, and VIX9D at 28.34 is above VIX. Daily moves of 3% or more have happened twice in the past week, so the history cuts are widened. The 2.0 cut sits between the all-days and same-regime quartiles.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 25,
+     "text": "The AI financing worries spread to more neocloud and data-center names and tech sells off again. A weak Waller tone adds pressure.",
+     "invalidation": "VIX and VXN fall back toward their 9 Dec closes of 20.73 and 28.87 during the session."
+    },
+    {
+     "name": "Base",
+     "prob": 49,
+     "text": "A choppy session after the 3.25% drop, with partial rebound attempts and Nvidia and neocloud names staying volatile.",
+     "invalidation": "A new AI financing headline, or a broad move in yields that forces the index outside the range."
+    },
+    {
+     "name": "Bull",
+     "prob": 26,
+     "text": "A rebound from oversold levels, helped by lower oil. Headlines already suggest a bounce, but they are unverified.",
+     "invalidation": "VIX stays above 26.23 and the selloff in AI names resumes after the cash open."
+    }
+   ],
+   "history_probs": {
+    "bear": 18.4,
+    "base": 62.2,
+    "bull": 19.4,
+    "n": 967
+   },
+   "probs_normalized": {
+    "bear": 25.0,
+    "base": 49.0,
+    "bull": 26.0
+   }
+  },
+  "next_week": {
+   "lower_pct": -4.5,
+   "upper_pct": 5.0,
+   "confidence": "Low",
+   "confidence_reason": "VIX 26.23 puts the market in the 25 to 35 regime, where the p10 to p90 range is wide. VXN at 34.14 shows tech stress. PPI on 15 Dec and the Micron report on 17 Dec fall inside the window.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 25,
+     "text": "AI financing stress widens and rate-hike fears persist. Implied correlation stays high and selling spreads beyond tech.",
+     "invalidation": "COR1M and VXN retrace most of the 10 Dec jump and credit and rate signals calm."
+    },
+    {
+     "name": "Base",
+     "prob": 49,
+     "text": "The market stays volatile but ends within the cuts as rebounds and new AI headlines offset each other.",
+     "invalidation": "A close beyond either cut point, or a data surprise in PPI."
+    },
+    {
+     "name": "Bull",
+     "prob": 26,
+     "text": "Financing fears ease, hyperscaler consolidation talk helps sentiment and yields drift lower.",
+     "invalidation": "Another neocloud or data-center funding failure, or a hot PPI print."
+    }
+   ],
+   "history_probs": {
+    "bear": 12.7,
+    "base": 71.0,
+    "bull": 16.2,
+    "n": 967
+   },
+   "probs_normalized": {
+    "bear": 25.0,
+    "base": 49.0,
+    "bull": 26.0
+   }
+  },
+  "next_month": {
+   "lower_pct": -6.5,
+   "upper_pct": 8.0,
+   "confidence": "Low",
+   "confidence_reason": "VIX 26.23 and VXN 34.14 mean the one-month range is wide. Same-regime history leans positive, with p50 at 3.1%. The Fed hike path and AI funding both stay unresolved.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 25,
+     "text": "AI funding stress spreads and a January hike tightens conditions further.",
+     "invalidation": "Hike odds fall and neocloud financing stabilises."
+    },
+    {
+     "name": "Base",
+     "prob": 49,
+     "text": "Volatility remains elevated, with the index ending the month inside the cuts.",
+     "invalidation": "A breakdown in AI credit or a clear policy change from the Fed."
+    },
+    {
+     "name": "Bull",
+     "prob": 26,
+     "text": "Oversold conditions and cheaper hyperscaler funding allow a recovery, as the same-regime median leans positive.",
+     "invalidation": "VIX and VXN stay high while the Fed keeps signalling hikes."
+    }
+   ],
+   "history_probs": {
+    "bear": 13.9,
+    "base": 63.2,
+    "bull": 22.9,
+    "n": 962
+   },
+   "probs_normalized": {
+    "bear": 25.0,
+    "base": 49.0,
+    "bull": 26.0
+   }
+  }
+ },
+ "fan_reason": "VIX at 26.23 and VXN at 34.14 both jumped, so the cut points are wide and a bounce or another leg lower are both live. The bear side is held at 25 by the AI financing stress and the Fed hike path. The bull side is held at 26 by oversold conditions and the positive same-regime median.",
+ "record_comment": "The next-day Brier is 0.601 against 0.603 for history, so calibration is about level. The 9 Dec bear call missed at 0.886 as the actual move of -3.25% broke the -1.8 cut, which is why the cuts are wider now.",
+ "watch_list": [
+  "Whether VIX and VXN stay above 26.23 and 34.14 after the open",
+  "Nvidia, Nebius and CoreWeave after the 10 Dec losses",
+  "Waller at 20:00 CET and any move in the 64.5% January hike odds",
+  "Costco reaction to its first-quarter results"
+ ],
+ "memory_update": {
+  "running_thesis": "The Nasdaq-100 closed 25980.12 (-3.25%) on 10 Dec in a broad AI-financing selloff after Nscale paused a data center. Dow -3.13%, S&P 500 -2.9%, all 11 sectors lower. VIX 26.23, VXN 34.14, gap 7.91, COR1M 26.25, VIX9D 28.34. 10-year 4.93%. CPI -0.08% m/m, core 0.24%. Kalshi January hike 64.5%, March 61.5%. 29-year auction bid-to-cover 2.57. Open: Waller Fri 11 Dec 20:00 CET, PPI 15 Dec, Micron 17 Dec after the close, Costco and Broadcom reactions.",
+  "open_questions": [
+   "Does the AI financing selloff extend or does a bounce hold?",
+   "Does Waller move the 64.5% January hike odds?",
+   "Do neocloud funding problems spread beyond Nscale?",
+   "Do VIX and VXN fall back from 26.23 and 34.14?"
+  ],
+  "themes": {
+   "AI financing stress": "New: Nscale paused a data center for Anthropic; Nebius -10%, CoreWeave -6.4%",
+   "AI spending doubts and Nvidia scrutiny": "Active; Nvidia -5.5% on 10 Dec, CEO at classified House meeting",
+   "Fed hikes and rates": "Echo; January hike 64.5%, March 61.5%, 10-year 4.93%",
+   "Inflation data": "CPI -0.08% m/m, core 0.24% m/m, near the unofficial consensus; PPI 15 Dec",
+   "Volatility and correlation": "Spiked: VIX 26.23, VXN 34.14, COR1M 26.25, VIX9D 28.34",
+   "Treasury demand": "29-year auction bid-to-cover 2.57 vs 2.61 in September",
+   "Retail weakness": "Target, Lululemon, TJX, Amazon and Costco lower on 10 Dec",
+   "Oil and Iran": "Official data stale to 8 Dec; falling-oil headlines unverified",
+   "Micron earnings": "Due Thu 17 Dec after the close",
+   "Anthropic Nasdaq-100 entry": "Headline-only: 21 Dec entry, state leaders want a delay"
+  }
+ },
+ "id": "2026-12-11-daily",
+ "slot": "daily",
+ "slot_label": "Daily (08:30 New York)",
+ "made_utc": "2026-12-11T13:31:47.342523+00:00",
+ "ref_date": "2026-12-10",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 38671,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 7981
+ },
+ "number_flags": [],
+ "posts_used": [
+  {
+   "title": "No Surprise on Rate Hike, Plenty on What\u2019s Ahead",
+   "url": "https://www.cboe.com/insights/posts/no-surprise-on-rate-hike-plenty-on-whats-ahead/",
+   "date": "2026-12-09",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Daily Take"
+  },
+  {
+   "title": "Stocks Rise Ahead of Fed Decision",
+   "url": "https://www.cboe.com/insights/posts/stocks-rise-ahead-of-fed-decision/",
+   "date": "2026-12-08",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Daily Take"
+  },
+  {
+   "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Macro Volatility Digest"
+  },
+  {
+   "title": "Week of 11/30/2026: VIX\u00ae Falls, but the Options Market Isn't Buying the Rebound",
+   "url": "https://www.cboe.com/insights/posts/week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound",
+   "date": "2026-11-30",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Macro Volatility Digest"
+  },
+  {
+   "title": "AI\u2019s Financing Woes Rattle Wall Street",
+   "url": "https://www.cboe.com/insights/posts/a-is-financing-woes-rattle-wall-street/",
+   "date": "2026-12-10",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "new"
+  },
+  {
+   "title": "Cboe Partners with Beads of Courage to Support Cancer Patients",
+   "url": "https://www.cboe.com/insights/posts/cboe-partners-with-beads-of-courage-to-support-cancer-patients",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  }
+ ]
+}
