@@ -1326,7 +1326,15 @@
    "bull": 10.7,
    "n": 1286
   },
-  "status": "open"
+  "status": "resolved",
+  "ref_close": 26895.39,
+  "end_date": "2026-12-11",
+  "end_close": 26312.85,
+  "change_pct": -2.17,
+  "outcome": "base",
+  "brier": 0.4056,
+  "brier_equal": 0.6667,
+  "brier_history": 0.1044
  },
  {
   "id": "2026-12-04|next_month",
@@ -1603,7 +1611,15 @@
    "bull": 19.4,
    "n": 967
   },
-  "status": "open"
+  "status": "resolved",
+  "ref_close": 25980.12,
+  "end_date": "2026-12-11",
+  "end_close": 26312.85,
+  "change_pct": 1.28,
+  "outcome": "base",
+  "brier": 0.3902,
+  "brier_equal": 0.6667,
+  "brier_history": 0.2144
  },
  {
   "id": "2026-12-10|next_week",
@@ -1648,6 +1664,75 @@
    "base": 63.2,
    "bull": 22.9,
    "n": 962
+  },
+  "status": "open"
+ },
+ {
+  "id": "2026-12-11|next_day",
+  "brief": "2026-12-14-daily",
+  "made_utc": "2026-12-14T13:44:30.300955+00:00",
+  "horizon": "next_day",
+  "sessions": 1,
+  "metric": "Nasdaq-100 % change",
+  "ref_date": "2026-12-11",
+  "lower_pct": -2.0,
+  "upper_pct": 2.0,
+  "probs": {
+   "bear": 23.0,
+   "base": 51.0,
+   "bull": 26.0
+  },
+  "history_probs": {
+   "bear": 15.0,
+   "base": 72.9,
+   "bull": 12.1,
+   "n": 1291
+  },
+  "status": "open"
+ },
+ {
+  "id": "2026-12-11|next_week",
+  "brief": "2026-12-14-daily",
+  "made_utc": "2026-12-14T13:44:30.300955+00:00",
+  "horizon": "next_week",
+  "sessions": 5,
+  "metric": "Nasdaq-100 % change",
+  "ref_date": "2026-12-11",
+  "lower_pct": -4.5,
+  "upper_pct": 5.0,
+  "probs": {
+   "bear": 25.0,
+   "base": 49.0,
+   "bull": 26.0
+  },
+  "history_probs": {
+   "bear": 13.2,
+   "base": 78.9,
+   "bull": 7.9,
+   "n": 1288
+  },
+  "status": "open"
+ },
+ {
+  "id": "2026-12-11|next_month",
+  "brief": "2026-12-14-daily",
+  "made_utc": "2026-12-14T13:44:30.300955+00:00",
+  "horizon": "next_month",
+  "sessions": 21,
+  "metric": "Nasdaq-100 % change",
+  "ref_date": "2026-12-11",
+  "lower_pct": -6.5,
+  "upper_pct": 8.0,
+  "probs": {
+   "bear": 26.0,
+   "base": 48.0,
+   "bull": 26.0
+  },
+  "history_probs": {
+   "bear": 23.0,
+   "base": 65.3,
+   "bull": 11.7,
+   "n": 1283
   },
   "status": "open"
  }

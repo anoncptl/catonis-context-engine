@@ -1,0 +1,260 @@
+{
+ "headline": "Chips bounce, neoclouds sag; Oracle and PPI test AI financing and rates",
+ "what_happened": {
+  "summary": "The Nasdaq-100 closed at 26312.85 on 11 Dec, up 1.28% after the 3.25% drop on 10 Dec. Chip stocks led the rebound while neocloud stocks fell again. Nvidia rose 1.45% after hitting a fresh 52-week low that erased the roughly 32% gain from the day Jensen Huang was reinstated as CEO on 23 Nov. The Nasdaq snapped a two-week winning streak, and the S&P 500 and Dow logged a second straight weekly loss.",
+  "market_action": "The S&P 500 closed at 7066.17, up 0.28%. The Dow fell 0.31% and the Nasdaq Composite rose 1%. Broadcom rose nearly 9% on earnings and guidance backed by AI chip demand. Micron rose 6.6%, AMD 3.6% and Intel 2.5%.",
+  "macro": "The 10-year yield fell 5 bp to 4.88% and the 2-year fell 4 bp to 4.74%. November CPI was -0.08% m/m and core was 0.24% m/m. Kalshi puts a January hike at 75.5% and a March hike at 55.5%.",
+  "geopolitics": "A congressional vote to curb US military involvement in Iran and a change in Israeli leadership raised hopes the Middle East conflict is winding down. WTI fell more than 6% to just above $77, the lowest since August. Official oil data in the feed stops at 8 Dec.",
+  "company_news": "Costco beat on earnings and revenue, with comparable sales up 7.7% excluding gasoline and currency. Airlines gained about 7% to 11% on lower jet fuel prices. Oracle reports Monday, and its plan to finance the AI buildout is the focus."
+ },
+ "unconfirmed": [
+  "Headlines conflict on futures: Bloomberg and Barron's say they rise, Reuters says the stock rebound fades.",
+  "Headline: oil rebounds from 4-month lows on renewed Middle East attacks.",
+  "Headline: Anthropic falls on an OpenAI report and IPO lockup expiry."
+ ],
+ "dominant_driver": "Single-stock or sector news",
+ "driver_reason": "The AI financing question (neoclouds hit again, chips bid) drove the last two sessions, and Oracle's funding plan is the next test. VIX fell to 23.25 (-11.36%) and VXN to 31.02 (-9.14%), both as of 11 Dec. VXN minus VIX is 7.77 against 7.91 a day earlier, so tech still carries more stress than the broad market.",
+ "leader": "QQQ",
+ "leader_reason": "The Nasdaq-100 beat the S&P 500 by 1.0 pct pts on 11 Dec and over the last 5 sessions. VXN stays 7.77 pts above VIX, and COR1M fell to 22.11 (-15.77%) from 26.25 but is still above 15.46 on 9 Dec, so stress is concentrated in tech but spreading across stocks.",
+ "overlap_with_previous": {
+  "continuing": [
+   "AI financing stress: neocloud names fell again while chip buyers returned",
+   "Fed hike pricing: January odds rose to 75.5% from 64.5%",
+   "Nvidia scrutiny: the stock hit a new 52-week low before the bounce",
+   "Elevated tech volatility: VXN 31.02"
+  ],
+  "new": [
+   "Broadcom beat and guidance lifted chips",
+   "WTI fell more than 6% to just above $77",
+   "Costco comparable sales up 7.7%",
+   "Oracle earnings Monday as the AI financing test"
+  ],
+  "fading": [
+   "Oil as an inflation worry, pending official data",
+   "Spike in COR1M and VIX9D from 10 Dec"
+  ],
+  "echo_check": "The AI financing theme repeats, but it has new evidence: Broadcom, selective dip buying in chips and a second hit to neoclouds. Fed hike worries are an echo, since the only new fact is higher January odds."
+ },
+ "scheduled_events": [
+  {
+   "when_vienna": "Mon 14 Dec (time not in sources)",
+   "event": "Oracle earnings",
+   "why_it_matters": "Investors want to hear how Oracle plans to finance its AI buildout, the same question behind last week's selloff.",
+   "source": "Cboe post"
+  },
+  {
+   "when_vienna": "Tue 15 Dec 14:30",
+   "event": "Producer Price Index. Unofficial consensus: PPI m/m -0.2% (previous 0.3%), core PPI m/m 0.2% (previous 0.3%)",
+   "why_it_matters": "It follows a soft CPI and a Fed that projects two more hikes in 2027. A hot print could lift the January hike odds, and a cool one could ease them.",
+   "source": "BLS"
+  }
+ ],
+ "outlook": {
+  "next_day": {
+   "lower_pct": -2.0,
+   "upper_pct": 2.0,
+   "confidence": "Low",
+   "confidence_reason": "VIX at 23.25 and VXN at 31.02 are both lower but still elevated, and the last six sessions include moves of -3.25% and -2.59%. Headlines on futures conflict, and Oracle's results come after this window if released after the close.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 23,
+     "text": "The rebound fades as neocloud and funding worries return. Chips give back Friday's gains.",
+     "invalidation": "VIX and VXN keep falling and chips hold Friday's gains."
+    },
+    {
+     "name": "Base",
+     "prob": 51,
+     "text": "Choppy two-way session ahead of Oracle and PPI. Tech stays within the range of the last two sessions.",
+     "invalidation": "A move beyond the cut points in either direction."
+    },
+    {
+     "name": "Bull",
+     "prob": 26,
+     "text": "Falling oil and yields extend the chip-led bounce.",
+     "invalidation": "Yields turn higher or neoclouds slump again."
+    }
+   ],
+   "history_probs": {
+    "bear": 15.0,
+    "base": 72.9,
+    "bull": 12.1,
+    "n": 1291
+   },
+   "probs_normalized": {
+    "bear": 23.0,
+    "base": 51.0,
+    "bull": 26.0
+   }
+  },
+  "next_week": {
+   "lower_pct": -4.5,
+   "upper_pct": 5.0,
+   "confidence": "Low",
+   "confidence_reason": "VXN at 31.02 and VIX at 23.25 imply wide swings. The week holds Oracle, PPI, retail sales and Micron, and the same-regime history has a fat lower tail.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 25,
+     "text": "Weak AI funding news or hot inflation data revives the selloff. Hike odds rise.",
+     "invalidation": "Oracle and Micron calm the funding concern and yields keep falling."
+    },
+    {
+     "name": "Base",
+     "prob": 49,
+     "text": "Two-way trade as chip demand offsets financing doubts.",
+     "invalidation": "A close below the lower cut point or above the upper one."
+    },
+    {
+     "name": "Bull",
+     "prob": 26,
+     "text": "Cooler data and lower oil let the chip bounce build.",
+     "invalidation": "VXN moves back above its 10 Dec level of 34.14."
+    }
+   ],
+   "history_probs": {
+    "bear": 13.2,
+    "base": 78.9,
+    "bull": 7.9,
+    "n": 1288
+   },
+   "probs_normalized": {
+    "bear": 25.0,
+    "base": 49.0,
+    "bull": 26.0
+   }
+  },
+  "next_month": {
+   "lower_pct": -6.5,
+   "upper_pct": 8.0,
+   "confidence": "Low",
+   "confidence_reason": "VIX at 23.25 and VXN at 31.02 leave wide outcomes. Fed hike odds, AI financing and a two-month drawdown in Nvidia all remain unresolved.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 26,
+     "text": "A hiking Fed and AI funding stress spread to more of the market.",
+     "invalidation": "Hike odds fall and neocloud funding stabilises."
+    },
+    {
+     "name": "Base",
+     "prob": 48,
+     "text": "Volatility eases gradually while the market digests earnings and rate odds.",
+     "invalidation": "VXN stays above 30 and the Nasdaq-100 breaks the lower cut."
+    },
+    {
+     "name": "Bull",
+     "prob": 26,
+     "text": "Lower oil and cooler inflation ease rate fears. Strong AI earnings restore confidence in the buildout.",
+     "invalidation": "January hike odds rise further."
+    }
+   ],
+   "history_probs": {
+    "bear": 23.0,
+    "base": 65.3,
+    "bull": 11.7,
+    "n": 1283
+   },
+   "probs_normalized": {
+    "bear": 26.0,
+    "base": 48.0,
+    "bull": 26.0
+   }
+  }
+ },
+ "fan_reason": "VIX 23.25 and VXN 31.02 both eased on 11 Dec but are still high. Hike odds, neocloud funding stress and a gap of 7.77 pts leave a fat bear tail. Falling oil and yields and a chip bid give the bull side a similar weight.",
+ "record_comment": "Next-day Brier is 0.591 vs 0.583 for history, and next-week is 0.574 vs 0.544. Base calls scored well in calm sessions but missed the -3.25% day and the -5.91% week, so tails get more weight.",
+ "watch_list": [
+  "Oracle results and how it describes AI financing",
+  "PPI at 14:30 CET Tuesday against the unofficial -0.2% consensus",
+  "VIX 23.25 and VXN 31.02: do they keep falling?",
+  "Neocloud stocks (Nebius, CoreWeave) and the Anthropic lockup headline"
+ ],
+ "memory_update": {
+  "running_thesis": "The Nasdaq-100 closed 26312.85 (+1.28%) on 11 Dec after -3.25% on 10 Dec. Chips rebounded on Broadcom while neoclouds fell again. Nvidia hit a 52-week low then rose 1.45%. VIX 23.25, VXN 31.02, gap 7.77, COR1M 22.11. 10-year 4.88%. Kalshi January hike 75.5%, March 55.5%. WTI fell to just above $77. Open: Oracle Monday, PPI Tue 15 Dec 14:30 CET, retail sales Wed, Micron Thu after the close.",
+  "open_questions": [
+   "Does Oracle ease or deepen the AI financing worry?",
+   "Does PPI move the 75.5% January hike odds?",
+   "Do neocloud funding problems spread beyond Nscale?",
+   "Do VIX and VXN keep falling from 23.25 and 31.02?"
+  ],
+  "themes": {
+   "AI financing stress": "Active; neoclouds hit again on 11 Dec, chips bid, Oracle Monday",
+   "Fed hikes and rates": "Echo; January hike 75.5%, March 55.5%, 10-year 4.88%",
+   "Nvidia scrutiny": "Continuing; new 52-week low on 11 Dec, +1.45% bounce",
+   "Volatility and correlation": "Easing: VIX 23.25, VXN 31.02, COR1M 22.11, VIX9D 23.29",
+   "Memory and chips": "Broadcom up nearly 9%, Micron up 6.6%; Micron earnings Thu 17 Dec after the close",
+   "Oil and Iran": "WTI down more than 6% to just above $77 on 11 Dec; official data stale to 8 Dec; rebound headline unverified",
+   "Inflation data": "CPI -0.08% m/m, core 0.24%; PPI Tue 15 Dec",
+   "Consumer": "Costco comps +7.7% ex gas; retail sales Wed 16 Dec",
+   "Labor data": "Payrolls -6.0k, unemployment 4.0%",
+   "Treasury demand": "29-year bid-to-cover 2.57 vs 2.61 in September",
+   "Rotation to small caps": "RTY +12% YTD vs SPX +6% as of the 7 Dec digest",
+   "Anthropic": "IPO lockup and Nasdaq-100 entry headlines unverified",
+   "Crypto": "Headline-only: Bitcoin near $48K"
+  }
+ },
+ "id": "2026-12-14-daily",
+ "slot": "daily",
+ "slot_label": "Daily (08:30 New York)",
+ "made_utc": "2026-12-14T13:44:30.300955+00:00",
+ "ref_date": "2026-12-11",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 38859,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 7240
+ },
+ "number_flags": [],
+ "posts_used": [
+  {
+   "title": "Chip Stocks Bounce but Week\u2019s Damage Is Done",
+   "url": "https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/",
+   "date": "2026-12-11",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Daily Take"
+  },
+  {
+   "title": "No Surprise on Rate Hike, Plenty on What\u2019s Ahead",
+   "url": "https://www.cboe.com/insights/posts/no-surprise-on-rate-hike-plenty-on-whats-ahead/",
+   "date": "2026-12-09",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Daily Take"
+  },
+  {
+   "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Macro Volatility Digest"
+  },
+  {
+   "title": "Week of 11/30/2026: VIX\u00ae Falls, but the Options Market Isn't Buying the Rebound",
+   "url": "https://www.cboe.com/insights/posts/week-of-11-30-2026-vix-falls-but-the-options-market-isnt-buying-the-rebound",
+   "date": "2026-11-30",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Macro Volatility Digest"
+  },
+  {
+   "title": "AI\u2019s Financing Woes Rattle Wall Street",
+   "url": "https://www.cboe.com/insights/posts/a-is-financing-woes-rattle-wall-street/",
+   "date": "2026-12-10",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  },
+  {
+   "title": "Stocks Rise Ahead of Fed Decision",
+   "url": "https://www.cboe.com/insights/posts/stocks-rise-ahead-of-fed-decision/",
+   "date": "2026-12-08",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  }
+ ]
+}
