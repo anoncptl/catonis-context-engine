@@ -1,0 +1,269 @@
+{
+ "headline": "Nasdaq-100 jumps 4.39% on 17 Dec; Micron guidance tests the chip rally",
+ "what_happened": {
+  "summary": "The Nasdaq-100 closed at 27406.29 on 17 Dec, up 4.39%. It followed +2.04% on 16 Dec and losses of 1.37% on 14 Dec and 0.86% on 15 Dec. The S&P 500 close for 17 Dec is not in the data yet. On 16 Dec it rose 1.17% to 6974.08.",
+  "market_action": "Volatility fell hard on 17 Dec. VIX dropped 14.26% to 20.38 and VXN dropped 11.11% to 27.11. COR1M fell 24.38% to 16.81.",
+  "macro": "Yields rose on 17 Dec even as stocks rallied: 2-year 4.81% (+10.0 bp), 10-year 4.99% (+9.0 bp), 30-year 5.38% (+8.0 bp). Kalshi puts a January hike at 81.5% (75.5% in the last brief) and March at 60.5%. Polymarket gives 99.7% to zero cuts in 2026, which agrees.",
+  "geopolitics": "Official oil data stops at 15 Dec: Brent 83.33 $/bbl (-1.13%), WTI 77.73 $/bbl (-1.84%). No source here verifies a geopolitical catalyst.",
+  "company_news": "Micron reported after the close on 17 Dec. No filing or release in the inputs gives its numbers. The reaction appears only in headlines."
+ },
+ "unconfirmed": [
+  "Headlines: Micron's record quarter came with a soft outlook, and Micron and Nike slid after results.",
+  "Headlines: US stock futures are lower before the open as the chip rally pauses.",
+  "Headlines: Nvidia surged 12%, and oil rose on Middle East tanker attacks before pulling back."
+ ],
+ "dominant_driver": "Single-stock or sector news",
+ "driver_reason": "Engine read: chips and AI names drove the 4.39% gain, because COR1M fell 24.38% to 16.81, which points to stock-specific moves, and Micron's results are the next chip test. VIX fell to 20.38 and VXN to 27.11, so both the broad market and tech eased, but VXN is still 6.73 points above VIX (same 17 Dec date), so tech carries more of the stress than the whole market.",
+ "leader": "QQQ",
+ "leader_reason": "Nasdaq-100 minus S&P 500 was 0.87 pct pts on 16 Dec and 1.68 pct pts over five sessions, and VXN minus VIX is 6.73, so tech leads and carries more implied stress. The S&P 500 close for 17 Dec is missing, so the latest gap is one session old.",
+ "overlap_with_previous": {
+  "continuing": [
+   "AI trade and chip leadership drive the index",
+   "Fed hikes and rising yields",
+   "Volatility easing from the 10 Dec spike"
+  ],
+  "new": [
+   "Nasdaq-100 +4.39% on 17 Dec",
+   "10-year yield up 9.0 bp to 4.99% during the rally",
+   "COR1M down to 16.81",
+   "Micron results and outlook, headline-only so far"
+  ],
+  "fading": [
+   "Oil retreat: official data stale to 15 Dec",
+   "Neocloud funding worries: no new evidence in the inputs"
+  ],
+  "echo_check": "The Fed hike theme is an echo: only the odds changed (January 81.5%). The AI financing theme has no new primary evidence, and the Micron reaction rests on headlines."
+ },
+ "scheduled_events": [
+  {
+   "when_vienna": "Fri 18 Dec 15:30",
+   "event": "US cash open: first reaction to Micron results",
+   "why_it_matters": "Micron reported after the close on 17 Dec. It is the main chip read after a 4.39% rally.",
+   "source": "Cboe post"
+  },
+  {
+   "when_vienna": "Fri 18 Dec 16:00",
+   "event": "Revised UoM Consumer Sentiment (unofficial forecast 55.8, previous 55.7)",
+   "why_it_matters": "A small surprise is unlikely to matter much. It is the only scheduled US data release in the next two sessions.",
+   "source": "Consensus (unofficial)"
+  },
+  {
+   "when_vienna": "Fri 18 Dec 16:00",
+   "event": "Revised UoM Inflation Expectations (previous 3.5%, no forecast listed)",
+   "why_it_matters": "Rising inflation expectations would add to hike odds already at 81.5% for January.",
+   "source": "Consensus (unofficial)"
+  },
+  {
+   "when_vienna": "Mon 21 Dec",
+   "event": "No official release or large-cap earnings listed",
+   "why_it_matters": "Next official data is GDP, personal income and outlays on Wed 23 Dec 14:30. Mon is driven by positioning and chip follow-through.",
+   "source": "FRED release calendar"
+  }
+ ],
+ "outlook": {
+  "next_day": {
+   "lower_pct": -1.8,
+   "upper_pct": 1.8,
+   "confidence": "Low",
+   "confidence_reason": "VIX at 20.38 and VXN at 27.11 both fell sharply, but VXN is 6.73 points above VIX, so tech can still move more than the broad market. After a 4.39% day, either a giveback or a follow-through fits the data.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 23,
+     "text": "The chip rally gives back on the Micron outlook, and the 10-year near 5% weighs on tech.",
+     "invalidation": "Chips hold the gain at the open and yields stop rising."
+    },
+    {
+     "name": "Base",
+     "prob": 55,
+     "text": "Choppy digestion of the 17 Dec gain, with chips mixed after Micron.",
+     "invalidation": "A move beyond 1.8% in either direction from the 17 Dec close."
+    },
+    {
+     "name": "Bull",
+     "prob": 22,
+     "text": "Momentum carries on, vol keeps falling and Micron is shrugged off.",
+     "invalidation": "VIX and VXN turn up from 20.38 and 27.11."
+    }
+   ],
+   "history_probs": {
+    "bear": 15.9,
+    "base": 70.5,
+    "bull": 13.6,
+    "n": 1294
+   },
+   "probs_normalized": {
+    "bear": 23.0,
+    "base": 55.0,
+    "bull": 22.0
+   }
+  },
+  "next_week": {
+   "lower_pct": -4.0,
+   "upper_pct": 4.5,
+   "confidence": "Low",
+   "confidence_reason": "Recent daily swings (-3.25%, +4.39%) are large for a VIX near 20, and VXN at 27.11 shows tech stress is still above the broad gauge at 20.38. VIX9D at 19.48 sits below VIX, so the front end is calmer than the month.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 22,
+     "text": "Rates pressure and doubts on AI spending return as the 4.39% rally fades.",
+     "invalidation": "The 10-year falls back below 4.9% while chips hold."
+    },
+    {
+     "name": "Base",
+     "prob": 54,
+     "text": "Range trading with holiday-thinned volume, with no official data before Wed 23 Dec.",
+     "invalidation": "A close beyond the cut points over five sessions."
+    },
+    {
+     "name": "Bull",
+     "prob": 24,
+     "text": "Vol keeps compressing and chip strength broadens, helped by a cooler PCE print on Wed 23 Dec.",
+     "invalidation": "Yields keep rising with the January hike odds above 81.5%."
+    }
+   ],
+   "history_probs": {
+    "bear": 15.5,
+    "base": 73.9,
+    "bull": 10.6,
+    "n": 1291
+   },
+   "probs_normalized": {
+    "bear": 22.0,
+    "base": 54.0,
+    "bull": 24.0
+   }
+  },
+  "next_month": {
+   "lower_pct": -6.5,
+   "upper_pct": 7.5,
+   "confidence": "Low",
+   "confidence_reason": "VIX 20.38 sits at the low edge of the 20 to 25 regime, where history shows fat left tails. VXN 27.11 and a hiking Fed (January 81.5%, March 60.5%) keep tech risk above the broad market.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 27,
+     "text": "Further hikes priced, the 10-year above 5% and AI financing doubts return.",
+     "invalidation": "Hike odds for March fall well below 60.5% and yields retreat."
+    },
+    {
+     "name": "Base",
+     "prob": 49,
+     "text": "Volatile but range-bound as the AI trade is tested by earnings in late January.",
+     "invalidation": "A decisive break of either cut point."
+    },
+    {
+     "name": "Bull",
+     "prob": 24,
+     "text": "Inflation cools, hike odds fade and chips lead a recovery.",
+     "invalidation": "A hot CPI in January lifts hike odds."
+    }
+   ],
+   "history_probs": {
+    "bear": 23.0,
+    "base": 63.4,
+    "bull": 13.6,
+    "n": 1284
+   },
+   "probs_normalized": {
+    "bear": 27.0,
+    "base": 49.0,
+    "bull": 24.0
+   }
+  }
+ },
+ "fan_reason": "VIX at 20.38 and VXN at 27.11 both fell, which favors a calmer path, but VXN stays 6.73 points above VIX and tech can still swing hard. Rising yields and January hike odds of 81.5% push toward bear, and falling vol and low COR1M at 16.81 push toward bull.",
+ "record_comment": "Next_day Brier is 0.580 against 0.561 for history, and next_week is 0.554 against 0.512, so both trail history slightly. The 10 Dec week call missed a +5.49% bull outcome with a 5.00 cut point, so this brief stays close to base rates.",
+ "watch_list": [
+  "Chip reaction to Micron at the 15:30 CET open",
+  "10-year yield near 4.99% and the January hike odds at 81.5%",
+  "VIX 20.38 and VXN 27.11: do both keep falling",
+  "Anthropic Nasdaq-100 entry on 21 Dec (earlier headline, unverified); 19-year auction Tue 22 Dec, results 19:00 CET"
+ ],
+ "memory_update": {
+  "running_thesis": "The Nasdaq-100 closed 27406.29 (+4.39%) on 17 Dec after +2.04% on 16 Dec. VIX 20.38, VXN 27.11, gap 6.73, COR1M 16.81. 10-year 4.99% (+9.0 bp), 2-year 4.81%. Kalshi January hike 81.5%, March 60.5%. Micron reported after the close on 17 Dec; reaction is headline-only (soft outlook, futures lower). Oil data stale to 15 Dec (WTI 77.73). Next data: UoM Fri 18 Dec 16:00 CET, GDP and PCE Wed 23 Dec.",
+  "open_questions": [
+   "Does the chip rally survive the Micron outlook?",
+   "Do yields at 4.99% cap tech?",
+   "Do VIX and VXN keep falling from 20.38 and 27.11?",
+   "Does the Anthropic Nasdaq-100 entry on 21 Dec go ahead?"
+  ],
+  "themes": {
+   "Chip rally and AI trade": "Active; +4.39% on 17 Dec, Micron outlook headline-only",
+   "Fed hikes and yields": "Echo; January 81.5%, March 60.5%, 10-year 4.99%",
+   "Volatility and correlation": "Easing; VIX 20.38, VXN 27.11, COR1M 16.81, VIX9D 19.48",
+   "AI financing stress": "Quiet; neocloud and Oracle follow-up not in the inputs",
+   "Nvidia scrutiny": "Continuing; 12% surge on 17 Dec is headline-only",
+   "Oil": "Fading; official data stale to 15 Dec, WTI 77.73",
+   "Inflation data": "CPI -0.08% m/m, core 0.24%, PPI -0.13% m/m; PCE Wed 23 Dec",
+   "Labor data": "Payrolls -6.0k, unemployment 4.0%",
+   "Anthropic Nasdaq-100 entry": "Headline-only: 21 Dec entry",
+   "Treasury demand": "29-year bid-to-cover 2.57 vs 2.61; 19-year auction Tue 22 Dec",
+   "Consumer": "UoM sentiment Fri 18 Dec 16:00 CET"
+  }
+ },
+ "id": "2026-12-18-daily",
+ "slot": "daily",
+ "slot_label": "Daily (08:30 New York)",
+ "made_utc": "2026-12-18T13:31:43.269246+00:00",
+ "ref_date": "2026-12-17",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 38104,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 11079
+ },
+ "number_flags": [],
+ "posts_used": [
+  {
+   "title": "Chip Stocks Bounce but Week\u2019s Damage Is Done",
+   "url": "https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/",
+   "date": "2026-12-11",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Daily Take"
+  },
+  {
+   "title": "No Surprise on Rate Hike, Plenty on What\u2019s Ahead",
+   "url": "https://www.cboe.com/insights/posts/no-surprise-on-rate-hike-plenty-on-whats-ahead/",
+   "date": "2026-12-09",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Daily Take"
+  },
+  {
+   "title": "Week of 12/14/2026: Equity Volatility Calm as Investors Monetize Hedges",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-14-2026-equity-volatility-calm-as-investors-monetize-hedges/",
+   "date": "2026-12-14",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Macro Volatility Digest"
+  },
+  {
+   "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Macro Volatility Digest"
+  },
+  {
+   "title": "Market Metrics That Matter: European Equities November Volume Briefing",
+   "url": "https://www.cboe.com/insights/posts/market-metrics-that-matter-european-equities-november-volume-briefing/",
+   "date": "2026-12-14",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "new"
+  },
+  {
+   "title": "Market Metrics That Matter: U.S. Cash Equities November Volume Briefing",
+   "url": "https://www.cboe.com/insights/posts/market-metrics-that-matter-u-s-cash-equities-november2026-volume-briefing/",
+   "date": "2026-12-17",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "new"
+  }
+ ]
+}
