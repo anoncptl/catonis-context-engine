@@ -1,0 +1,269 @@
+{
+ "headline": "Nasdaq-100 +1.53% to 27826.76 as VIX falls to 17.39 and VXN to 23.53",
+ "what_happened": {
+  "summary": "The Nasdaq-100 closed at 27826.76 on 18 Dec, up 1.53%. It followed +4.39% on 17 Dec and +2.04% on 16 Dec. The S&P 500 close for 18 Dec is not in the data yet. On 17 Dec it rose 3.19% to 7196.6.",
+  "market_action": "VIX fell 14.67% to 17.39 and VXN fell 13.21% to 23.53. VIX9D dropped 26.64% to 14.29 and COR1M fell 24.45% to 12.7. SKEW rose 4.52% to 147.39 while overall volatility collapsed.",
+  "macro": "The 10-year yield was 4.98% (-1.0 bp) and the 2-year 4.81% on 18 Dec. Kalshi prices a January hike at 84.5% and a March hike at 60.5%. High-yield spreads tightened 18 bp to 3.71 on 17 Dec. The Atlanta Fed GDPNow estimate for the current quarter is 1.47%, a model estimate and not an official print.",
+  "geopolitics": "Oil data is stale to 15 Dec, with WTI at 77.73 and Brent at 83.33. Middle East supply risk is not covered by a primary source today.",
+  "company_news": "Chip and AI names drove the 16 to 18 Dec rebound. The Micron reaction after its 17 Dec report is not in the inputs beyond price action. Cboe's corporate KPI binary options reached 89k open interest, with most trading bullish on tech earnings."
+ },
+ "unconfirmed": [
+  "Headline: Anthropic is entering the Nasdaq-100 (reported as 21 Dec); no primary source in the inputs.",
+  "Headline: Trump calls for a 3-point Fed rate cut and says he still wants to fire Fed governor Lisa Cook.",
+  "Headline: Nasdaq 100 futures up 0.65% and Nvidia up 3.1% premarket, plus reports on AI export restrictions and data centre financing."
+ ],
+ "dominant_driver": "Volatility and positioning",
+ "driver_reason": "VIX fell 14.67% to 17.39 and VXN fell 13.21% to 23.53, both as of 18 Dec, so the broad market and tech are both de-risking. The VXN minus VIX gap is 6.14, so tech still carries more stress than the broad market. SKEW rose to 147.39 while VIX9D fell to 14.29, so short-dated fear is gone but tail hedges are being bought.",
+ "leader": "QQQ",
+ "leader_reason": "The Nasdaq-100 beat the S&P 500 by 1.2 pct pts on 17 Dec and by 3.36 pct pts over the last 5 sessions. The VXN minus VIX gap of 6.14 shows tech is still the more stressed index. COR1M at 12.7 points to stock-specific moves.",
+ "overlap_with_previous": {
+  "continuing": [
+   "Chip and AI rebound after the 10 Dec selloff",
+   "Hawkish Fed pricing: January hike 84.5%, March 60.5%",
+   "Volatility easing from the 10 Dec spike"
+  ],
+  "new": [
+   "VIX9D at 14.29 and COR1M at 12.7, both sharply lower",
+   "SKEW up 4.52% to 147.39 while VIX fell",
+   "Fed independence headlines (Cook, rate cut call, dot plot communications), all unverified"
+  ],
+  "fading": [
+   "Oil retreat: data stale to 15 Dec",
+   "Micron outlook worry: price action did not confirm it"
+  ],
+  "echo_check": "The Fed hike theme repeats with only a small odds change (January 84.5% vs 81.5% before), so treat it as an echo. The AI rebound has new price evidence. The Anthropic index entry has no new primary evidence."
+ },
+ "scheduled_events": [
+  {
+   "when_vienna": "Mon 21 Dec 15:30",
+   "event": "US cash open. No official data release is listed for Monday.",
+   "why_it_matters": "The first session after a three-day rally and a volatility collapse. Direction comes from flows and headlines, not data.",
+   "source": "FRED release calendar"
+  },
+  {
+   "when_vienna": "Tue 22 Dec 16:00",
+   "event": "CB Consumer Confidence (consensus 101.6, previous 103.3, unofficial)",
+   "why_it_matters": "A weak read would add to growth worries. A strong read supports hike pricing.",
+   "source": "Consensus (unofficial)"
+  },
+  {
+   "when_vienna": "Tue 22 Dec 19:00",
+   "event": "Treasury 19-year 11-month auction, $13 billion (results)",
+   "why_it_matters": "Weak demand could push long yields higher, which has pressured tech. The 10-year is near 4.98%.",
+   "source": "Treasury auction schedule"
+  },
+  {
+   "when_vienna": "Wed 23 Dec 14:30",
+   "event": "GDP (consensus 4.3%), Personal Income and Outlays with Core PCE m/m (consensus 0.2%, previous 0.3%, unofficial), New Residential Construction",
+   "why_it_matters": "Falls just after the next two sessions. The core PCE print feeds directly into January hike odds of 84.5%.",
+   "source": "FRED release calendar"
+  }
+ ],
+ "outlook": {
+  "next_day": {
+   "lower_pct": -1.6,
+   "upper_pct": 1.6,
+   "confidence": "Low",
+   "confidence_reason": "VIX at 17.39 puts the history regime at 15 to 20, where the 10th to 90th percentile range is -1.62 to 1.51. VXN at 23.53 and recent daily moves above 1.5% argue for slightly wider tails.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 21,
+     "text": "Profit-taking after three sessions of gains and a collapse in VIX.",
+     "invalidation": "Chip leadership holds and VXN stays at or below 23.53."
+    },
+    {
+     "name": "Base",
+     "prob": 57,
+     "text": "A holiday-week session that consolidates the rebound.",
+     "invalidation": "A move beyond the cut points in either direction."
+    },
+    {
+     "name": "Bull",
+     "prob": 22,
+     "text": "Follow-through in chips as volatility keeps falling.",
+     "invalidation": "Yields rise sharply and VXN turns higher."
+    }
+   ],
+   "history_probs": {
+    "bear": 10.3,
+    "base": 81.1,
+    "bull": 8.6,
+    "n": 2094
+   },
+   "probs_normalized": {
+    "bear": 21.0,
+    "base": 57.0,
+    "bull": 22.0
+   }
+  },
+  "next_week": {
+   "lower_pct": -3.8,
+   "upper_pct": 4.0,
+   "confidence": "Low",
+   "confidence_reason": "Same-regime history gives a 10th to 90th percentile range of -3.27 to 3.24. Two of the last resolved weekly forecasts finished above the upper cut, so the range is widened. VXN at 23.53 is still above VIX at 17.39.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 21,
+     "text": "Hot core PCE or a weak auction lifts yields and the AI rebound fades.",
+     "invalidation": "10-year yield falls back and VXN keeps declining."
+    },
+    {
+     "name": "Base",
+     "prob": 55,
+     "text": "Choppy holiday trade with consolidation after a large three-day gain.",
+     "invalidation": "A break outside the cut points."
+    },
+    {
+     "name": "Bull",
+     "prob": 24,
+     "text": "Soft inflation data and falling volatility extend the rally.",
+     "invalidation": "Core PCE comes in above the 0.2% consensus."
+    }
+   ],
+   "history_probs": {
+    "bear": 7.2,
+    "base": 87.7,
+    "bull": 5.1,
+    "n": 2094
+   },
+   "probs_normalized": {
+    "bear": 21.0,
+    "base": 55.0,
+    "bull": 24.0
+   }
+  },
+  "next_month": {
+   "lower_pct": -6.5,
+   "upper_pct": 7.5,
+   "confidence": "Low",
+   "confidence_reason": "Same-regime history gives -7.16 to 6.53 for the 10th to 90th percentile, with a positive median of 1.45. A Fed hike is priced at 84.5% for January, and the AI financing questions are open.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 25,
+     "text": "A January hike and renewed AI funding worries bring a retest of the 10 Dec lows.",
+     "invalidation": "Yields fall below 4.8% with chips still leading."
+    },
+    {
+     "name": "Base",
+     "prob": 50,
+     "text": "Range trade as hike pricing and the AI rebound offset each other.",
+     "invalidation": "VIX above 25 or a clean break above recent highs."
+    },
+    {
+     "name": "Bull",
+     "prob": 25,
+     "text": "Volatility stays low and AI leadership resumes after the year-end.",
+     "invalidation": "A hawkish Fed surprise or a failed Treasury auction."
+    }
+   ],
+   "history_probs": {
+    "bear": 11.8,
+    "base": 82.2,
+    "bull": 6.0,
+    "n": 2091
+   },
+   "probs_normalized": {
+    "bear": 25.0,
+    "base": 50.0,
+    "bull": 25.0
+   }
+  }
+ },
+ "fan_reason": "VIX at 17.39 and VXN at 23.53 are both far below last week, which supports the base case, but the 6.14 gap means tech can still swing more than the index. The tails stay wide because a jump in yields or a reversal in chips could bring volatility back quickly.",
+ "record_comment": "Next-day Brier is 0.567 against 0.541 for history, and next-week is 0.568 against 0.558, so both are slightly worse than history. The last two weekly forecasts missed on the upside with actuals of +5.49% and +5.75%, so the weekly range is wider here.",
+ "watch_list": [
+  "VIX and VXN: do they hold below 17.39 and 23.53?",
+  "10-year yield against 4.98% and Tuesday's 19-year auction at 19:00 CET",
+  "Chip leadership and Nvidia in the premarket (headline-only so far)",
+  "Core PCE on Wed 23 Dec at 14:30 CET against the January hike odds of 84.5%"
+ ],
+ "memory_update": {
+  "running_thesis": "The Nasdaq-100 closed 27826.76 (+1.53%) on 18 Dec after +4.39% on 17 Dec. VIX 17.39, VXN 23.53, gap 6.14, COR1M 12.7, SKEW 147.39. 10-year 4.98%, 2-year 4.81%. Kalshi January hike 84.5%, March 60.5%. S&P 500 data stops at 17 Dec (7196.6, +3.19%). Oil data stale to 15 Dec (WTI 77.73). Next: CB confidence and 19-year auction Tue 22 Dec, GDP and PCE Wed 23 Dec. Fed independence and Anthropic index entry headlines are unverified.",
+  "open_questions": [
+   "Does the chip rally hold as volatility collapses?",
+   "Do yields near 4.98% cap tech?",
+   "Does core PCE on 23 Dec move January hike odds from 84.5%?",
+   "Does the Anthropic Nasdaq-100 entry go ahead?"
+  ],
+  "themes": {
+   "Volatility and correlation": "Easing sharply; VIX 17.39, VXN 23.53, COR1M 12.7, VIX9D 14.29, SKEW 147.39 rising",
+   "Chip rally and AI trade": "Active; +4.39% on 17 Dec and +1.53% on 18 Dec",
+   "Fed hikes and rates": "Echo; January 84.5%, March 60.5%, 10-year 4.98%",
+   "Fed independence headlines": "New, unverified: Cook, 3-point cut call, dot plot communications",
+   "Anthropic Nasdaq-100 entry": "Headline-only; 21 Dec entry",
+   "Oil": "Fading; official data stale to 15 Dec, WTI 77.73",
+   "Inflation data": "CPI -0.08% m/m, core 0.24%; core PCE Wed 23 Dec, consensus 0.2% (unofficial)",
+   "Treasury demand": "19-year auction Tue 22 Dec, $13 billion",
+   "Credit": "HY OAS 3.71 on 17 Dec, tightened 18 bp",
+   "Consumer": "CB confidence Tue 22 Dec 16:00 CET, consensus 101.6 (unofficial)",
+   "KPI binary options": "Open interest above 89k contracts, mostly bullish tech earnings bets",
+   "Holiday thin trading": "Holiday-shortened week; liquidity may be thin"
+  }
+ },
+ "id": "2026-12-21-daily",
+ "slot": "daily",
+ "slot_label": "Daily (08:30 New York)",
+ "made_utc": "2026-12-21T13:31:44.564922+00:00",
+ "ref_date": "2026-12-18",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 37204,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 6045
+ },
+ "number_flags": [],
+ "posts_used": [
+  {
+   "title": "Chip Stocks Bounce but Week\u2019s Damage Is Done",
+   "url": "https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/",
+   "date": "2026-12-11",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Daily Take"
+  },
+  {
+   "title": "No Surprise on Rate Hike, Plenty on What\u2019s Ahead",
+   "url": "https://www.cboe.com/insights/posts/no-surprise-on-rate-hike-plenty-on-whats-ahead/",
+   "date": "2026-12-09",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Daily Take"
+  },
+  {
+   "title": "Week of 12/14/2026: Equity Volatility Calm as Investors Monetize Hedges",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-14-2026-equity-volatility-calm-as-investors-monetize-hedges/",
+   "date": "2026-12-14",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Macro Volatility Digest"
+  },
+  {
+   "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Macro Volatility Digest"
+  },
+  {
+   "title": "Behind the Launch of KPI Binary Options",
+   "url": "https://www.cboe.com/insights/posts/behind-the-launch-of-kpi-binary-options/",
+   "date": "2026-12-18",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "new"
+  },
+  {
+   "title": "What I'm Hearing About Prediction Markets Right Now",
+   "url": "https://www.cboe.com/insights/posts/what-im-hearing-about-prediction-markets-right-now",
+   "date": "2026-12-18",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "new"
+  }
+ ]
+}
