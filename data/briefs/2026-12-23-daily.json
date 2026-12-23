@@ -1,0 +1,269 @@
+{
+ "headline": "Nasdaq-100 -1.33% as yields hold at 5.02%; core PCE lands at 14:30 CET",
+ "what_happened": {
+  "summary": "The Nasdaq-100 closed at 27528.26 on 22 Dec, down 1.33%. That ended a four-session winning run that included +4.39% on 17 Dec and +1.53% on 18 Dec. The S&P 500 fell 0.42% to 7318.07. The newest Daily Take in the inputs dates from 11 Dec, so the 22 Dec read comes from index, volatility and rates data.",
+  "market_action": "Tech lagged: Nasdaq-100 minus S&P 500 was -0.9 pct pts on the day and +0.84 pct pts over five sessions. VIX rose 2.06% to 17.35 and VXN rose 4.49% to 23.72. COR1M rose 6.22% to 13.15 and SKEW rose to 152.34.",
+  "macro": "The 10-year yield sits at 5.02% and the 2-year at 4.85%, both little changed. Kalshi prices a January hike at 85.5% and March at 62.5%. The 19-year 11-month auction drew a bid to cover of 2.8, against 2.57 at the 15 Sep auction, at a high yield of 5.44% against 5.42%. Core PCE for October was 0.29% m/m and 3.26% y/y. The November print was released at 14:30 CET and is not in the inputs yet.",
+  "geopolitics": "Oil data are stale: the latest official WTI is 77.73 and Brent 83.33, both from 15 Dec. Iran headlines are unverified.",
+  "company_news": "No SEC filings in the inputs. The Fed said its extra capital requirement for the largest banks stays at 2026 levels through 31 Dec 2027. Nvidia and Anthropic are in headlines as weak, but no primary source confirms it."
+ },
+ "unconfirmed": [
+  "Headline: Nasdaq-100 futures snapped a 4-day streak on chip export concerns.",
+  "Headline: Nvidia and Anthropic tumbled; US futures steady to higher before the inflation data.",
+  "Headline: Oil fell more than 2% as Iran attack concerns eased and US crude inventories rose."
+ ],
+ "dominant_driver": "Fed and rates",
+ "driver_reason": "VIX rose 2.06% to 17.35 and VXN rose 4.49% to 23.72, both as of 22 Dec. The VXN minus VIX gap of 6.37 is wider than the 5.7 a day earlier, so tech carries more of the stress than the broad market. With the 10-year at 5.02% and a January hike priced at 85.5%, today's core PCE decides whether that stress grows or fades.",
+ "leader": "QQQ",
+ "leader_reason": "Nasdaq-100 minus S&P 500 was -0.9 pct pts yesterday, so tech led the decline, while the five-session figure is still +0.84 pct pts. The VXN minus VIX gap of 6.37 and a COR1M rise to 13.15 keep Nasdaq-specific risk in front.",
+ "overlap_with_previous": {
+  "continuing": [
+   "Fed hikes and rising yields: January hike odds 85.5%, 10-year 5.02%",
+   "Chip rally pause: first down day after four gains",
+   "Volatility easing from the 10 Dec spike, but VXN and SKEW ticked up"
+  ],
+  "new": [
+   "Strong 19-year auction: bid to cover 2.8 vs 2.57 last time",
+   "COR1M +6.22% and SKEW at 152.34 on a down day",
+   "Fed keeps the big-bank capital requirement at 2026 levels through 2027"
+  ],
+  "fading": [
+   "Oil as a driver: official data stale to 15 Dec",
+   "Anthropic Nasdaq-100 entry: no new evidence"
+  ],
+  "echo_check": "Chip export-control headlines repeat from the last brief with no filing or official source behind them. The Fed hike theme is an echo, with one new datapoint: January odds rose from 83.5% to 85.5%."
+ },
+ "scheduled_events": [
+  {
+   "when_vienna": "Wed 23 Dec 14:30",
+   "event": "Personal Income and Outlays (core PCE). Consensus 0.2% m/m, previous 0.3% (unofficial). Released at the time of this brief; the result is not in the inputs.",
+   "why_it_matters": "It is the main test for hike odds. October core PCE was 0.29% m/m and 3.26% y/y. A hot print would support the January hike pricing and pressure long-duration tech.",
+   "source": "FRED release calendar"
+  },
+  {
+   "when_vienna": "Wed 23 Dec 14:30",
+   "event": "Gross Domestic Product. Final Q3 consensus 4.3% q/q, previous 4.3% (unofficial); price index consensus 1.9% (unofficial).",
+   "why_it_matters": "Growth backs the case for higher rates. GDPNow for the current quarter is 1.47%, which is an Atlanta Fed model estimate and not an official print.",
+   "source": "FRED release calendar"
+  },
+  {
+   "when_vienna": "Wed 23 Dec 14:30",
+   "event": "New Residential Construction (housing starts)",
+   "why_it_matters": "Rate-sensitive data point with a 10-year at 5.02%. No consensus in the inputs.",
+   "source": "FRED release calendar"
+  },
+  {
+   "when_vienna": "Thu 24 Dec 14:30",
+   "event": "Unemployment Insurance Weekly Claims Report",
+   "why_it_matters": "Labor read after payrolls of -6.0k and unemployment at 4.0%. Engine read: holiday liquidity may be thin, which can exaggerate moves.",
+   "source": "FRED release calendar"
+  }
+ ],
+ "outlook": {
+  "next_day": {
+   "lower_pct": -1.6,
+   "upper_pct": 1.6,
+   "confidence": "Low",
+   "confidence_reason": "The core PCE print is out at 14:30 CET and is not in the inputs. VIX 17.35 and VXN 23.72 point to a wide range for tech. The same-regime base rates are p10 -1.62 and p90 1.51.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 23,
+     "text": "A hot core PCE or confirmed chip export curbs push yields higher and extend yesterday's tech weakness.",
+     "invalidation": "The 10-year falls back below 5.0% and VXN drops below 22.7."
+    },
+    {
+     "name": "Base",
+     "prob": 55,
+     "text": "Data land near the 0.2% consensus (unofficial) and the Nasdaq-100 moves inside the cut points.",
+     "invalidation": "A move beyond 1.6% in either direction."
+    },
+    {
+     "name": "Bull",
+     "prob": 22,
+     "text": "A soft print eases hike odds and chip buyers return.",
+     "invalidation": "The 10-year rises above 5.02% and the January hike odds climb above 85.5%."
+    }
+   ],
+   "history_probs": {
+    "bear": 10.3,
+    "base": 81.1,
+    "bull": 8.6,
+    "n": 2096
+   },
+   "probs_normalized": {
+    "bear": 23.0,
+    "base": 55.0,
+    "bull": 22.0
+   }
+  },
+  "next_week": {
+   "lower_pct": -3.8,
+   "upper_pct": 4.0,
+   "confidence": "Low",
+   "confidence_reason": "The week is holiday-shortened and tech vol is still elevated, with VXN at 23.72 against VIX at 17.35. Same-regime base rates are p10 -3.27 and p90 3.24, so the cuts are wider than history.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 22,
+     "text": "Rate pressure and AI doubts return as the chip rally fades with the 10-year above 5%.",
+     "invalidation": "Nasdaq-100 holds above its 22 Dec close of 27528.26 and HY spreads keep tightening from 3.57."
+    },
+    {
+     "name": "Base",
+     "prob": 55,
+     "text": "Choppy consolidation after the 4.39% and 1.53% advances.",
+     "invalidation": "A move beyond the cut points."
+    },
+    {
+     "name": "Bull",
+     "prob": 23,
+     "text": "Falling volatility and calm yields allow the rally to extend.",
+     "invalidation": "VXN back above 27 or the 10-year moving well above 5.02%."
+    }
+   ],
+   "history_probs": {
+    "bear": 7.2,
+    "base": 87.7,
+    "bull": 5.1,
+    "n": 2094
+   },
+   "probs_normalized": {
+    "bear": 22.0,
+    "base": 55.0,
+    "bull": 23.0
+   }
+  },
+  "next_month": {
+   "lower_pct": -6.5,
+   "upper_pct": 7.5,
+   "confidence": "Low",
+   "confidence_reason": "January hike odds at 85.5%, a 10-year at 5.02% and a VXN of 23.72 leave wide tails both ways. The month includes the January Fed decision. Same-regime base rates are p10 -7.16 and p90 6.53.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 24,
+     "text": "Hikes and high yields squeeze valuations and the AI financing debate returns.",
+     "invalidation": "Hike odds fall sharply and the 10-year drops below 4.9%."
+    },
+    {
+     "name": "Base",
+     "prob": 51,
+     "text": "Range trade with the vol decline from the 10 Dec spike holding.",
+     "invalidation": "VIX above 25 or VXN above 30."
+    },
+    {
+     "name": "Bull",
+     "prob": 25,
+     "text": "Cooler inflation and strong earnings extend the chip recovery.",
+     "invalidation": "A hot CPI on 13 Jan or a hawkish surprise from the Fed."
+    }
+   ],
+   "history_probs": {
+    "bear": 11.8,
+    "base": 82.2,
+    "bull": 6.0,
+    "n": 2091
+   },
+   "probs_normalized": {
+    "bear": 24.0,
+    "base": 51.0,
+    "bull": 25.0
+   }
+  }
+ },
+ "fan_reason": "VIX at 17.35 is calm, but VXN at 23.72 and rising shows tech carries the stress, so the next session is wide and event-driven. Over a week and a month, hikes and a 5% 10-year lean bearish, while falling volatility since 10 Dec leans bullish.",
+ "record_comment": "Next-day Brier is 0.544 against 0.501 for history, so base-heavy calls have been slightly worse than the base rate. Next-week is 0.568 against 0.558. The costliest miss was the +5.75% week on 11 Dec, which suggests the upside tail has been underweighted.",
+ "watch_list": [
+  "Core PCE and GDP reaction at 14:30 CET (results not in the inputs yet)",
+  "10-year yield against 5.02% and January hike odds against 85.5%",
+  "VXN against VIX: gap of 6.37, COR1M at 13.15",
+  "Chip export-control headlines: any primary source or confirmation"
+ ],
+ "memory_update": {
+  "running_thesis": "The Nasdaq-100 closed 27528.26 (-1.33%) on 22 Dec after four up sessions. The S&P 500 closed 7318.07 (-0.42%). VIX 17.35, VXN 23.72, gap 6.37, COR1M 13.15, SKEW 152.34. 10-year 5.02%, 2-year 4.85%. Kalshi January hike 85.5%, March 62.5%. The 19-year auction was strong (bid to cover 2.8). Core PCE, GDP and housing starts came out 23 Dec at 14:30 CET; results not yet seen. Claims Thu 24 Dec 14:30 CET. Chip export-control headlines are unverified. Oil data stale to 15 Dec.",
+  "open_questions": [
+   "How did core PCE on 23 Dec move January hike odds from 85.5%?",
+   "Does tech weakness (VXN +4.49%) extend with yields above 5%?",
+   "Do chip export-control headlines get verified?",
+   "Does the Anthropic Nasdaq-100 entry go ahead?"
+  ],
+  "themes": {
+   "Fed hikes and rising yields": "Echo; January 85.5%, March 62.5%, 10-year 5.02%",
+   "Chip rally and AI trade": "Paused: +4.39% on 17 Dec, +1.53% on 18 Dec, +0.26% on 21 Dec, -1.33% on 22 Dec",
+   "Volatility and correlation": "VIX 17.35, VXN 23.72, COR1M 13.15 up; SKEW 152.34 rising",
+   "Treasury demand": "19-year auction strong, bid to cover 2.8 vs 2.57; next auctions 28 and 29 Dec",
+   "Inflation data": "Core PCE and GDP released 23 Dec 14:30 CET; consensus 0.2% (unofficial); result not yet seen",
+   "Chip export controls": "Headline-only; futures lower per headlines",
+   "Oil": "Fading; official data stale to 15 Dec, WTI 77.73",
+   "Credit": "HY OAS 3.57 on 21 Dec, tightening",
+   "Anthropic": "Nasdaq-100 entry and lockup headlines unverified",
+   "Holiday thin trading": "Holiday-shortened week; liquidity may be thin",
+   "Labor data": "Payrolls -6.0k, unemployment 4.0%",
+   "KPI binary options": "Open interest above 89k contracts, mostly bullish tech earnings bets"
+  }
+ },
+ "id": "2026-12-23-daily",
+ "slot": "daily",
+ "slot_label": "Daily (08:30 New York)",
+ "made_utc": "2026-12-23T13:31:52.132513+00:00",
+ "ref_date": "2026-12-22",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 37768,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "output_tokens": 7379
+ },
+ "number_flags": [],
+ "posts_used": [
+  {
+   "title": "Chip Stocks Bounce but Week\u2019s Damage Is Done",
+   "url": "https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/",
+   "date": "2026-12-11",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Daily Take"
+  },
+  {
+   "title": "No Surprise on Rate Hike, Plenty on What\u2019s Ahead",
+   "url": "https://www.cboe.com/insights/posts/no-surprise-on-rate-hike-plenty-on-whats-ahead/",
+   "date": "2026-12-09",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Daily Take"
+  },
+  {
+   "title": "Week of 12/14/2026: Equity Volatility Calm as Investors Monetize Hedges",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-14-2026-equity-volatility-calm-as-investors-monetize-hedges/",
+   "date": "2026-12-14",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Macro Volatility Digest"
+  },
+  {
+   "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Macro Volatility Digest"
+  },
+  {
+   "title": "Look Back: Cboe Q4 2026 Index Updates",
+   "url": "https://www.cboe.com/insights/posts/look-back-cboe-q-4-2026-index-updates/",
+   "date": "2026-12-22",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "new"
+  },
+  {
+   "title": "Reflecting on a Strong 2026 at Cboe",
+   "url": "https://www.cboe.com/insights/posts/reflecting-on-a-strong-2026-at-cboe/",
+   "date": "2026-12-21",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  }
+ ]
+}
