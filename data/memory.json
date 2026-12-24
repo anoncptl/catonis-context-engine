@@ -1,13 +1,13 @@
 {
- "running_thesis": "The Nasdaq-100 closed 27528.26 (-1.33%) on 22 Dec after four up sessions. The S&P 500 closed 7318.07 (-0.42%). VIX 17.35, VXN 23.72, gap 6.37, COR1M 13.15, SKEW 152.34. 10-year 5.02%, 2-year 4.85%. Kalshi January hike 85.5%, March 62.5%. The 19-year auction was strong (bid to cover 2.8). Core PCE, GDP and housing starts came out 23 Dec at 14:30 CET; results not yet seen. Claims Thu 24 Dec 14:30 CET. Chip export-control headlines are unverified. Oil data stale to 15 Dec.",
+ "running_thesis": "The Nasdaq-100 closed 27865.04 (+1.22%) on 23 Dec after the 22 Dec drop. S&P 500 7378.44 (+0.82%). VIX 15.68, VXN 21.07, gap 5.39, COR1M 10.99, SKEW 154.8. 10-year 5.03%, 2-year 4.86%. Core PCE was 0.25% m/m, 3.41% y/y. Kalshi January hike 87.5%, March 61.5%. Claims Thu 24 Dec 14:30 CET. Auctions 28 Dec (2y, 5y) and 29 Dec (7y). Trade truce headlines are unverified. Oil data lag to 22 Dec, WTI 86.64.",
  "open_questions": [
-  "How did core PCE on 23 Dec move January hike odds from 85.5%?",
-  "Does tech weakness (VXN +4.49%) extend with yields above 5%?",
-  "Do chip export-control headlines get verified?",
+  "Does the 10-year hold near 5.03% through the Treasury supply on 28 and 29 Dec?",
+  "Does SKEW at 154.8 signal hedging despite the VIX drop?",
+  "Is the US-China trade truce extension verified?",
   "Does the Anthropic Nasdaq-100 entry go ahead?"
  ],
  "themes": {
-  "Fed hikes and rising yields": "Echo; January 85.5%, March 62.5%, 10-year 5.02%",
+  "Fed hikes and rising yields": "Echo; January 87.5%, March 61.5%, 10-year 5.03%",
   "NVDA leadership change": "continuing, headline-driven echo",
   "Oil retreat": "fading; official data stale to 11 Nov",
   "Tech volatility (VXN near 29)": "elevated",
@@ -15,13 +15,13 @@
   "AI trade test (NVDA earnings, Anthropic IPO)": "new, headline-only so far",
   "NVDA leadership change and earnings": "strengthening, price and options evidence on 16 Nov",
   "AI trade test (Nvidia earnings, Anthropic IPO)": "active; Anthropic IPO is headline-only",
-  "Volatility and implied correlation": "Easing; VIX 18.38, VXN 26.46, COR1M 12.38, SKEW 152.8",
+  "Volatility and implied correlation": "Compressing; VIX 15.68, VXN 21.07, COR1M 10.99, SKEW 154.8 rising",
   "Nvidia leadership change and earnings": "strengthening; price, options and retail-positioning evidence; earnings after the close Tue 17 Nov",
   "Tech volatility and implied correlation": "elevated; VXN 33.12, COR1M 23.24 rising",
   "Nvidia earnings and leadership change": "new evidence: results and guidance beat; succession questions remain",
   "AI trade test (Anthropic IPO)": "active; debut Thursday",
-  "Oil": "Fading; official data stale to 15 Dec, WTI 77.73",
-  "Credit": "HY OAS 3.57 on 21 Dec, tightening",
+  "Oil": "Rebounding in lagging data: WTI 86.64, Brent 93.05 on 22 Dec",
+  "Credit": "HY OAS 3.58 on 22 Dec, little changed",
   "Nvidia leadership, earnings and scrutiny": "continuing; probes and succession open, overshadowed by wider AI selloff",
   "Healthcare and Dow weakness": "continuing; healthcare lost 2% or more on 19 Nov per Cboe",
   "AI trade test (Anthropic IPO, Nvidia, AMD)": "active; Anthropic debut reversed into a broad selloff, AMD allegations new",
@@ -40,7 +40,7 @@
   "Tariff headlines": "No detail, unverified",
   "AI trade unwind and Nvidia scrutiny": "Active; S&P CreditWatch negative, Moody's outlook cut, probes and hearings open, rebound headlines unverified",
   "Nvidia leadership, scrutiny and credit": "Active; Huang hearings 1 and 3 Dec, general counsel 2 Dec, CreditWatch negative, outlook cut",
-  "Holiday thin trading": "Holiday-shortened week; liquidity may be thin",
+  "Holiday thin trading": "Christmas Eve session; liquidity may be thin",
   "AI trade unwind and rebound": "Active; rebound on 27 Nov, Anthropic IPO weak after debut, testimony headlines unverified",
   "AI trade rebound": "Stalled on 2 Dec after three up sessions; premarket weakness headline-only",
   "Month-end and holiday flows": "30 Nov rally may include rebalancing distortion",
@@ -72,8 +72,11 @@
   "Consumer": "CB confidence Tue 22 Dec 16:00 CET, consensus 101.6 (unofficial)",
   "Anthropic": "Nasdaq-100 entry and lockup headlines unverified",
   "Chip rally and AI trade": "Paused: +4.39% on 17 Dec, +1.53% on 18 Dec, +0.26% on 21 Dec, -1.33% on 22 Dec",
-  "Fed independence headlines": "New, unverified: Cook, 3-point cut call, dot plot communications",
+  "Fed independence headlines": "Trump comment on Fed hikes, unverified",
   "KPI binary options": "Open interest above 89k contracts, mostly bullish tech earnings bets",
-  "Chip export controls": "Headline-only; futures lower per headlines"
+  "Chip export controls": "Headline-only; futures lower per headlines",
+  "Core PCE": "Released: 0.25% m/m, 3.41% y/y; yields moved 1 bp",
+  "Trade truce headlines": "New, unverified; US-China extension for 6 months",
+  "AI trade and Nvidia scrutiny": "No new evidence today; headline-only"
  }
 }
