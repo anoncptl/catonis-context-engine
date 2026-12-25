@@ -1,0 +1,257 @@
+{
+ "headline": "NDX closes 28003.51 before Christmas; 10-year at 5.04% into supply",
+ "what_happened": {
+  "summary": "The Nasdaq-100 closed at 28003.51 on 24 Dec, up 0.50%. That extends the rebound after the 1.33% drop on 22 Dec and the 1.22% gain on 23 Dec. The newest commentary in the inputs dates from 11 Dec, so this read rests on index, volatility, rates and macro data.",
+  "market_action": "VIX fell 5.48% to 14.82 and VXN fell 4.41% to 20.14. VIX9D is 11.71, VVIX 79.12 and COR1M 9.7. SKEW eased to 152.37 but stays high. The S&P 500 close for 24 Dec is not in the data yet. Its last print is 7378.44 (+0.82%) on 23 Dec.",
+  "macro": "The 10-year yield rose 1.0 bp to 5.04% and the 2-year fell 1.0 bp to 4.85%. The 10y minus 2y spread is 0.19 pct pts. Core PCE was 0.25% m/m and 3.41% y/y for November. Kalshi prices a January hike at 87.5% and a March hike at 61.5%. GDPNow for the current quarter is 0.78%.",
+  "geopolitics": "Official oil data stop at 22 Dec: WTI 86.64 and Brent 93.05. Nothing else on geopolitics is covered by the sources.",
+  "company_news": "No company filings in the inputs. The earnings calendar shows no large Nasdaq reports until Netflix on Thu 21 Jan after the close."
+ },
+ "unconfirmed": [
+  "Headline: US-China chip tensions cloud the Santa Claus rally (Forex.com).",
+  "Headline: an Nvidia stock cut puts AI data center financing in focus (Yahoo Finance).",
+  "Headline: Trump told the Fed there is no inflation (The Globe and Mail)."
+ ],
+ "dominant_driver": "Fed and rates",
+ "driver_reason": "The 10-year sits at 5.04% and Kalshi prices an 87.5% chance of a January hike. VIX at 14.82 (-5.48%) and VXN at 20.14 (-4.41%) share the same 24 Dec date and both fell. Broad-market stress is low. The 5.32 point VXN minus VIX gap says tech still carries more implied risk than the whole market. SKEW at 152.37 shows tail hedging persists despite the calm.",
+ "leader": "QQQ",
+ "leader_reason": "Nasdaq-100 minus S&P 500 was +0.4 pct pts on 23 Dec and +0.34 over five sessions. The S&P 500 close for 24 Dec is missing, so the latest day cannot be compared. VXN is 5.32 pts above VIX and COR1M is low at 9.7. That points to stock-specific moves in tech, not a market-wide tide.",
+ "overlap_with_previous": {
+  "continuing": [
+   "Rate-hike pricing and a 10-year yield above 5%",
+   "Volatility compression: VIX under 15, VXN near 20",
+   "Nasdaq-100 outperforming the S&P 500 on the last comparable session"
+  ],
+  "new": [
+   "VIX closed below 15 at 14.82",
+   "COR1M at 9.7, below the 10.99 of the prior session",
+   "Christmas Day closure leaves the next live session on Mon 28 Dec"
+  ],
+  "fading": [
+   "The headline-driven Nvidia leadership story",
+   "Oil as a market driver; data are stale to 22 Dec"
+  ],
+  "echo_check": "The rates and hike-odds theme repeats with only 1 bp yield moves and unchanged Kalshi odds. Treat it as echo until the 28 and 29 Dec auctions add evidence. The Nvidia financing and chip tension items are headline-only."
+ },
+ "scheduled_events": [
+  {
+   "when_vienna": "Mon 28 Dec 19:00",
+   "event": "Treasury 2-Year and 5-Year auctions, results",
+   "why_it_matters": "Engine read: the last auction, the 19-year, had bid to cover 2.8 vs 2.57 previously. Weak demand could push the 10-year further above 5.04%, which tends to weigh on long-duration tech.",
+   "source": "Treasury auction schedule"
+  },
+  {
+   "when_vienna": "Tue 29 Dec 19:00",
+   "event": "Treasury 7-Year auction, results",
+   "why_it_matters": "Engine read: the third supply test in two sessions. It comes while the market prices a January hike at 87.5%.",
+   "source": "Treasury auction schedule"
+  }
+ ],
+ "outlook": {
+  "next_day": {
+   "lower_pct": -1.3,
+   "upper_pct": 1.3,
+   "confidence": "Medium",
+   "confidence_reason": "VIX is 14.82 and VXN is 20.14, both falling, which favours a quiet base case. The same-regime history has a p10 of -1.04 and a p90 of 1.04. The cuts are wider because VXN is well above VIX and the next session follows a holiday with 2-year and 5-year auctions.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 18,
+     "text": "Weak auction demand lifts yields and tech sells off on thin liquidity.",
+     "invalidation": "10-year stays near 5.04% and VXN keeps falling."
+    },
+    {
+     "name": "Base",
+     "prob": 64,
+     "text": "Quiet post-holiday trade. Moves stay inside the cuts while volatility stays compressed.",
+     "invalidation": "VIX back above 17, or the 10-year jumps several bp."
+    },
+    {
+     "name": "Bull",
+     "prob": 18,
+     "text": "Calm volatility and steady yields extend the rebound.",
+     "invalidation": "A rise in yields or in VXN."
+    }
+   ],
+   "history_probs": {
+    "bear": 7.0,
+    "base": 87.2,
+    "bull": 5.9,
+    "n": 2109
+   },
+   "probs_normalized": {
+    "bear": 18.0,
+    "base": 64.0,
+    "bull": 18.0
+   }
+  },
+  "next_week": {
+   "lower_pct": -3.4,
+   "upper_pct": 3.6,
+   "confidence": "Medium",
+   "confidence_reason": "Same-regime history is narrow (p10 -2.25, p90 2.32) and the all-sessions range is wider (p10 -3.74, p90 3.76). VXN at 20.14 and recent daily swings of 4.39% and 1.33% argue for the wider range. Three auctions and year-end liquidity add event risk.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 20,
+     "text": "Supply pushes the 10-year higher, hike odds firm and tech de-rates.",
+     "invalidation": "Auctions clear with strong demand and yields fall."
+    },
+    {
+     "name": "Base",
+     "prob": 58,
+     "text": "Range trade into year-end with low VIX and drifting yields.",
+     "invalidation": "VXN back above 24 or a 10-year move of 10 bp."
+    },
+    {
+     "name": "Bull",
+     "prob": 22,
+     "text": "Low volatility and a seasonal bid extend the December rebound.",
+     "invalidation": "A break in the AI trade or a hawkish rates shock."
+    }
+   ],
+   "history_probs": {
+    "bear": 4.3,
+    "base": 93.7,
+    "bull": 2.0,
+    "n": 2109
+   },
+   "probs_normalized": {
+    "bear": 20.0,
+    "base": 58.0,
+    "bull": 22.0
+   }
+  },
+  "next_month": {
+   "lower_pct": -5.5,
+   "upper_pct": 6.5,
+   "confidence": "Low",
+   "confidence_reason": "The window includes a January hike priced at 87.5%, the 8 Jan payrolls report, 13 Jan CPI and big-tech earnings in late January. VIX is low, but VXN at 20.14 and SKEW at 152.37 leave tail risk. Same-regime history is p10 -4.03 and p90 5.28; I widened it for the hike and the stressed 2026 backdrop.",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 21,
+     "text": "A Fed hike with a hawkish path and a 10-year above 5% pressure tech valuations.",
+     "invalidation": "Yields fall and hike odds drop."
+    },
+    {
+     "name": "Base",
+     "prob": 55,
+     "text": "Choppy advance or range as rates are absorbed and earnings begin.",
+     "invalidation": "VIX above 25 or a sharp AI-trade unwind."
+    },
+    {
+     "name": "Bull",
+     "prob": 24,
+     "text": "Cooling CPI (Kalshi favours -0.1% or 0.0% m/m for headline, unofficial market odds) eases hike fears.",
+     "invalidation": "A hot CPI or payrolls surprise."
+    }
+   ],
+   "history_probs": {
+    "bear": 5.4,
+    "base": 90.7,
+    "bull": 4.0,
+    "n": 2109
+   },
+   "probs_normalized": {
+    "bear": 21.0,
+    "base": 55.0,
+    "bull": 24.0
+   }
+  }
+ },
+ "fan_reason": "VIX at 14.82 and VXN at 20.14 are both falling, so a quiet next session is most likely. VXN stays 5.32 pts above VIX, SKEW is 152.37 and the 10-year is at 5.04%, so tech has a fatter downside tail from rates and supply. Bull odds rest on the volatility drop and the recent rebound.",
+ "record_comment": "Next-day Brier is 0.521 vs 0.468 for history, and the week is 0.557 vs 0.538, so the record is slightly worse than history. The month is 0.557 vs 0.480 on only 8 forecasts. Recent narrow base-case calls scored well, and I keep that lean with cut points wider than same-regime history.",
+ "watch_list": [
+  "10-year yield against 5.04% into the 28 and 29 Dec auctions",
+  "VIX near 15 and VXN near 20, plus SKEW at 152.37",
+  "Liquidity in the first session after Christmas",
+  "Thu 31 Dec 14:30 CET jobless claims"
+ ],
+ "memory_update": {
+  "running_thesis": "The Nasdaq-100 closed 28003.51 (+0.50%) on 24 Dec after +1.22% on 23 Dec. S&P 500 last 7378.44 on 23 Dec. VIX 14.82, VXN 20.14, gap 5.32, COR1M 9.7, SKEW 152.37. 10-year 5.04%, 2-year 4.85%. Core PCE 0.25% m/m, 3.41% y/y. Kalshi January hike 87.5%, March 61.5%. US closed 25 Dec. Auctions 28 Dec (2y, 5y) and 29 Dec (7y), results 19:00 CET. Oil data stale to 22 Dec: WTI 86.64. Chip tension and Nvidia financing items are headline-only.",
+  "open_questions": [
+   "Does the 10-year hold near 5.04% through supply on 28 and 29 Dec?",
+   "Does SKEW at 152.37 signal hedging despite VIX under 15?",
+   "Do the chip tension headlines get verified?",
+   "Does the Anthropic Nasdaq-100 entry go ahead?"
+  ],
+  "themes": {
+   "Fed hikes and rising yields": "Echo; January 87.5%, March 61.5%, 10-year 5.04%",
+   "Volatility and implied correlation": "Compressing; VIX 14.82, VXN 20.14, COR1M 9.7, SKEW 152.37",
+   "Treasury demand": "19-year auction strong, bid to cover 2.8 vs 2.57; 2y, 5y on 28 Dec and 7y on 29 Dec",
+   "Holiday thin trading": "US closed 25 Dec; liquidity may stay thin into year-end",
+   "Core PCE": "Released: 0.25% m/m, 3.41% y/y",
+   "Oil": "Lagging data: WTI 86.64, Brent 93.05 on 22 Dec",
+   "Credit": "HY OAS 3.55 on 23 Dec, tighter",
+   "Chip tensions and Nvidia financing": "Headline-only",
+   "Anthropic Nasdaq-100 entry": "Headline-only, no new evidence",
+   "Chip rally and AI trade": "Paused then rebounded: -1.33% on 22 Dec, +1.22% on 23 Dec, +0.50% on 24 Dec",
+   "Positioning": "COT 21 Dec: leveraged funds net -13777, asset managers +74413, dealers -66839",
+   "Growth": "GDPNow 0.78% for the current quarter; payrolls -6.0k, unemployment 4.0%"
+  }
+ },
+ "id": "2026-12-25-daily",
+ "slot": "daily",
+ "slot_label": "Daily (08:30 New York)",
+ "made_utc": "2026-12-25T13:31:58.216087+00:00",
+ "ref_date": "2026-12-24",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "input_tokens": 78675,
+  "output_tokens": 12178,
+  "cache_read_input_tokens": 0,
+  "cache_creation_input_tokens": 0
+ },
+ "number_flags": [],
+ "posts_used": [
+  {
+   "title": "Chip Stocks Bounce but Week\u2019s Damage Is Done",
+   "url": "https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/",
+   "date": "2026-12-11",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Daily Take"
+  },
+  {
+   "title": "No Surprise on Rate Hike, Plenty on What\u2019s Ahead",
+   "url": "https://www.cboe.com/insights/posts/no-surprise-on-rate-hike-plenty-on-whats-ahead/",
+   "date": "2026-12-09",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Daily Take"
+  },
+  {
+   "title": "Week of 12/14/2026: Equity Volatility Calm as Investors Monetize Hedges",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-14-2026-equity-volatility-calm-as-investors-monetize-hedges/",
+   "date": "2026-12-14",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Macro Volatility Digest"
+  },
+  {
+   "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Macro Volatility Digest"
+  },
+  {
+   "title": "Look Back: Cboe Q4 2026 Index Updates",
+   "url": "https://www.cboe.com/insights/posts/look-back-cboe-q-4-2026-index-updates/",
+   "date": "2026-12-22",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  },
+  {
+   "title": "Reflecting on a Strong 2026 at Cboe",
+   "url": "https://www.cboe.com/insights/posts/reflecting-on-a-strong-2026-at-cboe/",
+   "date": "2026-12-21",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  }
+ ]
+}
