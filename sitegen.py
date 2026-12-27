@@ -1,61 +1,25 @@
 """
-Static website for the Context Engine: plain black page, white text, no external files.
+Static website for the Context Engine. The look lives in design.py, the briefing page in minimal.py. No external files.
 
   site/index.html      latest brief, data, calendar and source health
   site/record.html     forecast record: every graded scenario and Brier scores
   site/archive.html    list of every brief
   site/b/<id>.html     each brief on its own page
 """
-import html, json
+import html, json, os, shutil, tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from urllib.parse import quote, urlsplit
+
+import design
+import minimal
+import scoring
+from design import e
+
 VIENNA = ZoneInfo("Europe/Vienna")
 H_LABEL = {"next_day": "Next session", "next_week": "Next 5 sessions", "next_month": "Next 21 sessions"}
-
-CSS = """
-:root{--bg:#000;--panel:#0a0a0a;--line:#232323;--fg:#f2f2f2;--muted:#8d8d8d;--dim:#5c5c5c;--up:#bfe9cf;--down:#f3b2b2;--warn:#ecdcae;
---mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 var(--sans)}
-a{color:var(--fg);text-decoration-color:var(--dim);text-underline-offset:3px}a:hover{text-decoration-color:var(--fg)}
-.wrap{max-width:1100px;margin:0 auto;padding:22px 16px 60px}
-header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:16px}
-.brand{font:600 12px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-h1{font-size:26px;line-height:1.2;margin:6px 0 0;letter-spacing:-.01em}
-nav{display:flex;gap:6px;flex-wrap:wrap}nav a{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid var(--line);padding:6px 10px;color:var(--muted)}
-nav a.on,nav a:hover{color:var(--fg);border-color:var(--fg)}
-.meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}.chip{font:12px var(--mono);border:1px solid var(--line);padding:4px 9px;color:var(--muted)}.chip b{color:var(--fg);font-weight:500}
-.chip.bad{border-color:#5a2a2a;color:var(--down)}
-h2{font:600 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
-section{margin-top:22px}.panel{background:var(--panel);border:1px solid var(--line);padding:18px}
-.grid{display:grid;gap:12px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.big{font-size:21px;line-height:1.3;font-weight:600;margin:0 0 6px}
-.lead{font-size:17px;line-height:1.55;margin:0}
-p{margin:0 0 10px}.muted{color:var(--muted)}.small{font-size:13px}.mono{font-family:var(--mono)}
-dl{display:grid;grid-template-columns:150px 1fr;gap:6px 16px;margin:12px 0 0}dt{color:var(--muted);font:12px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding-top:3px}dd{margin:0}
-table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}td.n{font-family:var(--mono);white-space:nowrap}
-.scroll{overflow-x:auto}
-.h{border:1px solid var(--line);background:var(--panel);padding:16px}.h h3{margin:0;font-size:16px}.h .cut{font:12px var(--mono);color:var(--muted);margin:4px 0 12px}
-.sc{border-top:1px solid var(--line);padding:10px 0}.sc .row{display:flex;justify-content:space-between;gap:10px;font:600 13px var(--mono);text-transform:uppercase;letter-spacing:.08em}
-.bar{height:4px;background:#1b1b1b;margin:6px 0 8px;position:relative}.bar i{position:absolute;inset:0 auto 0 0;background:var(--fg)}.bar u{position:absolute;top:-3px;width:2px;height:10px;background:var(--muted)}
-.sc p{font-size:14px;margin:0 0 4px}.inv{color:var(--muted);font-size:13px}
-.bear .row span:first-child{color:var(--down)}.bull .row span:first-child{color:var(--up)}
-.ok{color:var(--up)}.fail{color:var(--down)}.warn{color:var(--warn)}
-ul{margin:0;padding-left:18px}li{margin:3px 0}
-details{border:1px solid var(--line);background:var(--panel);padding:12px 16px}summary{cursor:pointer;font:600 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-details[open] summary{margin-bottom:10px}
-.flag{border-left:2px solid var(--warn);padding:4px 0 4px 10px;margin:6px 0;font-size:14px}
-footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:var(--dim);font-size:12px}
-@media(max-width:760px){.g2,.g3{grid-template-columns:1fr}dl{grid-template-columns:1fr}dt{padding-top:8px}h1{font-size:22px}}
-"""
-
-
-def e(x):
-    return html.escape("" if x is None else str(x))
-
 
 def fmt_time(iso):
     try:
@@ -64,95 +28,165 @@ def fmt_time(iso):
         return e(iso)
 
 
-def page(title, body, active, prefix=""):
-    nav = "".join('<a class="%s" href="%s%s">%s</a>' % ("on" if k == active else "", prefix, href, lab)
-                  for k, href, lab in (("latest", "index.html", "Latest"), ("record", "record.html", "Record"), ("archive", "archive.html", "Archive"), ("sources", "sources.html", "Sources")))
-    return ("<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
-            "<meta name=\"robots\" content=\"noindex\"><title>%s</title><style>%s</style></head><body><div class=\"wrap\">"
-            "<header><div><div class=\"brand\">Context Engine</div><h1>%s</h1></div><nav>%s</nav></header>%s"
-            "<footer>Personal research tool. Built from public sources: Cboe Insights, US Treasury, FRED, BLS, SEC EDGAR, the Federal Reserve, "
-            "Kalshi, Polymarket, GDELT and Google News. No live prices. Scenarios are conditional and graded automatically; they are not advice.</footer>"
-            "</div></body></html>") % (e(title), CSS, e(title), nav, body)
+def _safe_url(value):
+    value = minimal.text(value)
+    if not value or any(c.isspace() or ord(c) < 32 or c in '\\<>"' for c in value):
+        return "#"
+    try:
+        parsed = urlsplit(value)
+        if parsed.scheme in ("http", "https") and parsed.hostname and parsed.username is None and parsed.password is None:
+            return value
+    except ValueError:
+        pass
+    return "#"
+
+
+def page(title, body, active, prefix="", lead=""):
+    prefix = minimal.nav_prefix(prefix)
+    return design.shell("Catonis Context Engine · " + title, design.header(active, prefix)
+                        + '<section class="hero"><h1>%s</h1>%s</section>' % (e(title), '<p class="mid">%s</p>' % e(lead) if lead else "") + body
+                        + '<footer>Coverage varies with source availability. Prices are historical. Nasdaq-100 scenarios are conditional and graded automatically. This is not investment advice.</footer>')
 
 
 def render_brief(b, prefix=""):
-    out = []
-    flags = b.get("number_flags") or []
-    out.append('<div class="meta"><span class="chip">%s</span><span class="chip">Made <b>%s</b></span>'
-               '<span class="chip">Reference close <b>%s</b></span>%s</div>' % (
-                   e(b.get("slot_label")), fmt_time(b.get("made_utc")), e(b.get("ref_date")),
-                   '<span class="chip bad">%d unsourced number%s</span>' % (len(flags), "" if len(flags) == 1 else "s") if flags else
-                   '<span class="chip">Numbers check <b>clean</b></span>'))
-    w = b.get("what_happened") or {}
-    out.append('<section class="grid g2"><div class="panel"><h2>What happened</h2><p class="big">%s</p><p class="lead">%s</p></div>'
-               '<div class="panel"><h2>Dominant driver</h2><p class="big">%s</p><p>%s</p><h2 style="margin-top:16px">Leader</h2>'
-               '<p class="big">%s</p><p>%s</p></div></section>' % (
-                   e(b.get("headline")), e(w.get("summary")), e(b.get("dominant_driver")), e(b.get("driver_reason")),
-                   e(b.get("leader")), e(b.get("leader_reason"))))
-    out.append('<section class="panel"><h2>Detail</h2><dl><dt>Market</dt><dd>%s</dd><dt>Macro</dt><dd>%s</dd><dt>Geopolitics</dt><dd>%s</dd>'
-               '<dt>Company news</dt><dd>%s</dd></dl></section>' % (e(w.get("market_action")), e(w.get("macro")),
-                                                                     e(w.get("geopolitics")), e(w.get("company_news"))))
+    b = minimal.brief_view(b)
+    prefix = minimal.nav_prefix(prefix)
+    out = [minimal.global_html(b, primary=False)]
+    flags = b["number_flags"]
+    check = ('<span class="chip bad">%d unsourced number%s</span>' % (len(flags), "" if len(flags) == 1 else "s") if flags else
+             '<span class="chip">Numbers check <b>clean</b></span>' if b["numbers_checked"] else
+             '<span class="chip">Numbers check unavailable</span>')
+    out.append('<div class="meta"><span class="chip">%s</span><span class="chip">Made <b>%s</b></span>%s</div>' % (
+        e(b["slot_label"]), fmt_time(minimal.text(b.get("made_utc"))), check))
     hz = []
+    outlook = b.get("outlook")
+    outlook = outlook if isinstance(outlook, dict) else {}
+    has_warning = False
     for h in ("next_day", "next_week", "next_month"):
-        o = (b.get("outlook") or {}).get(h)
-        if not o:
+        o = outlook.get(h)
+        if not isinstance(o, dict) or not o:
             continue
-        hp = o.get("history_probs") or {}
+        if o.get("reference_only"):
+            has_warning = True
+            hz.append('<div class="h"><p>%s-session historical comparison only · earlier forecast %s stands; no new forecast issued.</p></div>' %
+                      (scoring.HORIZONS[h], e(o.get("source_brief"))))
+            continue
+        hp = scoring.probability_map(o.get("history_probs"))
+        probs = scoring.display_probs(o)
+        entries = dict(scoring.scenario_items(o.get("scenarios")))
+        bad_cuts = scoring.cut_problem(o)
+        if bad_cuts or not probs:
+            has_warning = True
+            reason = "invalid cut points" if bad_cuts else "invalid probabilities"
+            details = "".join('<p><b>%s</b> %s</p><p class="inv">%s</p>' % (
+                n, e(entries[n].get("text")), e(entries[n].get("invalidation")))
+                for n in scoring.BUCKET_NAMES if n in entries)
+            hz.append('<div class="h"><h3>%s</h3><p class="warn">not gradable (%s)</p>%s<p class="small muted">%s</p></div>' % (
+                H_LABEL[h], reason, details, e(o.get("confidence_reason"))))
+            continue
         sc = []
-        for s in sorted(o.get("scenarios", []), key=lambda s: ["bear", "base", "bull"].index(s.get("name")) if s.get("name") in ("bear", "base", "bull") else 3):
-            n = s.get("name", "")
-            p = (o.get("probs_normalized") or {}).get(n, s.get("prob"))
+        for n in scoring.BUCKET_NAMES:
+            s = entries.get(n, {})
+            p = probs[n]
             p = int(p) if isinstance(p, float) and p.is_integer() else p
             cond = {"bear": "below %+.2f%%" % o["lower_pct"], "bull": "above %+.2f%%" % o["upper_pct"],
-                    "base": "%+.2f%% to %+.2f%%" % (o["lower_pct"], o["upper_pct"])}.get(n, "") if isinstance(o.get("lower_pct"), (int, float)) else ""
-            hist = ' · history %s%%' % hp[n] if hp.get(n) is not None else ""
+                    "base": "%+.2f%% to %+.2f%%" % (o["lower_pct"], o["upper_pct"])}[n]
+            hist = ' · history %s%%' % hp[n] if hp else ""
             sc.append('<div class="sc %s"><div class="row"><span>%s %s</span><span>%s%%</span></div>'
                       '<div class="bar"><i style="width:%s%%"></i>%s</div><p>%s</p><p class="inv">Invalid if: %s</p></div>' % (
                           e(n), e(n), '<span class="muted" style="text-transform:none;letter-spacing:0;font-weight:400">%s%s</span>' % (e(cond), e(hist)),
-                          e(p), e(p), '<u style="left:%s%%"></u>' % hp[n] if hp.get(n) is not None else "", e(s.get("text")), e(s.get("invalidation"))))
+                          e(p), e(p), '<u style="left:%s%%"></u>' % hp[n] if hp else "", e(s.get("text")), e(s.get("invalidation"))))
         hz.append('<div class="h"><h3>%s</h3><div class="cut">Nasdaq-100 change vs the %s close · confidence %s</div>%s<p class="small muted" style="margin-top:8px">%s</p></div>' % (
             H_LABEL[h], e(b.get("ref_date")), e(o.get("confidence")), "".join(sc), e(o.get("confidence_reason"))))
-    if hz:
-        out.append('<section><h2>Scenarios · graded automatically</h2><div class="grid g3">%s</div>'
-                   '<p class="small muted" style="margin-top:8px">The grey tick on each bar is how often that outcome happened historically with VIX in the same range. '
-                   'If the engine keeps beating that tick on the record page, its probabilities add something. If not, they do not.</p></section>' % "".join(hz))
-    ev = b.get("scheduled_events") or []
+    ev = b["scheduled_events"]
     if ev:
-        out.append('<section class="panel"><h2>Scheduled events (engine)</h2><div class="scroll"><table><tr><th>When (CET)</th><th>Event</th><th>Why it matters</th><th>Source</th></tr>%s</table></div></section>' % "".join(
-            '<tr><td class="n">%s</td><td>%s</td><td>%s</td><td class="muted small">%s</td></tr>' % (e(x.get("when_vienna")), e(x.get("event")), e(x.get("why_it_matters")), e(x.get("source"))) for x in ev))
-    ov = b.get("overlap_with_previous") or {}
-    out.append('<section class="grid g3">%s</section>' % "".join(
-        '<div class="panel"><h2>%s</h2><ul>%s</ul></div>' % (lab, "".join("<li>%s</li>" % e(i) for i in (ov.get(k) or [])) or "<li class=muted>none</li>")
-        for k, lab in (("continuing", "Continuing"), ("new", "New"), ("fading", "Fading"))))
-    out.append('<section class="grid g2"><div class="panel"><h2>Echo check</h2><p>%s</p></div><div class="panel"><h2>Watch next session</h2><ul>%s</ul></div></section>' % (
-        e(ov.get("echo_check")), "".join("<li>%s</li>" % e(i) for i in (b.get("watch_list") or [])) or "<li class=muted>none</li>"))
+        out.append('<section class="panel"><h2>Scheduled events (engine)</h2><div class="scroll"><table><tr><th>When (CET)</th><th>Event</th><th>Why it matters</th><th>Source</th></tr>%s</table></div></section>' % ''.join(
+            '<tr><td class="n">%s</td><td>%s</td><td>%s</td><td class="muted small">%s</td></tr>' % (
+                e(x.get("when_vienna")), e(x.get("event")), e(x.get("why_it_matters")), e(x.get("source"))) for x in ev))
+    ov = b["overlap_with_previous"]
+    if any(ov[k] for k in ("continuing", "new", "fading")):
+        out.append('<section class="grid g3">%s</section>' % ''.join(
+            '<div class="panel"><h2>%s</h2><ul>%s</ul></div>' % (lab, ''.join('<li>%s</li>' % e(i) for i in ov[k]) or '<li class="muted">none</li>')
+            for k, lab in (("continuing", "Continuing"), ("new", "New"), ("fading", "Fading"))))
+    if ov["echo_check"] or b["watch_list"]:
+        out.append('<section class="grid g2"><div class="panel"><h2>Echo check</h2><p>%s</p></div><div class="panel"><h2>Watch next session</h2><ul>%s</ul></div></section>' % (
+            e(ov["echo_check"]), ''.join('<li>%s</li>' % e(i) for i in b["watch_list"]) or '<li class="muted">none</li>'))
     if flags:
-        out.append('<section class="panel"><h2>Numbers the engine could not match to a source</h2>%s<p class="small muted">'
-                   'These figures are in the brief but not in any input it was given. Treat them as unverified.</p></section>' % "".join(
-                       '<div class="flag"><b class="mono">%s</b> · %s</div>' % (e(f["number"]), e(f["context"])) for f in flags))
+        out.append('<section class="panel"><h2>Numbers the engine could not match to a source</h2>%s<p class="small muted">Treat these figures as unverified.</p></section>' % ''.join(
+            '<div class="flag"><b class="mono">%s</b> · %s</div>' % (e(f["number"]), e(f["context"])) for f in flags))
+    out.append(minimal.nasdaq_html(b))
+    if hz:
+        out.append(minimal.legacy_heading())
+        if b["ref_date"]:
+            out.append('<div class="meta"><span class="chip">Reference close <b>%s</b></span></div>' % e(b["ref_date"]))
+        heading = "Scenarios" if has_warning else "Scenarios · graded automatically"
+        out.append('<section><h2>%s</h2><div class="grid g3">%s</div>'
+                   '<p class="small muted" style="margin-top:8px">The grey tick on each bar is how often that outcome happened historically with VIX in the same range. '
+                   'The record page compares the engine and historical probabilities.</p></section>' % (heading, ''.join(hz)))
     out.append('<section class="panel"><h2>Record</h2><p>%s</p><p class="small"><a href="%srecord.html">Full forecast record</a></p></section>' % (
-        e(b.get("record_comment")), prefix))
-    posts = b.get("posts_used") or []
+        e(b["record_comment"]), e(prefix)))
+    posts = b["posts_used"]
     if posts:
-        out.append('<section class="panel"><h2>Cboe posts read</h2><div class="scroll"><table><tr><th>Date</th><th>Title</th><th>Text</th></tr>%s</table></div></section>' % "".join(
+        out.append('<section class="panel"><h2>Cboe posts read</h2><div class="scroll"><table><tr><th>Date</th><th>Title</th><th>Text</th></tr>%s</table></div></section>' % ''.join(
             '<tr><td class="n">%s</td><td><a href="%s">%s</a>%s</td><td class="small muted">%s</td></tr>' % (
-                e(p.get("date") or "–"), e(p.get("url")), e(p.get("title")), ' <span class="muted small">(%s)</span>' % e(p.get("tag")) if p.get("tag") and p.get("tag") != "new" else (' <span class="muted small">(seen before)</span>' if p.get("older") else ""),
+                e(p.get("date") or "–"), e(_safe_url(p.get("url"))), e(p.get("title")), ' <span class="muted small">(%s)</span>' % e(p.get("tag")) if p.get("tag") and p.get("tag") != "new" else (' <span class="muted small">(seen before)</span>' if p.get("older") else ""),
                 "full article" if p.get("text_source") == "full_article" else "summary only") for p in posts))
-    return "".join(out)
+    return ''.join(out)
+
+
+def _status_view(value):
+    st = dict(value) if isinstance(value, dict) else {}
+    required = {"facts": ("label", "value", "source", "as_of"),
+                "checks": ("what", "date", "a", "b", "agree", "note"),
+                "calendar": ("when_vienna", "when_new_york", "event", "source"),
+                "earnings": ("day", "ticker"), "consensus": ("when_vienna", "event"),
+                "edgar": ("filed", "ticker"), "odds": ("venue", "event"),
+                "fed": ("time_vienna", "title"), "central_banks": ("bank", "title"), "gdelt": ("headline",), "headlines": ("headline",)}
+    for key, keys in required.items():
+        rows = []
+        for original in minimal.records(st.get(key)):
+            if any(k not in original for k in keys):
+                continue
+            row = dict(original)
+            if key in ("edgar", "fed", "central_banks", "gdelt", "headlines"):
+                row["link"] = _safe_url(row.get("link"))
+            if key == "facts":
+                row["group"] = minimal.text(row.get("group")) or "Other"
+                row.setdefault("unit", "")
+            elif key == "checks" and not isinstance(row["agree"], bool):
+                continue
+            elif key == "earnings":
+                for name in ("name", "timing", "estimate_eps"):
+                    row.setdefault(name, None)
+            elif key == "edgar":
+                row["items"] = minimal.strings(row.get("items"))
+                row["excerpt"] = minimal.text(row.get("excerpt"))
+            elif key == "odds":
+                row["markets"] = [m for m in minimal.records(row.get("markets")) if "outcome" in m and "prob_pct" in m]
+            rows.append(row)
+        st[key] = rows
+    health = st.get("status")
+    st["status"] = {k: {"name": minimal.text(v.get("name")) or k, "ok": v.get("ok") is True, "detail": v.get("detail", ""), "kind": minimal.text(v.get("kind"))}
+                    for k, v in health.items() if isinstance(v, dict)} if isinstance(health, dict) else {}
+    return st
 
 
 def render_status(st):
+    st = _status_view(st)
     out = []
-    F = st.get("facts") or []
+    F = st["facts"]
     if F:
         groups = {}
         for f in F:
             groups.setdefault(f["group"], []).append(f)
-        rows = "".join('<tr><th colspan="5" style="padding-top:16px">%s</th></tr>' % e(g) + "".join(
-            '<tr><td>%s</td><td class="n">%s %s</td><td class="n muted">%s</td><td class="n">%s</td><td class="small muted">%s</td></tr>' % (
-                e(f["label"]), e(f["value"]), e(f["unit"]), e(f.get("change") or ""), e(f["as_of"]), e(f["source"])) for f in fs)
+        rows = ''.join('<tr><th colspan="5" style="padding-top:16px">%s</th></tr>' % e(g) + ''.join(
+            '<tr><td>%s%s</td><td class="n">%s %s</td><td class="n muted">%s</td><td class="n">%s</td><td class="small muted">%s</td></tr>' % (
+                '<span class="muted small">%s</span> ' % e(f["id"]) if minimal.text(f.get("id")) else '',
+                e(f["label"]), e(f["value"]), e(f["unit"]), e(f.get("change") or ""), e(f["as_of"]) + (' <span class="old">old</span>' if f.get("stale") is True else ""),
+                e(f["source"]) + (" · " + minimal.KIND_NOTES[f["kind"]] if minimal.text(f.get("kind")) in minimal.KIND_NOTES else "")
+                + (" (saved %s)" % e(f["saved_utc"][:10]) if minimal.text(f.get("saved_utc")) else "")) for f in fs)
             for g, fs in groups.items())
-        out.append('<section class="panel"><h2>Key numbers · every one with its source and date</h2><div class="scroll"><table>'
+        out.append('<section class="panel"><h2>Evidence · observations, expectations and official releases</h2><div class="scroll"><table>'
                    '<tr><th>What</th><th>Value</th><th>Change</th><th>As of</th><th>Source</th></tr>%s</table></div></section>' % rows)
     ch = st.get("checks") or []
     if ch:
@@ -161,7 +195,7 @@ def render_status(st):
                 e(c["what"]), e(c["date"]), e(c["a"]), e(c["b"]), "ok" if c["agree"] else "warn", "agree" if c["agree"] else "DISAGREE", e(c["note"])) for c in ch))
     cal = st.get("calendar") or []
     if cal:
-        out.append('<section class="panel"><h2>Official calendar · next 14 days</h2><div class="scroll"><table><tr><th>CET</th><th>New York</th><th>Event</th><th>Source</th></tr>%s</table></div></section>' % "".join(
+        out.append('<section class="panel"><h2>Official calendar · next 14 days</h2><div class="scroll"><table><tr><th>CET/CEST</th><th>New York</th><th>Event</th><th>Source</th></tr>%s</table></div></section>' % "".join(
             '<tr><td class="n">%s</td><td class="n muted">%s</td><td>%s</td><td class="small muted">%s%s</td></tr>' % (
                 e(c["when_vienna"]), e(c["when_new_york"]), e(c["event"]), e(c["source"]), " · " + e(c["time_note"]) if c.get("time_note") else "") for c in cal))
     ern = st.get("earnings") or []
@@ -171,15 +205,16 @@ def render_status(st):
                 e(x["day"]), e(x["ticker"]), e(x["name"]), e(x["timing"] or "time not given"), e(x["estimate_eps"] if x["estimate_eps"] is not None else "–")) for x in ern))
     cons = st.get("consensus") or []
     if cons:
-        out.append('<details><summary>Consensus forecasts · unofficial</summary><div class="scroll"><table><tr><th>CET</th><th>Event</th><th>Forecast</th><th>Previous</th></tr>%s</table></div></details>' % "".join(
-            '<tr><td class="n">%s</td><td>%s</td><td class="n">%s</td><td class="n muted">%s</td></tr>' % (
-                e(c["when_vienna"]), e(c["event"]), e(c.get("forecast") or "–"), e(c.get("previous") or "–")) for c in cons))
+        out.append('<details class="more"><summary>Consensus forecasts · unofficial</summary><div class="scroll"><table><tr><th>CET/CEST</th><th>Economy</th><th>Event</th><th>Forecast</th><th>Previous</th></tr>%s</table></div></details>' % "".join(
+            '<tr><td class="n">%s</td><td>%s</td><td>%s</td><td class="n">%s</td><td class="n muted">%s</td></tr>' % (
+                e(c["when_vienna"]), e(c.get("currency") or ""), e(c["event"]), e(c.get("forecast") or "–"), e(c.get("previous") or "–")) for c in cons))
     ed = st.get("edgar") or []
     out.append('<section class="panel"><h2>SEC 8-K filings · 10 largest Nasdaq-100 companies, last 4 days</h2>%s</section>' % (
         '<div class="scroll"><table><tr><th>Filed</th><th>Company</th><th>Items</th><th>Excerpt</th></tr>%s</table></div>' % "".join(
             '<tr><td class="n">%s</td><td class="n"><a href="%s">%s</a></td><td class="small">%s</td><td class="small muted">%s</td></tr>' % (
                 e(f["filed"]), e(f["link"]), e(f["ticker"]), e("; ".join(f["items"])), e((f.get("excerpt") or "")[:260])) for f in ed)
-        if ed else '<p class="muted">No 8-K filings in the window.</p>'))
+        if ed else ('<p class="muted">No 8-K filings in the window.</p>' if st["status"].get("edgar", {}).get("ok")
+                    else '<p class="muted">SEC filings unavailable for this run.</p>')))
     odds = st.get("odds") or []
     if odds:
         out.append('<section class="panel"><h2>Fed decision odds · prediction markets</h2><div class="grid g3">%s</div>'
@@ -191,107 +226,266 @@ def render_status(st):
     if fed:
         out.append('<section class="panel"><h2>Federal Reserve · last 7 days</h2><ul>%s</ul></section>' % "".join(
             '<li><span class="mono small muted">%s</span> <a href="%s">%s</a></li>' % (e(f["time_vienna"]), e(f["link"]), e(f["title"])) for f in fed))
+    banks = st.get("central_banks") or []
+    if banks:
+        out.append('<section class="panel"><h2>Other central banks · last 7 days</h2><ul>%s</ul></section>' % "".join(
+            '<li><span class="mono small muted">%s</span> %s · <a href="%s">%s</a></li>' % (e(f.get("time_vienna")), e(f["bank"]), e(f["link"]), e(f["title"])) for f in banks))
     for key, lab in (("gdelt", "Global and geopolitical headlines (GDELT) · unverified"), ("headlines", "Market headlines since the last close (Google News) · unverified")):
         hs = st.get(key) or []
         if hs:
-            out.append('<details><summary>%s · %d</summary><ul>%s</ul></details>' % (lab, len(hs), "".join(
+            out.append('<details class="more"><summary>%s · %d</summary><ul>%s</ul></details>' % (lab, len(hs), "".join(
                 '<li><span class="mono small muted">%s</span> <a href="%s">%s</a> <span class="muted small">%s</span></li>' % (
                     e(h.get("time_vienna")), e(h.get("link")), e(h.get("headline")), e(h.get("publisher"))) for h in hs)))
     stt = st.get("status") or {}
-    n_ok = sum(1 for v in stt.values() if v["ok"])
+    health = minimal.source_health(stt)
+    n_ok = sum(1 for v in health if v["ok"])
     out.append('<section class="panel" id="health"><h2>Source health · %d of %d working · checked %s</h2><div class="scroll"><table><tr><th>Source</th><th>Status</th><th>Detail</th></tr>%s</table></div>'
-               '<p class="small muted" style="margin-top:8px">Failed sources are skipped. The brief only uses what worked.</p></section>' % (
-                   n_ok, len(stt), fmt_time(st.get("utc")), "".join(
-                       '<tr><td>%s</td><td class="%s mono small">%s</td><td class="small muted">%s</td></tr>' % (
-                           e(v["name"]), "ok" if v["ok"] else "fail", "working" if v["ok"] else "failed", e(v["detail"])) for v in stt.values())))
-    return "".join(out), n_ok, len(stt)
+               '<p class="small muted" style="margin-top:8px">A failed source is skipped or, where its detail says so, filled from an earlier run with its original dates.</p></section>' % (
+                   n_ok, len(health), fmt_time(st.get("utc")), "".join(
+                       '<tr><td>%s%s</td><td class="%s mono small">%s</td><td class="small muted">%s</td></tr>' % (
+                           e(v["name"]), '<br><span class="muted small">%s</span>' % e(v["kind"]) if v["kind"] else "", "ok" if v["ok"] else "fail", "working" if v["ok"] else "failed", e(v["detail"])) for v in stt.values())))
+    return "".join(out), n_ok, len(health)
 
 
 def render_record(ledger):
-    res = [x for x in ledger if x["status"] == "resolved"]
-    opn = [x for x in ledger if x["status"] == "open"]
-    out = ['<section class="panel"><h2>How to read this</h2><p>Every brief makes three forecasts on one number: the Nasdaq-100 change from a reference close '
+    res, opn, invalid = [], [], []
+    for x in ledger:
+        problem = scoring.record_problem(x)
+        if problem:
+            x = x if isinstance(x, dict) else {}
+            h = x.get("horizon")
+            label = H_LABEL.get(h, h) if isinstance(h, str) else "invalid horizon value"
+            invalid.append('<li>%s · %s · %s · %s</li>' % (
+                e(x.get("ref_date")), e(label), e(x.get("id")), e(problem)))
+            continue
+        row = dict(x, history_probs=scoring.probability_map(x.get("history_probs")))
+        if "probs" in x:
+            row["probs"] = scoring.probability_map(x["probs"])
+        if x["status"] == "resolved":
+            row["outcome"] = scoring.scenario_name(x.get("outcome"))
+            res.append(row)
+        elif x["status"] == "open":
+            opn.append(row)
+    out = ['<section class="panel"><h2>How to read this</h2><p>A brief can include forecasts of the Nasdaq-100 change from a reference close '
            'to the close 1, 5 or 21 sessions later, split into bear, base and bull by two cut points. Code grades them from FRED closes.</p>'
-           '<p class="small muted">Brier score: 0 is perfect, 2 is the worst. Equal odds (one third each) always score 0.667. '
-           '"History" uses how often each outcome happened in the past with VIX in the same range. The engine is only useful if its score is below both.</p></section>']
-    rows = []
+           '<p class="small muted">A Brier score of 0 is perfect and 2 is the worst. Equal odds (one third each) always score 0.667. '
+           'History uses how often each outcome happened in the past with VIX in the same range. '
+           'The paired engine and history scores cover the same forecasts with available historical probabilities.</p></section>']
+    if invalid:
+        out.append('<section class="panel"><h2>Archived forecasts · not gradable</h2><ul class="warn">%s</ul></section>' % "".join(invalid))
+    rows, board = [], scoring.scoreboard(res)
+    left_out = [x for x in res if scoring.left_out_reason(x)]
     for h in ("next_day", "next_week", "next_month"):
-        r = [x for x in res if x["horizon"] == h]
+        r = board.get(h)
         if not r:
-            rows.append('<tr><td>%s</td><td class="n" colspan="5"><span class="muted">no graded forecasts yet</span></td></tr>' % H_LABEL[h]); continue
-        hb = [x["brier_history"] for x in r if x.get("brier_history") is not None]
-        avg = sum(x["brier"] for x in r) / len(r)
-        hist = sum(hb) / len(hb) if hb else None
-        top = sum(max(x["probs"], key=x["probs"].get) == x["outcome"] for x in r)
-        verdict = "n/a" if hist is None else ("beats history" if avg < hist else "worse than history")
-        rows.append('<tr><td>%s</td><td class="n">%d</td><td class="n"><b>%.3f</b></td><td class="n">%s</td><td class="n muted">%.3f</td><td class="n">%d/%d · %s</td></tr>' % (
-            H_LABEL[h], len(r), avg, "%.3f" % hist if hist is not None else "–", sum(x["brier_equal"] for x in r) / len(r), top, len(r), verdict))
-    out.append('<section class="panel"><h2>Scoreboard</h2><div class="scroll"><table><tr><th>Horizon</th><th>Graded</th><th>Engine Brier</th><th>History Brier</th><th>Equal odds</th><th>Top pick right</th></tr>%s</table></div>'
-               '<p class="small muted" style="margin-top:8px">%d forecasts still open. A fair verdict needs at least 20 graded forecasts per horizon.</p></section>' % ("".join(rows), len(opn)))
-    if res:
+            rows.append('<tr><td>%s</td><td class="n" colspan="8"><span class="muted">no graded forecasts yet</span></td></tr>' % H_LABEL[h])
+            continue
+        paired, hist = r["brier_paired"], r["brier_history"]
+        if hist is None:
+            paired_text, hist_text, verdict = "–", "–", "n/a"
+        else:
+            paired_text, hist_text = r["paired_display"]
+            verdict = r["paired_verdict"]
+        rows.append('<tr><td>%s</td><td class="n">%d</td><td class="n"><b>%.3f</b></td><td class="n muted">%.3f</td>'
+                    '<td class="n">%s</td><td class="n">%d</td><td class="n">%s</td><td class="n">%s</td><td class="n">%s</td></tr>' % (
+            H_LABEL[h], r["n"], r["brier"], r["brier_equal"], ("%d/%d" % (r["top_pick_right"], r["n_top_pick"]) if r["n_top_pick"] else "n/a"), r["n_paired"], paired_text, hist_text, verdict))
+    out.append('<section class="panel"><h2>Scoreboard</h2><div class="scroll"><table><tr><th>Horizon</th><th>Graded</th><th>Engine Brier (all)</th><th>Equal odds</th><th>Top pick right</th><th>Paired n</th><th>Engine Brier (paired)</th><th>History Brier (paired)</th><th>Paired result</th></tr>%s</table></div>'
+               '<p class="small muted" style="margin-top:8px">%d forecasts still open. A fair verdict needs at least 20 graded forecasts per horizon. Check the paired count when comparing against history. Top-pick accuracy counts only forecasts with known odds and outcomes.%s</p></section>' % (
+                   "".join(rows), len(opn), " %d graded forecast%s not counted in the averages; the reason is in the table below." % (
+                       len(left_out), " is" if len(left_out) == 1 else "s are") if left_out else ""))
+    score_rows = [x for x in res if scoring.score_only(x) or not scoring.finite_number(x.get("change_pct"))]
+    if score_rows:
+        out.append('<section class="panel"><h2>Legacy recorded scores</h2><p>Original forecast detail unavailable; only eligible recorded scores enter the averages.</p><ul>%s</ul></section>' % "".join(
+            '<li>%s · %s · Brier %.3f%s</li>' % (e(x["ref_date"]), e(H_LABEL.get(x["horizon"], x["horizon"])), x["brier"],
+                ' · not counted: %s' % e(scoring.left_out_reason(x)) if scoring.left_out_reason(x) else "") for x in score_rows))
+    detailed = [x for x in res if x not in score_rows]
+    if detailed:
         out.append('<section class="panel"><h2>Graded forecasts</h2><div class="scroll"><table><tr><th>Ref close</th><th>Horizon</th><th>Cut points</th><th>Bear / base / bull</th><th>Actual</th><th>Outcome</th><th>Brier</th><th>History</th></tr>%s</table></div></section>' % "".join(
-            '<tr><td class="n">%s</td><td>%s</td><td class="n">%+.2f / %+.2f</td><td class="n">%s / %s / %s</td><td class="n">%+.2f%%</td><td class="mono small">%s</td><td class="n">%.3f</td><td class="n muted">%s</td></tr>' % (
+            '<tr><td class="n">%s</td><td>%s</td><td class="n">%+.2f / %+.2f</td><td class="n">%s / %s / %s</td><td class="n">%+.2f%%</td><td class="mono small">%s%s</td><td class="n">%.3f</td><td class="n muted">%s</td></tr>' % (
                 e(x["ref_date"]), H_LABEL[x["horizon"]], x["lower_pct"], x["upper_pct"], e(x["probs"]["bear"]), e(x["probs"]["base"]), e(x["probs"]["bull"]),
-                x["change_pct"], e(x["outcome"]), x["brier"], "%.3f" % x["brier_history"] if x.get("brier_history") is not None else "–")
-            for x in sorted(res, key=lambda x: (x["end_date"], x["horizon"]), reverse=True)))
+                x["change_pct"], e(x["outcome"]), '<br><span class="muted">not counted: %s</span>' % e(scoring.left_out_reason(x)) if scoring.left_out_reason(x) else "", x["brier"], "%.3f" % x["brier_history"] if x.get("brier_history") is not None else "–")
+            for x in sorted(detailed, key=lambda x: (minimal.text(x.get("end_date")) or str(x["ref_date"]), x["horizon"]), reverse=True)))
     if opn:
         out.append('<section class="panel"><h2>Open forecasts</h2><div class="scroll"><table><tr><th>Ref close</th><th>Horizon</th><th>Cut points</th><th>Bear / base / bull</th><th>History</th></tr>%s</table></div></section>' % "".join(
             '<tr><td class="n">%s</td><td>%s</td><td class="n">%+.2f / %+.2f</td><td class="n">%s / %s / %s</td><td class="n muted">%s</td></tr>' % (
                 e(x["ref_date"]), H_LABEL[x["horizon"]], x["lower_pct"], x["upper_pct"], e(x["probs"]["bear"]), e(x["probs"]["base"]), e(x["probs"]["bull"]),
                 "%s / %s / %s" % (x["history_probs"]["bear"], x["history_probs"]["base"], x["history_probs"]["bull"]) if x.get("history_probs") else "–")
-            for x in sorted(opn, key=lambda x: x["ref_date"], reverse=True)))
+            for x in sorted(opn, key=lambda x: str(x["ref_date"]), reverse=True)))
     return "".join(out)
 
 
+def _read(path, kind):
+    """The saved object, an empty one if there is no file, or None if the file is damaged. The file is never changed."""
+    if not path.exists():
+        return kind()
+    try:
+        value = json.loads(path.read_text())
+    except (OSError, ValueError):
+        return None
+    return value if isinstance(value, kind) else None
+
+
+def track_html(ledger):
+    """The forecast record in one small table. Lower scores are better."""
+    if ledger is None:
+        return '<p class="warn">The forecast record could not be read. It was not changed.</p>'
+    board = scoring.scoreboard(ledger)
+    waiting = sum(isinstance(x, dict) and x.get("status") == "open" and not scoring.record_problem(x) for x in ledger)
+    rows = "".join('<tr><td>%s</td><td class="n">%d</td><td class="n">%.3f</td><td class="n">%s</td><td>%s</td></tr>' % (
+        H_LABEL[h], r["n"], r["brier"], " / ".join(r["paired_display"]) if r["paired_display"] else "–", e(r["paired_verdict"])) for h, r in board.items())
+    table = ('<div class="scroll"><table><tr><th>Horizon</th><th>Graded</th><th>Brier score</th><th>Engine / history</th><th>Result</th></tr>%s</table></div>' % rows
+             if rows else '<p class="mid">No graded forecasts yet.</p>')
+    return table + '<p class="note">Nasdaq-100 scenarios only. A perfect score is 0. Equal probabilities score 0.667. Small samples give little evidence of forecasting skill. %d forecast%s open. <a href="record.html">Full track record</a></p>' % (
+        waiting, " is" if waiting == 1 else "s are")
+
+
+def history_html(briefs):
+    briefs = map(minimal.checked_narrative, briefs)
+    rows = "".join('<tr><td class="n"><a href="b/%s.html">%s</a></td><td>%s</td></tr>' % (
+        e(quote(_archive_id(b), safe="")), e(minimal.day_label(b) or _archive_id(b)), e(minimal.text(b.get("headline")) or "No headline")) for b in briefs)
+    return '<table class="stack">%s</table><p class="note"><a href="archive.html">All briefings</a></p>' % rows if rows else ""
+
+
+def quality_html(st):
+    """What a reader should know about the inputs of the newest run before relying on them."""
+    view = _status_view(st)
+    health = minimal.source_health(view["status"])
+    if not health:
+        return ""
+    failed = [v["name"] for v in health if not v["ok"]]
+    old = [str(f["label"]) for f in view["facts"] if f.get("stale") is True]
+    apart = [str(c["what"]) for c in view["checks"] if not c["agree"]]
+    reused = st.get("reused") if isinstance(st.get("reused"), dict) else {}
+    lines = ["%d of %d sources worked in the run of %s." % (len(health) - len(failed), len(health), fmt_time(st.get("utc")))]
+    records = view["status"].get("records")
+    lines += [e(text) for text in (
+        "Not available: %s." % ", ".join(failed) if failed else "",
+        "Saved records: %s." % records["detail"] if records and not records["ok"] else "",
+        "Filled from an earlier run: %d part%s, with the original dates." % (len(reused), "" if len(reused) == 1 else "s") if reused else "",
+        "Old values: %s." % ", ".join(old) if old else "",
+        "Sources disagree on: %s." % ", ".join(sorted(set(apart))) if apart else "") if text]
+    return '<ul>%s</ul><p class="note"><a href="sources.html">All sources, figures and checks</a></p>' % "".join("<li>%s</li>" % x for x in lines)
+
+
 def build(data_dir, site_dir):
+    """Write all pages to a folder beside the website and move them in only when every one is complete.
+    Restore replaced files on installation errors. A hard process stop can still interrupt the swap."""
     data_dir, site_dir = Path(data_dir), Path(site_dir)
-    (site_dir / "b").mkdir(parents=True, exist_ok=True)
+    site_dir.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(prefix=".%s-" % site_dir.name, dir=site_dir.parent) as folder:
+        staged = Path(folder) / "site"
+        (staged / "b").mkdir(parents=True)
+        count = _build_all(data_dir, staged)
+        pages = sorted(p for p in staged.rglob("*") if p.is_file())
+        broken = [p.name for p in pages if p.suffix == ".html" and not p.read_text(encoding="utf-8").rstrip().endswith("</html>")]
+        missing = [n for n in ("index.html", "sources.html", "record.html", "archive.html") if not (staged / n).is_file()]
+        if broken or missing:
+            raise RuntimeError("incomplete pages: %s" % ", ".join((missing + broken)[:5]))
+        (site_dir / "b").mkdir(exist_ok=True)
+        # Keep the old contents until the front page goes in last. Hard links
+        # cost no extra file data. Copy on file systems without link support.
+        installed = []
+        try:
+            for i, p in enumerate(sorted(pages, key=lambda p: (p.parent == staged, p.name == "index.html"))):
+                dest = site_dir / p.relative_to(staged)
+                backup = None
+                if dest.exists():
+                    backup = Path(folder) / str(i)
+                    try:
+                        os.link(dest, backup)
+                    except OSError:
+                        shutil.copy2(dest, backup)
+                os.replace(p, dest)
+                installed.append((dest, backup))
+        except BaseException:
+            for dest, backup in reversed(installed):
+                if backup is None:
+                    dest.unlink(missing_ok=True)
+                else:
+                    os.replace(backup, dest)
+            raise
+    return count
+
+
+def _build_all(data_dir, site_dir):
     briefs = []
     for f in sorted((data_dir / "briefs").glob("*.json")) if (data_dir / "briefs").exists() else []:
         try:
             briefs.append(json.loads(f.read_text()))
         except Exception:
             continue
-    briefs.sort(key=lambda b: b.get("made_utc", ""))
-    st = json.loads((data_dir / "latest_status.json").read_text()) if (data_dir / "latest_status.json").exists() else {}
-    ledger = json.loads((data_dir / "forecasts.json").read_text()) if (data_dir / "forecasts.json").exists() else []
-    status_html, n_ok, n_all = render_status(st) if st else ("", 0, 0)
+    briefs = [b for b in briefs if isinstance(b, dict) and _archive_id(b)]
+    briefs.sort(key=lambda b: minimal.text(b.get("made_utc")) if minimal.local_time(b.get("made_utc")) else "")
+    st = _read(data_dir / "latest_status.json", dict)
+    st = {} if st is None else st
+    ledger = _read(data_dir / "forecasts.json", list)
     latest = briefs[-1] if briefs else None
+    if latest and st.get("brief_id") and st["brief_id"] != latest.get("id"):
+        # The process can stop between saving the publication marker and the
+        # new status. Never attach a different brief's boards to this one.
+        st = {}
+    status_html, n_ok, n_all = render_status(st) if st else ("", 0, 0)
+    count = _build_pages(site_dir, briefs, st, ledger, status_html, n_ok, n_all, latest)
+    for b in briefs:
+        if not (site_dir / "b" / (_archive_id(b) + ".html")).is_file():
+            raise RuntimeError("missing briefing page for %s" % _archive_id(b))
+    return count
+
+
+def _archive_id(b):
+    value = b.get("id") if isinstance(b, dict) else None
+    if isinstance(value, int) and not isinstance(value, bool):
+        value = str(value)
+    if not isinstance(value, str) or not value.strip() or value in (".", "..") or len(value.encode("utf-8", "replace")) > 200:
+        return ""  # 200 bytes: the id becomes a file name
+    if any(c in '/\\' or ord(c) < 32 or 0xD800 <= ord(c) <= 0xDFFF for c in value):
+        return ""
+    return value
+
+
+def _build_pages(site_dir, briefs, st, ledger, status_html, n_ok, n_all, latest):
+    briefs = [b for b in briefs if _archive_id(b)]
+
     import os, re as _re
     def _scrub(h):
         for n in ("ANTHROPIC_API_KEY", "FRED_API_KEY", "BLS_API_KEY", "CONTACT_EMAIL", "DISCORD_WEBHOOK_URL", "ALPHAVANTAGE_API_KEY", "EIA_API_KEY"):
             v = os.environ.get(n, "").strip()
             if len(v) >= 6:
                 h = h.replace(html.escape(v), "[removed]").replace(v, "[removed]")
-        h = _re.sub(r"https://(?:\w+\.)?discord(?:app)?\.com/api/webhooks/\S+", "[removed]", h)
+        h = _re.sub(r"https://(?:\w+\.)?discord(?:app)?\.com/api/webhooks/[^\s\"'<>\\]+", "[removed]", h)
         return _re.sub(r"sk-ant-[A-Za-z0-9_\-]{8,}", "[key removed]", h)
-    _orig_write = Path.write_text
-    def _w(self, data, *a, **k):
-        return _orig_write(self, _scrub(data), *a, **k)
-    Path.write_text = _w
-    try:
-        _build_pages(site_dir, briefs, st, ledger, status_html, n_ok, n_all, latest)
-    finally:
-        Path.write_text = _orig_write
-    return len(briefs)
 
+    def save(path, content):
+        path.write_text(_scrub(content), encoding="utf-8")
 
-def _build_pages(site_dir, briefs, st, ledger, status_html, n_ok, n_all, latest):
-    import minimal
-    if latest:
-        title = "Context Engine · " + datetime.fromisoformat(latest["made_utc"]).astimezone(VIENNA).strftime("%A %d %B %Y")
-        (site_dir / "index.html").write_text(minimal.page(title, minimal.render(latest, st)))
+    def title_for(b):
+        day = minimal.day_label(b)
+        return "Catonis Context Engine · Global Briefing" + (" · " + day if day else "")
+
+    def link(b, word):
+        return '<a href="%s.html">%s: %s</a>' % (e(quote(_archive_id(b), safe="")), word, e(minimal.day_label(b) or _archive_id(b)))
+
+    if isinstance(latest, dict) and latest:
+        earlier = [b for b in reversed(briefs) if b is not latest][:6]
+        extra = [(anchor, name, design.row(heading, body, anchor)) for anchor, name, heading, body in (
+            ("record", "Record", "Forecast track record", track_html(ledger)), ("history", "History", "Previous briefings", history_html(earlier)),
+            ("quality", "Data quality", "Sources and data quality", quality_html(st)))]
+        save(site_dir / "index.html", minimal.page(title_for(latest), minimal.render(latest, st, extra=extra)))
     else:
-        (site_dir / "index.html").write_text(minimal.page("Context Engine", "<h1>No brief yet</h1>"))
-    (site_dir / "sources.html").write_text(page("Sources and data", status_html or "<p>No data yet.</p>", "latest"))
-    (site_dir / "record.html").write_text(page("Forecast record", render_record(ledger), "record"))
-    rows = "".join('<tr><td class="n"><a href="b/%s.html">%s</a></td><td>%s</td><td>%s</td><td class="small muted">%s · %s</td></tr>' % (
-        e(b["id"]), e(b["id"]), e(b.get("slot_label")), e(b.get("headline")), e(b.get("dominant_driver")), e(b.get("leader")))
-        for b in reversed(briefs))
-    (site_dir / "archive.html").write_text(page("Archive", '<section class="panel"><h2>Every brief</h2><div class="scroll"><table><tr><th>Brief</th><th>Run</th><th>Headline</th><th>Driver · leader</th></tr>%s</table></div></section>' % (
-        rows or '<tr><td colspan="4" class="muted">none yet</td></tr>'), "archive"))
-    for b in briefs:
-        t = "Context Engine · " + datetime.fromisoformat(b["made_utc"]).astimezone(VIENNA).strftime("%A %d %B %Y")
-        (site_dir / "b" / ("%s.html" % b["id"])).write_text(minimal.page(t, minimal.render(b, None, "../")))
-    (site_dir / ".nojekyll").write_text("")
+        save(site_dir / "index.html", minimal.page("Catonis Context Engine", design.header("latest") + '<section class="hero"><h1>No brief yet</h1></section>'))
+    save(site_dir / "sources.html", page("Sources and data", status_html or "<p>No data yet.</p>", "sources", lead="Every input of the newest run, with its value, date, origin and state."))
+    save(site_dir / "record.html", page("Forecast record", minimal.legacy_heading() + (
+        render_record(ledger) if ledger is not None else '<section class="panel">%s</section>' % track_html(None)), "record"))
+    rows = "".join('<tr data-t="%s"><td class="n"><a href="b/%s.html">%s</a></td><td>%s</td><td>%s</td><td class="small muted">%s</td></tr>' % (
+        e(" ".join(minimal.text(x) for x in (minimal.day_label(b), _archive_id(b), b.get("headline"), b.get("dominant_driver"))).lower()),
+        e(quote(_archive_id(b), safe='')), e(_archive_id(b)), e(minimal.day_label(b)), e(b.get("headline")), e(b.get("dominant_driver")))
+        for b in map(minimal.checked_narrative, reversed(briefs)))
+    save(site_dir / "archive.html", page("Archive", '<input id="filter" type="search" placeholder="Filter by date, headline or driver" aria-label="Filter briefings">'
+        '<table class="stack"><thead><tr><th>Brief</th><th>Day</th><th>Headline</th><th>Driver</th></tr></thead><tbody>%s</tbody></table>' % (
+            rows or '<tr><td colspan="4" class="muted">none yet</td></tr>'), "archive", lead="Every saved briefing, newest first, with the figures it was written from."))
+    for n, b in enumerate(briefs):
+        near = ([link(briefs[n - 1], "Previous")] if n else []) + ([link(briefs[n + 1], "Next")] if n + 1 < len(briefs) else [])
+        save(site_dir / "b" / (_archive_id(b) + ".html"), minimal.page(title_for(b), minimal.render(
+            b, None, "../", [("", "", design.row("Other briefings", '<p>%s</p>' % "<br>".join(near) if near else ""))])))
+    save(site_dir / ".nojekyll", "")
     return len(briefs)

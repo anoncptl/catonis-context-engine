@@ -1,20 +1,25 @@
-# Context Engine
+# Catonis Context Engine
 
-Your daily market context for NQ, built from free public sources, refreshed automatically once every weekday at 08:30 New York time (14:30 CET), published as a private-link web page you can open on your phone.
+Catonis produces a daily global macro briefing with a dedicated Nasdaq-100 and NQ interpretation. The static site includes a calendar, market and policy tables, dated evidence, a briefing archive, source health and a graded Nasdaq-100 outlook. Saved records remain under `data/`. Each archive page resolves its own citations.
 
-You do not need to code. You will click, copy and paste. It takes about 30 to 45 minutes once.
+## Local verification
 
----
+Use Python 3.12 with the IANA time zone database and Bash. The application uses the Python standard library. Run these commands from the repository root in an isolated checkout.
 
-## What it does
+```bash
+python3.12 -B -m unittest discover
+python3.12 -B make_preview.py "$(mktemp -d)"
+```
 
-Once every weekday, and whenever you run it by hand, it:
+The preview uses synthetic services, a fixed clock and a mock Discord endpoint. Open [the sample site](preview/index.html) and [Discord sample](preview/discord_sample.md). Only `site/` belongs in the Pages artifact. To rebuild with saved briefs, use `python3.12 -B context_engine.py --site` in a disposable copy of the repository. This replaces local website files.
 
-1. Reads Cboe Insights (daily market take, weekly volatility digest, all insights).
-2. Pulls official data: US Treasury yields, FRED (real yields, credit spread, oil, VIX, VXN, PCE), BLS (CPI, PPI, jobs), the official BLS, FRED and FOMC calendars, SEC 8-K filings from the 10 largest Nasdaq-100 companies, Fed releases, Cboe volatility indexes (VIX, VXN, VVIX, SKEW, VIX9D, COR1M if published), Fed odds from Kalshi and Polymarket, and headlines from GDELT and Google News.
-3. Asks Claude for a brief: what happened, dominant driver, QQQ or SPX leading, scheduled events in CET, and three testable scenarios.
-4. Checks every number in the brief against its sources. Anything it cannot match is sent back to Claude once to fix, and anything still unmatched is flagged on the page.
-5. Grades older scenarios automatically with Brier scores and compares them with history.
-6. Publishes the page and saves its memory.
+## Operation
 
-Run time: Monday to Friday at 08:30 New York time, which is 14:30 CET (13:30 CET for a few weeks in March and around late October, when the US and Europe change clocks on different dates). A scheduled task starts it at that time. GitHub's own timer fires a few backup times until about 16:50 CET in case that start is missed; it still runs only once a day. You can run it any time by hand: Actions, Context Engine, Run workflow.
+GitHub Actions schedules `daily.yml` at 14:30 Europe/Vienna every Monday through Friday. DST changes are automatic. The job uses a GitHub-hosted runner. No local computer or external scheduler is required. The engine allows recovery through 16:59 Vienna time. A late start can miss the US open. The workflow uses the GitHub Pages environment and writes the generated site and persistent state back to the repository.
+
+- `check` runs the source probe. Inspect its output for missing or partial feeds.
+- `publish` rebuilds from saved records, commits changes and deploys Pages. It does not generate a briefing or send a digest.
+- `scheduled` may generate a paid model request, save records, post to Discord and deploy. It can resume an unfinished daily publication during the window.
+- `manual` requests another briefing and may send another digest even on a completed day.
+
+For source coverage, key requirements and freshness rules, see [Data sources](docs/DATA_SOURCES.md). For staged deployment, failure recovery and rollback, see [Operations](docs/DEPLOYMENT.md). Keep all credentials in repository or environment secrets. An address or a noindex directive is not access control. Review site visibility and distribution rights before publishing.

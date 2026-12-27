@@ -1,91 +1,23 @@
 """
-Hyperminimal brief page: one quiet column, black page, white type, numbers in mono.
-Used for the main page (latest brief) and for each brief in the archive.
+The briefing page: global briefing first, then Nasdaq Intelligence, then the graded legacy outlook.
+Used for the main page (latest brief) and for each brief in the archive. The look lives in design.py.
 """
-import html
-from datetime import datetime
+import re
+from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
+import design
+import facts as evidence
+import scoring
+from design import e
+
 CET = ZoneInfo("Europe/Vienna")
-
-
-def e(x):
-    return html.escape("" if x is None else str(x))
-
-
-CSS = """
-:root{--bg:#000;--fg:#f2f2f0;--mid:#9a9a96;--dim:#5e5e5b;--line:#1e1e1d;--down:#e8a3a0;--up:#a9d8b8;--base:#3a3a38;
---sans:"Inter",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;color-scheme:dark}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 var(--sans)}
-a{color:inherit;text-decoration-color:var(--dim);text-underline-offset:3px}
-main{max-width:680px;margin:0 auto;padding-block:44px 110px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:44px}
-.top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
-.top nav{display:flex;gap:14px}.top nav a{text-decoration:none}.top nav a:hover{color:var(--fg)}
-h1{font-size:26px;line-height:1.25;font-weight:600;letter-spacing:-.015em;margin:10px 0 0;text-wrap:balance}
-h2{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:0 0 12px}
-p{margin:0}p+p{margin-top:10px}.lead{font-size:16.5px}.mid{color:var(--mid)}
-section{min-width:0}
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 16px}
-.nums b{display:block;font:500 20px/1.2 var(--mono);font-variant-numeric:tabular-nums}
-.nums span{display:block;font-size:12px;color:var(--mid);margin-top:3px}
-.nums i{font-style:normal;font:400 12px var(--mono)}
-.down{color:var(--down)}.up{color:var(--up)}
-.driver{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.driver strong{display:block;font-size:18px;font-weight:600;margin-bottom:6px}
-dl{display:grid;grid-template-columns:110px 1fr;gap:10px 18px;margin:0}dt{color:var(--dim);font-size:13px;padding-top:1px}dd{margin:0;min-width:0}
-.chartbox{overflow-x:auto}.chartbox svg{display:block;width:100%;min-width:520px;height:auto}
-.ch .ln{fill:none;stroke:var(--fg);stroke-width:1.5;stroke-linejoin:round}.ch .ref{stroke:var(--line);stroke-width:1}
-.ch .dash{stroke:var(--dim);stroke-width:1;stroke-dasharray:2 3}.ch .pt{fill:var(--mid)}.ch .now{fill:var(--fg);stroke:var(--bg);stroke-width:2}
-.ch .zu{fill:var(--up);opacity:.8}.ch .zn{fill:var(--base)}.ch .zb{fill:var(--down);opacity:.8}
-.ch .fb{fill:var(--down);opacity:.16}.ch .fu{fill:var(--up);opacity:.16}.ch .fn{fill:var(--base);opacity:.55}.ch .edge{fill:none;stroke:var(--dim);stroke-width:1;stroke-dasharray:3 4}.ch .tick{stroke:var(--line);stroke-width:1}.ch .lb{fill:none;stroke:var(--down);stroke-width:1.4;opacity:.45;filter:blur(.6px)}.ch .lu{fill:none;stroke:var(--up);stroke-width:1.4;opacity:.45;filter:blur(.6px)}.why{font-size:14.5px;margin-top:14px}.ch .cu{fill:var(--up)}.ch .cb{fill:var(--down)}
-.ch .lab{fill:var(--dim);font:400 10.5px var(--mono)}.ch .pu{fill:var(--up);font:500 11px var(--mono)}.ch .pn{fill:var(--mid);font:500 11px var(--mono)}.ch .pb{fill:var(--down);font:500 11px var(--mono)}
-.note{font-size:12.5px;color:var(--dim);margin-top:14px}
-.hz{border-top:1px solid var(--line)}.hz:last-of-type{border-bottom:1px solid var(--line)}
-.hz summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:104px 1fr;grid-template-areas:"hl strip" ". hist" ". cuts";column-gap:18px;padding:18px 0 14px}
-.hz summary::-webkit-details-marker{display:none}.hz summary:focus-visible{outline:1px solid var(--mid);outline-offset:4px}
-.hl{grid-area:hl;font-size:14px;font-weight:500;align-self:center}.hl::after{content:"+";color:var(--dim);font:400 13px var(--mono);margin-left:8px}.hz[open] .hl::after{content:"\\2212"}
-.strip,.hist{display:flex;gap:2px}.strip{grid-area:strip;height:22px}
-.strip i{font:500 11px/22px var(--mono);font-style:normal;color:#000;text-align:center;min-width:0;overflow:hidden;font-variant-numeric:tabular-nums}
-.hist{grid-area:hist;height:2px;margin-top:5px;opacity:.55}
-.b{--c:var(--down)}.n{--c:var(--base)}.u{--c:var(--up)}
-.strip i,.hist i{background:var(--c)}.strip i.n{color:var(--fg)}
-.cuts{grid-area:cuts;position:relative;height:16px;margin-top:4px}
-.cuts em{position:absolute;transform:translateX(-50%);font:400 11px var(--mono);font-style:normal;color:var(--dim);white-space:nowrap}
-.if{list-style:none;margin:0;padding:0 0 18px 122px;display:grid;gap:12px}
-.if li{border-left:2px solid var(--c);padding-left:12px}.if p{font-size:14px}.if small{display:block;font-size:12.5px;color:var(--dim);margin-top:2px}
-.cal{display:grid;gap:8px}.cal div{display:grid;grid-template-columns:130px 1fr;gap:18px}
-.cal time{font:400 13px var(--mono);color:var(--mid);font-variant-numeric:tabular-nums}
-ul{margin:0;padding-left:18px;display:grid;gap:4px}
-footer{font-size:12px;color:var(--dim);border-top:1px solid var(--line);padding-top:16px;display:grid;gap:6px}
-@media(max-width:560px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.driver{grid-template-columns:1fr}
-dl,.cal div{grid-template-columns:1fr;gap:2px}dd{margin-bottom:10px}h1{font-size:22px}
-.hz summary{grid-template-columns:1fr;grid-template-areas:"hl" "strip" "hist" "cuts";row-gap:8px}.hist{margin-top:0}.if{padding-left:0}}
-"""
-
-LIQUID_CSS = 'html.liquid{--glass:rgba(255,255,255,.055);--glass-hi:rgba(255,255,255,.16);--line:rgba(255,255,255,.09)}html.liquid body{background:#000;min-height:100vh;overflow-x:hidden}html.liquid .aura{position:fixed;inset:-20vmax;z-index:0;pointer-events:none;filter:blur(60px);opacity:.55}html.liquid .aura i{position:absolute;border-radius:50%;mix-blend-mode:screen;will-change:transform}html.liquid .aura i:nth-child(1){width:55vmax;height:55vmax;left:5%;top:0;background:radial-gradient(circle,#d8dce2 0,rgba(140,146,156,.5) 30%,transparent 62%);animation:f1 26s ease-in-out infinite alternate}html.liquid .aura i:nth-child(2){width:50vmax;height:50vmax;right:0;top:20%;background:radial-gradient(circle,#9aa0a8 0,rgba(90,94,102,.45) 35%,transparent 60%);animation:f2 31s ease-in-out infinite alternate}html.liquid .aura i:nth-child(3){width:45vmax;height:45vmax;left:25%;bottom:0;background:radial-gradient(circle,#c4c8ce 0,rgba(110,114,122,.4) 35%,transparent 60%);animation:f3 23s ease-in-out infinite alternate}html.liquid .aura i:nth-child(4){width:35vmax;height:35vmax;right:20%;bottom:15%;background:conic-gradient(from 0deg,#f4f5f7,#6d7178,#e2e4e8,#4a4d52,#f4f5f7);opacity:.35;animation:f1 37s ease-in-out infinite alternate-reverse}@keyframes f1{to{transform:translate(18vmax,22vmax) scale(1.15)}}@keyframes f2{to{transform:translate(-22vmax,14vmax) scale(.9)}}@keyframes f3{to{transform:translate(12vmax,-20vmax) scale(1.2)}}html.liquid .grain{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 50% 30%,rgba(0,0,0,.35),rgba(0,0,0,.8) 75%)}html.liquid main>section{background-image:linear-gradient(115deg,transparent 35%,rgba(235,238,242,.07) 48%,transparent 60%);background-size:250% 100%;animation:sheen 9s ease-in-out infinite}@keyframes sheen{0%{background-position:120% 0}55%,100%{background-position:-60% 0}}@media (prefers-reduced-motion:reduce){html.liquid main>section{animation:none}}html.liquid main{position:relative;z-index:1;gap:18px}html.liquid main>section,html.liquid main>footer{position:relative;background:var(--glass);border:1px solid rgba(255,255,255,.1);border-radius:26px;padding:24px 26px;\n backdrop-filter:blur(28px) saturate(170%);-webkit-backdrop-filter:blur(28px) saturate(170%);\n box-shadow:inset 0 1px 0 var(--glass-hi),inset 0 -1px 0 rgba(255,255,255,.03),0 20px 50px -20px rgba(0,0,0,.6);overflow:hidden;\n transition:transform .5s cubic-bezier(.2,.8,.2,1),background .4s}html.liquid main>section::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;\n background:radial-gradient(600px circle at var(--mx,50%) var(--my,-20%),rgba(255,255,255,.10),transparent 40%)}html.liquid main>section:hover{background:rgba(255,255,255,.075)}html.liquid main h1{font-size:34px;letter-spacing:-.03em;background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.62));-webkit-background-clip:text;background-clip:text;color:transparent}html.liquid main>footer{border-radius:20px;font-size:12px}html.liquid .nums>div{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:12px 14px}html.liquid .strip{border-radius:999px;overflow:hidden}html.liquid .strip i{backdrop-filter:blur(6px)}html.liquid .hz{border-color:rgba(255,255,255,.08)!important}html.liquid .chartbox svg{filter:drop-shadow(0 0 8px rgba(255,255,255,.25))}@media (max-width:560px){html.liquid main>section,html.liquid main>footer{padding:18px;border-radius:22px}html.liquid main h1{font-size:26px}}@media (prefers-reduced-motion:reduce){html.liquid .aura i{animation:none}}html:not(.liquid) .aura,html:not(.liquid) .grain{display:none}.tgl{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:3px 11px;margin:-4px 0;color:var(--fg);font:inherit;font-weight:600;letter-spacing:inherit;text-transform:inherit;cursor:pointer;transition:background .2s,border-color .2s}.tgl:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5)}.tgl:focus-visible{outline:1px solid var(--fg);outline-offset:3px}'
-
-THEMES_CSS = 'html.terminal{--bg:#050403;--fg:#ffb547;--mid:#c98a2e;--dim:#7a5a24;--line:#2a1f0e;--down:#ff5b4a;--up:#7dff9a;--base:#3a2c14;--sans:"IBM Plex Mono",ui-monospace,monospace}\nhtml.terminal body{background:var(--bg);text-shadow:0 0 6px rgba(255,181,71,.25)}\nhtml.terminal body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px)}\nhtml.terminal h1{font-weight:500;text-transform:uppercase;letter-spacing:.02em;font-size:22px}\nhtml.terminal h1::before{content:"> ";color:var(--dim)}\nhtml.terminal main>section{border-top:1px dashed var(--line);padding-top:18px}\nhtml.terminal .strip i{color:#050403}\nhtml.terminal .ch .ln{stroke:var(--fg)}\nhtml.terminal .tgl,html.paper .tgl{border-color:currentColor;background:transparent;color:var(--fg)}\nhtml.paper{--bg:#f3eee4;--fg:#16140f;--mid:#4a463d;--dim:#8a8476;--line:#d9d1c1;--down:#b3372b;--up:#2f7a4a;--base:#d3cab8;color-scheme:light}\nhtml.paper body{background:var(--bg)}\nhtml.paper h1{font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:34px;letter-spacing:-.01em}\nhtml.paper .lead{font-family:"Newsreader",Georgia,serif;font-size:19px;line-height:1.5}\nhtml.paper .driver strong{font-family:"Newsreader",Georgia,serif;font-size:21px;font-weight:500}\nhtml.paper main>section{border-top:1px solid var(--fg);padding-top:14px}\nhtml.paper .strip i{color:#fff}html.paper .strip i.n{color:var(--fg)}\nhtml.paper .ch .now{stroke:var(--bg)}\n'
-
-PICKER_CSS = '.picker{position:fixed;left:50%;bottom:max(16px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:10;display:flex;gap:4px;padding:5px;border-radius:999px;background:rgba(20,20,20,.75);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.15);font:500 12px "IBM Plex Mono",ui-monospace,monospace;box-shadow:0 8px 30px rgba(0,0,0,.35)}.picker button{border:0;background:none;color:#ddd;padding:7px 12px;border-radius:999px;cursor:pointer;font:inherit;text-shadow:none}.picker button:hover{color:#fff}.picker button[aria-pressed=true]{background:#f2f2f0;color:#000}.picker button:focus-visible{outline:1px solid #fff;outline-offset:2px}'
-
 H_NAME = {"next_day": "Next session", "next_week": "Next week", "next_month": "Next month"}
+STEPS = ("ai", "discord", "records")  # entries of a run status that are not data sources
 
 
 def page(title, body, prefix=""):
-    return ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
-            '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex">'
-            '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">'
-            '<title>%s</title><style>%s%s</style>'
-            '<script>try{var t=localStorage.getItem("ce-theme");if(t&&t!=="minimal")document.documentElement.classList.add(t)}catch(e){}</script>'
-            '</head><body><div class="aura" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div class="grain" aria-hidden="true"></div><main>%s</main>'
-            '<div class="picker" role="group" aria-label="Theme"><button data-t="minimal">Minimal</button><button data-t="liquid">Liquid</button><button data-t="terminal">Terminal</button><button data-t="paper">Paper</button></div>'
-            '<script>(function(){var r=document.documentElement,bs=document.querySelectorAll(".picker button");'
-            'function cur(){var c=["liquid","terminal","paper"];for(var i=0;i<c.length;i++)if(r.classList.contains(c[i]))return c[i];return "minimal"}'
-            'function mark(){var c=cur();bs.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.t===c)})}mark();'
-            'bs.forEach(function(b){b.onclick=function(){r.classList.remove("liquid","terminal","paper");if(b.dataset.t!=="minimal")r.classList.add(b.dataset.t);try{localStorage.setItem("ce-theme",b.dataset.t)}catch(e){}mark()}});'
-            'document.querySelectorAll("main>section").forEach(function(el){el.addEventListener("pointermove",function(ev){var q=el.getBoundingClientRect();el.style.setProperty("--mx",ev.clientX-q.left+"px");el.style.setProperty("--my",ev.clientY-q.top+"px")})})})()</script>'
-            '</body></html>') % (e(title), CSS, LIQUID_CSS + THEMES_CSS + PICKER_CSS, body)
+    return design.shell(title, body)
 
 
 def _fmt(v, dec=2):
@@ -106,44 +38,349 @@ def _fact(facts, source=None, label_has=None):
     return None
 
 
-def key_numbers(facts):
-    """Eight numbers that matter before the open, chosen in a fixed order from what the run has."""
-    out = []
-
-    def add(f, label, dec=2, pct=False, invert=False):
-        if not f:
-            return
-        ch = f.get("change") or ""
-        cls = ""
-        if ch.startswith("+"):
-            cls = "down" if invert else "up"
-        elif ch.startswith("-") or ch.startswith("−"):
-            cls = "up" if invert else "down"
-        val = _fmt(f["value"], dec) + ("%" if pct else "")
-        out.append((val, label, ch.replace("-", "−"), cls))
-    add(_fact(facts, "FRED NASDAQ100"), "Nasdaq-100", 1)
-    add(_fact(facts, "Cboe VIX") or _fact(facts, "FRED VIXCLS"), "VIX", 2, invert=True)
-    add(_fact(facts, "Cboe VXN") or _fact(facts, "FRED VXNCLS"), "VXN", 2, invert=True)
-    add(_fact(facts, "US Treasury", "10-year") or _fact(facts, "FRED DGS10"), "10-year", 2, pct=True, invert=True)
-    odds = [f for f in (facts or []) if f["group"] == "Fed odds" and "decision" in f["label"].lower()]
-    if odds:
-        top = max(odds, key=lambda f: f["value"] if isinstance(f["value"], (int, float)) else 0)
-        out.append((_fmt(top["value"], 1) + "%", "Fed: " + top["label"].split(":", 1)[-1].strip()[:22], "", ""))
-    add(_fact(facts, "FRED PCEPILFE", "y/y"), "Core PCE y/y", 2, pct=True)
-    add(_fact(facts, "Cboe COR1M"), "COR1M", 2)
-    add(_fact(facts, "computed from FRED", "last 5 sessions"), "NDX vs SPX, 5 days", 2)
-    return out[:8]
+OBSERVATIONS = (("macro", "Rates and macro"), ("geopolitics", "Geopolitics"),
+                ("market_action", "Market"), ("company_news", "Companies"))
+POLICY = (("summary", "Policy"), ("divergence", "Divergence"), ("financial_conditions", "Financial conditions"))
+DEVELOPMENT = ("title", "topic", "region", "what_happened", "why_it_matters", "what_changed", "uncertain", "status", "evidence", "first_seen")
+EVIDENCE = {"verified": "Verified data", "official": "Official source", "older": "Older data", "reported": "Reported only", "unconfirmed": "Unconfirmed"}
+DOCUMENTS = ("official", "scheduled", "unofficial")  # kinds of fact whose value is a text
+KIND_NOTES = {"expectation": "market expectation", "estimate": "model estimate", "unofficial": "unofficial"}
+LEGACY_OUTLOOK = "Legacy Nasdaq-100 outlook"
 
 
-def chart(closes, outlook, ref_note):
-    """Last closes as a line, plus next session's bear/base/bull band in index points from the last close."""
-    if not closes or len(closes) < 5:
+def text(value):
+    return value.strip() if isinstance(value, str) else ""
+
+
+def records(value):
+    return [x for x in value if isinstance(x, dict)] if isinstance(value, list) else []
+
+
+def strings(value):
+    return [text(x) for x in value if text(x)] if isinstance(value, list) else []
+
+
+def nav_prefix(value):
+    if isinstance(value, str) and re.fullmatch(r'/?(?:(?:[A-Za-z0-9_-]+|\.{1,2})/)*', value):
+        return value
+    return ""
+
+
+def local_time(value):
+    try:
+        return datetime.fromisoformat(value).astimezone(CET)
+    except (TypeError, ValueError, OverflowError, OSError):
+        return None
+
+
+def day_label(b):
+    made = local_time(_mapping(b).get("made_utc"))
+    return made.strftime("%A %d %B %Y") if made else text(_mapping(b).get("id"))
+
+
+def checked_narrative(value):
+    """Keep flagged statements in the verification notice, out of the lead and digest."""
+    b = dict(_mapping(value))
+    flags = records(b.get("number_flags"))
+    if not flags:
+        return b
+    for name in ("headline", "what_happened", "dominant_driver", "driver_reason", "leader", "leader_reason",
+                 "cross_asset", "monetary_policy", "watch_list", "expectations", "uncertainties", "unconfirmed",
+                 "scheduled_events", "fan_reason", "record_comment"):
+        if name in b:
+            b[name] = evidence.without_flagged(b[name], flags)
+    for name in ("developments", "nasdaq_impact"):
+        b[name] = [dict(row) for row in records(b.get(name))]
+    # Filter only forecast prose on a copy. Numeric probabilities and cut points
+    # are part of the grading contract, even if an unrelated claim used that number.
+    b["outlook"] = {h: dict(row) for h, row in _mapping(b.get("outlook")).items() if isinstance(row, dict)}
+    for forecast in b["outlook"].values():
+        if "confidence_reason" in forecast:
+            forecast["confidence_reason"] = evidence.without_flagged(text(forecast["confidence_reason"]), flags)
+        if isinstance(forecast.get("scenarios"), list):
+            forecast["scenarios"] = [dict(row) for row in records(forecast["scenarios"])]
+            for scenario in forecast["scenarios"]:
+                for field in ("text", "invalidation"):
+                    if field in scenario:
+                        scenario[field] = evidence.without_flagged(text(scenario[field]), flags)
+    evidence.limit_unsourced(b, flags)
+    for row in b["developments"] + b["nasdaq_impact"]:
+        for k, v in row.items():
+            if evidence.states_flagged(v, evidence.flags_on(flags, k)):
+                row[k] = evidence.without_flagged(v, flags) or "Figure withheld pending verification."
+    return b
+
+
+def brief_view(value):
+    """Make a presentation copy. Never rewrite a stored brief or its forecasts."""
+    b = checked_narrative(value)
+    for key in ("headline", "dominant_driver", "driver_reason", "leader", "leader_reason",
+                "fan_reason", "slot_label", "ref_date", "record_comment", "cross_asset"):
+        b[key] = text(b.get(key))
+    w = _mapping(b.get("what_happened"))
+    b["what_happened"] = {key: text(w.get(key)) for key in ("summary",) + tuple(k for k, _ in OBSERVATIONS)}
+    for key in ("watch_list", "unconfirmed", "expectations", "uncertainties"):
+        b[key] = strings(b.get(key))
+    policy = _mapping(b.get("monetary_policy"))
+    b["monetary_policy"] = {key: text(policy.get(key)) for key, _ in POLICY}
+    b["developments"] = [d for d in ({k: text(x.get(k)) for k in DEVELOPMENT} | {"refs": strings(x.get("supporting_fact_ids"))}
+                                     for x in records(b.get("developments"))) if d["title"] and (d["what_happened"] or d["why_it_matters"])]
+    table = fact_table(b) or {}
+    for d in b["developments"]:
+        d["evidence"] = evidence.evidence_level(d["evidence"], [table[k] for k in d["refs"] if k in table])
+    b["scheduled_events"] = [x for x in records(b.get("scheduled_events")) if text(x.get("event"))]
+    b["posts_used"] = records(b.get("posts_used"))
+    b["outlook"] = _mapping(b.get("outlook"))
+    b["number_flags"] = [x for x in records(b.get("number_flags")) if "number" in x and "context" in x]
+    b["numbers_checked"] = (isinstance(_mapping(value).get("number_flags"), list)
+                            and len(b["number_flags"]) == len(value["number_flags"]))
+    ov = _mapping(b.get("overlap_with_previous"))
+    b["overlap_with_previous"] = {k: strings(ov.get(k)) for k in ("continuing", "new", "fading")}
+    b["overlap_with_previous"]["echo_check"] = text(ov.get("echo_check"))
+    return b
+
+
+FACT_ID = re.compile(r'F[1-9][0-9]*')
+
+
+def _fact_id(value):
+    return isinstance(value, str) and bool(FACT_ID.fullmatch(value))
+
+
+def fact_table(b):
+    """{id: fact} from the tables that the engine saved inside the brief, or None if it saved none.
+
+    Fact ids are renumbered in every run. Only these tables can say what an archived id meant, never the latest status."""
+    b = _mapping(b)
+    if "impact_facts" not in b and "snapshot" not in b:
+        return None
+    table, ambiguous = {}, set()
+    for rows in (records(b.get("snapshot")), records(b.get("impact_facts"))):
+        seen = set()
+        for fact in rows:
+            fid = fact.get("id")
+            if not _fact_id(fid):
+                continue
+            # One identical row in each table is expected. Duplicates within a table are ambiguous.
+            complete = all(text(fact.get(k)) for k in ("label", "as_of", "source"))
+            document = fact.get("kind") in DOCUMENTS and text(fact.get("value"))
+            if (not complete or not (document or scoring.finite_number(fact.get("value"))) or
+                    fid in seen or table.setdefault(fid, fact) != fact):
+                ambiguous.add(fid)
+            seen.add(fid)
+    return {fid: fact for fid, fact in table.items() if fid not in ambiguous}
+
+
+def _supplied_ids(b, st):
+    """Ids that every supplied fact list agrees on, or None without any list. For briefs that saved no own table."""
+    known = None
+    for source in (b, _mapping(st)):
+        if "facts" not in source:
+            continue
+        ids = [f["id"] for f in records(source.get("facts")) if _fact_id(f.get("id"))]
+        unique = {fid for fid in ids if ids.count(fid) == 1}
+        known = unique if known is None else known & unique
+    return known
+
+
+def value_text(fact):
+    """A value with its unit, such as 4.25%, $71.50 or 1.0841."""
+    value, unit = fact.get("value"), text(fact.get("unit"))
+    if fact.get("kind") in DOCUMENTS:
+        return text(value).rstrip(".")
+    if not scoring.finite_number(value):
         return ""
-    o = (outlook or {}).get("next_day") or {}
+    if unit in ("%", "% implied", "% of GDP"):
+        return "%s%%%s" % (_fmt(value), unit[1:])
+    if unit in ("pct pts", "pts"):  # a difference has a sign, a credit spread does not
+        return ("%+.2f pts" if "minus" in text(fact.get("label")).lower() else "%.2f pts") % value
+    if unit in ("USD", "JPY", "CNY"):
+        return "%.4f" % value if abs(value) < 10 else "%.2f" % value
+    if unit == "contracts":
+        return "{:+,.0f} contracts".format(value)
+    if unit in ("k", "thousand"):
+        return "{:,.0f}k".format(value)
+    if unit.startswith("$"):
+        return "$" + _fmt(value) + {"$ trillion": "tn", "$ billion": "bn"}.get(unit, unit[1:])
+    return _fmt(value) + ("" if unit in ("", "index") else " " + unit)
+
+
+def fact_text(fact):
+    """One cited observation in words: what, how much, when and from where."""
+    parts = [" ".join(x for x in (text(fact.get("label")), value_text(fact)) if x), text(fact.get("as_of")), text(fact.get("source"))]
+    parts.append(KIND_NOTES.get(text(fact.get("kind")), ""))
+    if text(fact.get("saved_utc")):
+        parts.append("saved " + fact["saved_utc"][:10])
+    return ", ".join(p for p in parts if p) + (" (old value)" if fact.get("stale") is True else "")
+
+
+def human(value):
+    """A stored choice such as next_month as readable text. Other text stays as it is."""
+    value = text(value)
+    return (value[:1].upper() + value[1:]).replace("_", " ") if re.fullmatch(r"[a-z]+(?:_[a-z]+)*", value) else value
+
+
+def impacts(b, st=None):
+    """Complete impact entries whose citations can all be resolved, or be named as unchecked."""
+    b = _mapping(b)
+    table = fact_table(b)
+    if isinstance(st, dict) and "brief_id" in st and (not st["brief_id"] or st["brief_id"] != b.get("id")):
+        st = None
+    known = set(table) if table is not None else _supplied_ids(b, st)
+    result = []
+    for item in records(b.get("nasdaq_impact")):
+        refs = item.get("fact_ids", item.get("supporting_fact_ids"))
+        entry = {key: text(item.get(key)) for key in ("development", "significance", "direction", "horizon", "confidence")}
+        entry["mechanism"] = text(item.get("transmission_mechanism", item.get("mechanism", item.get("transmission"))))
+        if not all(entry.values()) or not isinstance(refs, list) or not refs:
+            continue
+        if not all(_fact_id(fid) and (known is None or fid in known) for fid in refs):
+            continue
+        refs = list(dict.fromkeys(refs))
+        entry.update(refs=refs, checked=known is not None, evidence=[fact_text(table[fid]) for fid in refs] if table else [])
+        result.append(entry)
+    return result
+
+
+def citation(entry):
+    return ("Fact IDs" if entry["checked"] else "Cited fact IDs (table unavailable)"), ", ".join(entry["refs"])
+
+
+def impact_rows(b, st=None):
+    """The same entries as (label, value) rows."""
+    return [(("Development", x["development"]), ("Transmission to Nasdaq-100", x["mechanism"]), ("Significance", human(x["significance"])),
+             ("Direction", human(x["direction"])), ("Horizon", human(x["horizon"])), ("Confidence", human(x["confidence"])))
+            + ((("Evidence", "; ".join(x["evidence"])),) if x["evidence"] else ()) + (citation(x),) for x in impacts(b, st)]
+
+
+# Boards: (title, ((label, (source or (source, words in the label), next choice, ...)), ...)). The first fact found is shown.
+MARKET_BOARDS = (
+    ("Government bonds", (("US 2-year", (("US Treasury", "2-year"), "FRED DGS2")), ("US 10-year", (("US Treasury", "10-year"), "FRED DGS10")),
+                          ("US 30-year", (("US Treasury", "30-year"),)), ("US 10-year minus 2-year", ("FRED T10Y2Y",)),
+                          ("Euro area 10-year, AAA", ("ECB EA10Y",)), ("Germany 10-year, monthly", ("FRED IRLTLT01DEM156N",)), ("UK 10-year, monthly", ("FRED IRLTLT01GBM156N",)),
+                          ("Japan 10-year, monthly", ("FRED IRLTLT01JPM156N",)))),
+    ("Currencies", (("US dollar, broad index", ("FRED DTWEXBGS",)), ("Dollars per euro", ("ECB EURUSD", "FRED DEXUSEU")),
+                    ("Yen per dollar", ("ECB USDJPY", "FRED DEXJPUS")), ("Dollars per pound", ("ECB GBPUSD", "FRED DEXUSUK")),
+                    ("Yuan per dollar", ("ECB USDCNY", "FRED DEXCHUS")))),
+    ("Commodities", (("Brent crude oil", ("FRED DCOILBRENTEU",)), ("WTI crude oil", ("FRED DCOILWTICO",)),
+                     ("Natural gas, Henry Hub", ("FRED DHHNGSP",)), ("Copper, monthly", ("FRED PCOPPUSDM",)))),
+    ("Equities, credit and volatility", (("S&P 500", ("FRED SP500",)), ("Nikkei 225", ("FRED NIKKEI225",)), ("VIX", ("Cboe VIX", "FRED VIXCLS")),
+                                         ("High-yield credit spread", ("FRED BAMLH0A0HYM2",)), ("Investment-grade spread", ("FRED BAMLC0A0CM",)))))
+POLICY_BOARDS = (
+    ("Policy and money market rates", (("Fed funds, upper limit", ("FRED DFEDTARU",)), ("ECB deposit rate", ("FRED ECBDFR",)), ("SOFR", ("FRED SOFR",)),
+                                       ("Fed minus ECB", (("computed from FRED", "ECB deposit"),)))),
+    ("Liquidity and conditions", (("Financial conditions, Chicago Fed", ("FRED NFCI",)), ("Fed total assets", ("FRED WALCL",)),
+                                  ("Fed reverse repo", ("FRED RRPONTSYD",)), ("10-year real yield", ("FRED DFII10",)),
+                                  ("10-year breakeven inflation", ("FRED T10YIE",)))))
+ECONOMY_BOARDS = (
+    ("Prices", (("US CPI, y/y", (("BLS CUSR0000SA0", "y/y"),)), ("US core CPI, y/y", (("BLS CUSR0000SA0L1E", "y/y"),)),
+                ("US core PCE, y/y", (("FRED PCEPILFE", "y/y"),)))),
+    ("Jobs, growth and public debt", (("US unemployment rate", ("BLS LNS14000000",)), ("US payrolls, monthly change", ("BLS CES0000000001",)),
+                                      ("US jobless claims, weekly", ("FRED ICSA",)), ("US retail sales", ("FRED RSAFS",)),
+                                      ("US GDP growth, annualised", ("FRED A191RL1Q225SBEA",)), ("US public debt", ("US Treasury Fiscal Data",)))))
+NASDAQ_BOARDS = (
+    ("Nasdaq indicators", (("Nasdaq-100", ("FRED NASDAQ100",)), ("VXN", ("Cboe VXN", "FRED VXNCLS")), ("VXN minus VIX", (("computed from Cboe/FRED", "VXN minus VIX"),)),
+                           ("Nasdaq-100 minus S&P 500, 5 sessions", (("computed from FRED", "last 5 sessions"),)), ("Implied correlation, COR1M", ("Cboe COR1M",)))),)
+
+
+def _short_day(as_of):
+    """9 Jan for a date, Nov 2025 for a month, Q3 2025 for a quarter, otherwise the text itself."""
+    if re.fullmatch(r"\d{4}-Q[1-4]", as_of):
+        return as_of[5:] + " " + as_of[:4]
+    for pattern, shown in (("%Y-%m-%d", "%-d %b"), ("%Y-%m", "%b %Y")):
+        try:
+            return datetime.strptime(as_of, pattern).strftime(shown)
+        except ValueError:
+            continue
+    return as_of
+
+
+def _change(fact):
+    """A change over more than one session keeps the day it is counted from. For the debt that is the usual case."""
+    amount, since, day = text(fact.get("change")).partition(" since ")
+    return amount.replace("-", "\u2212") + (since + _short_day(day) if since and fact.get("source") != "US Treasury Fiscal Data" else "")
+
+
+def boards_html(facts, boards):
+    """Small tables of observations. A row without data is left out, and so is a board without rows."""
+    facts = [dict(f, source=text(f.get("source")), label=text(f.get("label"))) for f in records(facts) if scoring.finite_number(f.get("value"))]
+    out = []
+    for title, wanted in boards:
+        rows = []
+        for label, choices in wanted:
+            fact = next((f for f in (_fact(facts, *((c,) if isinstance(c, str) else c)) for c in choices) if f), None)
+            if fact:
+                day = text(fact.get("as_of"))
+                old = ' <span class="old">old value</span>' if fact.get("stale") is True else ""
+                if text(fact.get("saved_utc")):
+                    old += ' <span class="old">saved copy</span>'
+                rows.append('<tr title="%s"><td>%s%s</td><td class="v">%s</td><td class="c">%s</td><td class="c">%s</td></tr>' % (
+                    e(", ".join(x for x in (fact["source"], day) if x)), e(label), old, e(value_text(fact)),
+                    e(_change(fact)), e(_short_day(day))))
+        if rows:
+            out.append('<div><h4>%s</h4><table>%s</table></div>' % (e(title), "".join(rows)))
+    return '<div class="boards">%s</div>' % "".join(out) if out else ""
+
+
+def _mapping(value):
+    return value if isinstance(value, dict) else {}
+
+
+def _iso_day(value):
+    try:
+        return date.fromisoformat(value).isoformat() == value
+    except (TypeError, ValueError):
+        return False
+
+
+def _dated_closes(closes, ref_date):
+    """Keep usable history through an exact, unambiguous reference close."""
+    if not _iso_day(ref_date) or not isinstance(closes, (list, tuple)):
+        return []
+    by_day = {}
+    for row in closes:
+        if not isinstance(row, (list, tuple)) or len(row) != 2:
+            continue
+        day, value = row
+        if not _iso_day(day) or day > ref_date:
+            continue
+        if not scoring.finite_number(value) or value <= 0:
+            if day == ref_date:
+                return []
+            continue
+        if day in by_day and by_day[day] != value:
+            return []
+        by_day[day] = value
+    return sorted(by_day.items()) if ref_date in by_day else []
+
+
+def _forecast(outlook, h, legacy_cuts=False):
+    o = _mapping(_mapping(outlook).get(h))
+    if o.get("reference_only") or scoring.cut_problem(o):
+        return {}
+    p = scoring.display_probs(o)
+    if not p and not (legacy_cuts and "scenarios" not in o and "probs_normalized" not in o):
+        return {}
+    return dict(o, probs_normalized=p)
+
+
+_OMITTED_REFERENCE = object()
+
+
+def chart(closes, outlook, ref_note, ref_date=_OMITTED_REFERENCE):
+    """Only legacy callers omitting the reference may use the final supplied date."""
+    if ref_date is _OMITTED_REFERENCE and isinstance(closes, (list, tuple)) and closes:
+        row = closes[-1]
+        if isinstance(row, (list, tuple)) and len(row) == 2:
+            ref_date = row[0]
+    closes = _dated_closes(closes, ref_date)
+    if len(closes) < 5:
+        return ""
+    o = _forecast(outlook, "next_day", legacy_cuts=True)
     p = o.get("probs_normalized") or {}
     last = closes[-1][1]
     lo_pct, up_pct = o.get("lower_pct"), o.get("upper_pct")
-    has_band = isinstance(lo_pct, (int, float)) and isinstance(up_pct, (int, float))
+    has_band = bool(o)
     lo = last * (1 + lo_pct / 100) if has_band else last
     up = last * (1 + up_pct / 100) if has_band else last
     W, H, L, R, T, B = 680, 230, 8, 120, 14, 26
@@ -182,7 +419,7 @@ def chart(closes, outlook, ref_note):
               '<text x="%.1f" y="%d" class="lab" text-anchor="end">%s</text>' % (xl - 4, H - 6, d1),
               '<text x="%.1f" y="%d" class="lab" text-anchor="middle">next</text>' % (xn, H - 6) if has_band else "", "</svg>"]
     note = ("White line: daily closes. The bar on the right is the next session measured from the %s close: red below %s, grey between, "
-            "green above %s, with the engine's odds beside each part.%s" % (d1, _fmt(lo, 0), _fmt(up, 0), ref_note)) if has_band else "White line: daily closes."
+            "green above %s, with the engine's odds beside each part.%s" % (d1, _fmt(lo, 0), _fmt(up, 0), e(ref_note))) if has_band else "White line: daily closes."
     return ('<section class="ch"><h2>Nasdaq-100 · last %d sessions%s</h2><div class="chartbox">%s</div><p class="note">%s</p></section>'
             % (n, " and the next session's range" if has_band else "", "".join(parts), note))
 
@@ -199,14 +436,13 @@ def fan(closes, outlook, rates, ref_date, run_day="", why=""):
     """Outlook fan: last 10 closes, then the engine's bear/base/bull zones at 1, 5 and 21 sessions, in index points.
     Faint dashed edge: historical 10th to 90th percentile move in the same VIX range."""
     hz = [("next_day", 1, "Next session"), ("next_week", 5, "1 week"), ("next_month", 21, "1 month")]
-    out = (outlook or {})
-    hz = [(h, k, lab) for h, k, lab in hz if isinstance((out.get(h) or {}).get("lower_pct"), (int, float))]
-    if not closes or len(closes) < 3 or not hz:
+    out = {h: _forecast(outlook, h) for h, _, _ in hz}
+    hz = [(h, k, lab) for h, k, lab in hz if out[h]]
+    hist = _dated_closes(closes, ref_date)[-10:]
+    if len(hist) < 3 or not hz:
         return ""
-    hist = closes[-10:]
     last = hist[-1][1]
-    rh = ((rates or {}).get("horizons") or {})
-    q = {h: (rh.get(h) or {}).get("same_regime") or {} for h, _, _ in hz}
+    rh = _mapping(_mapping(rates).get("horizons"))
     W, H, L, R, T, B = 680, 300, 8, 96, 18, 28
     xh = 150  # width of the history stub
     x0 = L + xh
@@ -215,29 +451,43 @@ def fan(closes, outlook, rates, ref_date, run_day="", why=""):
     pts = []
     for h, k, _ in hz:
         o = out[h]
-        pts.append((k, o["lower_pct"], o["upper_pct"], q[h].get("p10", o["lower_pct"]), q[h].get("p90", o["upper_pct"])))
-    lv = [v for _, v in hist] + [last * (1 + min(a, c) / 100) for _, a, b, c, d in pts] + [last * (1 + max(b, d) / 100) for _, a, b, c, d in pts]
-    pad = (max(lv) - min(lv)) * 0.06
+        q = _mapping(_mapping(rh.get(h)).get("same_regime"))
+        pts.append((k, o["lower_pct"], o["upper_pct"], q.get("p10"), q.get("p90")))
+    # A continuous historical envelope needs both quantiles at every plotted horizon.
+    show_history = all(scoring.finite_number(c) and scoring.finite_number(d) and c <= d
+                       for _, _, _, c, d in pts)
+    lv = [v for _, v in hist]
+    for _, a, b, c, d in pts:
+        values = (a, b, c, d) if show_history else (a, b)
+        lv.extend(last * (1 + pct / 100) for pct in values)
+    if not all(scoring.finite_number(v) for v in lv):
+        return ""
+    pad = (max(lv) - min(lv)) * 0.06 or 1
     ymin, ymax = min(lv) - pad, max(lv) + pad
+    if not scoring.finite_number(ymax - ymin) or ymax <= ymin:
+        return ""
     Y = lambda pct: T + (ymax - last * (1 + pct / 100)) / (ymax - ymin) * (H - T - B)
     Yv = lambda v: T + (ymax - v) / (ymax - ymin) * (H - T - B)
     poly = lambda top, bot: " ".join("%.1f,%.1f" % (X(k), Y(v)) for k, v in top) + " " + " ".join("%.1f,%.1f" % (X(k), Y(v)) for k, v in reversed(bot))
     lower = [(0, 0)] + [(k, a) for k, a, b, c, d in pts]
     upper = [(0, 0)] + [(k, b) for k, a, b, c, d in pts]
-    p10 = [(0, 0)] + [(k, min(c, a)) for k, a, b, c, d in pts]
-    p90 = [(0, 0)] + [(k, max(d, b)) for k, a, b, c, d in pts]
     sh = (xh - 10) / max(1, len(hist) - 1)
     hp = "M" + " L".join("%.1f %.1f" % (L + i * sh, Yv(v)) for i, (_, v) in enumerate(hist))
     g = ['<svg viewBox="0 0 %d %d" role="img" aria-label="Outlook fan for the Nasdaq-100 from the %s close">' % (W, H, e(ref_date)),
          '<line x1="%d" x2="%d" y1="%.1f" y2="%.1f" class="ref"/>' % (L, W - R, Yv(last), Yv(last)),
-         '<polygon points="%s" class="fb"/>' % poly(lower, p10),
-         '<polygon points="%s" class="fu"/>' % poly(p90, upper),
-         '<polygon points="%s" class="fn"/>' % poly(upper, lower),
-         '<polyline points="%s" class="lb"/>' % " ".join("%.1f,%.1f" % (X(k), Y(v)) for k, v in lower),
-         '<polyline points="%s" class="lu"/>' % " ".join("%.1f,%.1f" % (X(k), Y(v)) for k, v in upper),
-         '<polyline points="%s" class="edge"/>' % " ".join("%.1f,%.1f" % (X(k), Y(v)) for k, v in p10),
-         '<polyline points="%s" class="edge"/>' % " ".join("%.1f,%.1f" % (X(k), Y(v)) for k, v in p90),
-         '<path d="%s" class="ln"/>' % hp]
+         '<polygon points="%s" class="fn"/>' % poly(upper, lower)]
+    if show_history:
+        bear_edge = [(0, 0)] + [(k, min(c, a)) for k, a, b, c, d in pts]
+        bull_edge = [(0, 0)] + [(k, max(d, b)) for k, a, b, c, d in pts]
+        g += ['<polygon points="%s" class="fb"/>' % poly(lower, bear_edge),
+              '<polygon points="%s" class="fu"/>' % poly(bull_edge, upper)]
+        for index in (3, 4):
+            edge = [(0, 0)] + [(point[0], point[index]) for point in pts]
+            g.append('<polyline points="%s" class="edge"/>' % " ".join(
+                "%.1f,%.1f" % (X(k), Y(v)) for k, v in edge))
+    g += ['<polyline points="%s" class="lb"/>' % " ".join("%.1f,%.1f" % (X(k), Y(v)) for k, v in lower),
+          '<polyline points="%s" class="lu"/>' % " ".join("%.1f,%.1f" % (X(k), Y(v)) for k, v in upper),
+          '<path d="%s" class="ln"/>' % hp]
     for (h, k, lab), (_, a, b, c, d) in zip(hz, pts):
         x = X(k)
         pr = out[h].get("probs_normalized") or {}
@@ -256,36 +506,57 @@ def fan(closes, outlook, rates, ref_date, run_day="", why=""):
           '<text x="%.1f" y="%.1f" class="lab" text-anchor="middle">%s close</text>' % (x0, Yv(last) + 31, datetime.fromisoformat(hist[-1][0]).strftime("%-d %b")),
           '<text x="%d" y="%d" class="lab">%s</text>' % (L, H - 8, datetime.fromisoformat(hist[0][0]).strftime("%-d %b")),
           "</svg>"]
-    first = out[hz[0][0]]
-    note = ("Grey: the engine's base case. Red and green: bear and bull, with their odds. Dashed edge: how far the Nasdaq-100 moved 8 times out of 10 "
-            "over the same horizon when VIX was in the same range. Measured from the %s close of %s. Same percentages apply to QQQ and NQ. "
-            "Next session: bear below %s, bull above %s." % (e(ref_date), _fmt(last, 0), _fmt(last * (1 + first["lower_pct"] / 100), 0), _fmt(last * (1 + first["upper_pct"] / 100), 0)))
+    first_horizon = hz[0][0]
+    first = out[first_horizon]
+    note = "Grey marks the engine's base case. Red and green mark bear and bull odds. "
+    if show_history:
+        note += "Dashed lines show the historical 10th and 90th percentiles for the same VIX range. "
+    reference_value = _fmt(last, 0) if last == int(last) else format(last, ",")
+    note += ("Measured from the %s close of %s. These scenarios are graded on the cash index. QQQ and NQ returns can differ. "
+             "%s · bear below %s, bull above %s." % (e(ref_date), reference_value, H_NAME[first_horizon],
+             _fmt(last * (1 + first["lower_pct"] / 100), 0), _fmt(last * (1 + first["upper_pct"] / 100), 0)))
     return '<section class="ch"><h2>Outlook fan · Nasdaq-100%s</h2><div class="chartbox">%s</div>%s<p class="note">%s</p></section>' % (" · " + e(run_day) + " run" if run_day else "", "".join(g), '<p class="why">%s</p>' % e(why) if why else "", note)
 
 
 def outlook_html(b):
     out = []
     order = [("next_day", True), ("next_week", False), ("next_month", False)]
+    outlook = _mapping(b.get("outlook"))
     for h, open_ in order:
-        o = (b.get("outlook") or {}).get(h)
-        if not o or not isinstance(o.get("lower_pct"), (int, float)):
+        o = _mapping(outlook.get(h))
+        if not o:
             continue
-        p = o.get("probs_normalized") or {s.get("name"): s.get("prob") for s in o.get("scenarios", [])}
-        hp = o.get("history_probs") or {}
-        sc = {s.get("name"): s for s in o.get("scenarios", [])}
-        pb, pn, pu = (float(p.get(k) or 0) for k in ("bear", "base", "bull"))
+        if o.get("reference_only"):
+            out.append('<div class="hz"><p>%s-session historical comparison only · earlier forecast %s stands; no new forecast issued.</p></div>' %
+                       (scoring.HORIZONS[h], e(o.get("source_brief"))))
+            continue
+        sc = dict(scoring.scenario_items(o.get("scenarios")))
+        items = ""
+        for c, k in (("b", "bear"), ("n", "base"), ("u", "bull")):
+            s = sc.get(k)
+            if not s:
+                continue
+            inv = s.get("invalidation")
+            off = '<small>Off if %s</small>' % e(_inv(inv)) if isinstance(inv, str) and inv.strip() else ""
+            items += '<li class="%s"><p>%s</p>%s</li>' % (c, e(s.get("text")), off)
+        p = scoring.display_probs(o)
+        bad_cuts = scoring.cut_problem(o)
+        if bad_cuts or not p:
+            reason = "invalid cut points" if bad_cuts else "invalid probabilities"
+            out.append('<div class="hz"><p>%s · not gradable (%s)</p><p class="mid">%s</p><ol class="if">%s</ol></div>' % (
+                "%s-session unavailable forecast" % scoring.HORIZONS[h], reason, e(o.get("confidence_reason")), items))
+            continue
+        hp = scoring.probability_map(o.get("history_probs"))
+        pb, pn, pu = (float(p[k]) for k in scoring.BUCKET_NAMES)
         strip = "".join('<i class="%s" style="flex:%s">%s</i>' % (c, v, _fmt(v, 0) if v >= 8 else "") for c, v in (("b", pb), ("n", pn), ("u", pu)))
         hist = ""
         if hp:
             hist = '<span class="hist" aria-label="History %s%%, %s%%, %s%%">%s</span>' % (
-                _fmt(hp.get("bear"), 0), _fmt(hp.get("base"), 0), _fmt(hp.get("bull"), 0),
-                "".join('<i class="%s" style="flex:%s"></i>' % (c, hp.get(k) or 0) for c, k in (("b", "bear"), ("n", "base"), ("u", "bull"))))
-        tot = pb + pn + pu or 1
+                _fmt(hp["bear"], 0), _fmt(hp["base"], 0), _fmt(hp["bull"], 0),
+                "".join('<i class="%s" style="flex:%s"></i>' % (c, hp[k]) for c, k in (("b", "bear"), ("n", "base"), ("u", "bull"))))
+        tot = pb + pn + pu
         cuts = '<span class="cuts"><em style="left:%.0f%%">%+.1f%%</em><em style="left:%.0f%%">%+.1f%%</em></span>' % (
             pb / tot * 100, o["lower_pct"], (pb + pn) / tot * 100, o["upper_pct"])
-        items = "".join('<li class="%s"><p>%s</p><small>Off if %s</small></li>' % (
-            c, e((sc.get(k) or {}).get("text")), e(_inv((sc.get(k) or {}).get("invalidation"))))
-            for c, k in (("b", "bear"), ("n", "base"), ("u", "bull")) if sc.get(k))
         out.append('<details class="hz"%s><summary><span class="hl">%s</span><span class="strip" aria-label="Bear %s%%, base %s%%, bull %s%%">%s</span>%s%s</summary><ol class="if">%s</ol></details>' % (
             " open" if open_ else "", H_NAME[h], _fmt(pb, 0), _fmt(pn, 0), _fmt(pu, 0), strip, hist, cuts, items))
     if not out:
@@ -294,51 +565,182 @@ def outlook_html(b):
             'Thin line: how often each happened historically with VIX in the same range. Tap a horizon for the conditions.</p></section>' % (e(b.get("ref_date")), "".join(out)))
 
 
-def coming_up(b, st):
-    rows = [(x.get("when_vienna", ""), x.get("event", "")) for x in (b.get("scheduled_events") or [])][:5]
-    for x in (st or {}).get("earnings") or []:
-        if len(rows) >= 7:
-            break
-        rows.append((x["day"], "%s earnings%s" % (x["ticker"], ", " + x["timing"] if x.get("timing") else "")))
-    if not rows:
-        return ""
-    return '<section><h2>Coming up · CET</h2><div class="cal">%s</div></section>' % "".join(
-        '<div><time>%s</time><span>%s</span></div>' % (e(w), e(ev)) for w, ev in rows)
+def calendar_html(b, st):
+    """Events the briefing selected, then the official calendar and earnings dates of the run."""
+    out = []
+    if b["scheduled_events"]:
+        out.append('<table class="stack"><thead><tr><th>When (CET/CEST)</th><th>Event</th><th>Why it matters</th></tr></thead><tbody>%s</tbody></table>' % "".join(
+            '<tr><td class="n">%s</td><td>%s</td><td class="mid">%s</td></tr>' % (e(text(x.get("when_vienna"))), e(text(x["event"])), e(text(x.get("why_it_matters"))))
+            for x in b["scheduled_events"][:8]))
+    official = [x for x in records(st.get("calendar")) if text(x.get("event"))][:14]
+    if official:
+        out.append('<details class="more"%s><summary>Official release calendar, next 14 days</summary><table class="stack"><tbody>%s</tbody></table></details>' % (
+            "" if out else " open", "".join('<tr><td class="n">%s</td><td>%s</td><td class="muted small">%s</td></tr>' % (
+                e(text(x.get("when_vienna"))), e(text(x["event"])), e(text(x.get("source")))) for x in official)))
+    expected = [x for x in records(st.get("consensus")) if text(x.get("event"))][:14]
+    if expected:
+        out.append('<details class="more"><summary>Major releases worldwide with forecasts (unofficial calendar)</summary><table class="stack"><thead>'
+                   '<tr><th>When (CET/CEST)</th><th>Economy</th><th>Event</th><th>Forecast</th><th>Previous</th></tr></thead><tbody>%s</tbody></table></details>' % "".join(
+            '<tr><td class="n">%s</td><td>%s</td><td>%s</td><td data-label="Forecast" class="n">%s</td><td data-label="Previous" class="n">%s</td></tr>' % tuple(
+                e(text(x.get(k)) or ("USD" if k == "currency" else "–")) for k in ("when_vienna", "currency", "event", "forecast", "previous")) for x in expected))
+    earnings = [x for x in records(st.get("earnings")) if text(x.get("ticker")) and text(x.get("day"))][:8]
+    if earnings:
+        out.append('<details class="more"><summary>Next earnings of large technology companies</summary><table class="stack"><tbody>%s</tbody></table></details>' % "".join(
+            '<tr><td class="n">%s</td><td>%s</td><td class="muted small">%s</td></tr>' % (e(x["day"]), e(x["ticker"]), e(text(x.get("timing")) or "time not given")) for x in earnings))
+    if b["watch_list"]:
+        out.append('<div><h4>Watch</h4><ul>%s</ul></div>' % _items(b["watch_list"][:4]))
+    return "".join(out)
 
 
-def render(b, st=None, prefix=""):
-    w = b.get("what_happened") or {}
-    made = datetime.fromisoformat(b["made_utc"]).astimezone(CET)
-    nav = "".join('<a href="%s%s">%s</a>' % (prefix, href, lab) for href, lab in (("record.html", "Record"), ("archive.html", "Archive"), ("sources.html", "Sources")))
-    parts = ['<div><div class="top"><span>%s</span><nav>%s</nav></div><h1>%s</h1></div>' % (made.strftime("%A %d %B %Y"), nav, e(b.get("headline")))]
-    summ = (w.get("summary") or "").strip()
-    first, _, rest = summ.partition(". ")
-    parts.append('<section><h2>What happened</h2><p class="lead">%s</p>%s</section>' % (
-        e(first + ("." if rest else "")), '<p class="mid">%s</p>' % e(rest) if rest else ""))
-    if st:
-        nums = key_numbers(st.get("facts"))
-        if nums:
-            parts.append('<section class="nums" aria-label="Key numbers">%s</section>' % "".join(
-                '<div><b>%s</b><span>%s%s</span></div>' % (e(v), e(lab), ' <i class="%s">%s</i>' % (cls, e(ch)) if ch else "") for v, lab, ch, cls in nums))
-    parts.append('<section class="driver"><div><h2>Dominant driver</h2><strong>%s</strong><p class="mid">%s</p></div>'
-                 '<div><h2>Leader</h2><strong>%s</strong><p class="mid">%s</p></div></section>' % (
-                     e((b.get("dominant_driver") or "").capitalize()), e(b.get("driver_reason")), e(b.get("leader")), e(b.get("leader_reason"))))
-    rows = [(lab, w.get(k)) for k, lab in (("market_action", "Market"), ("macro", "Rates and macro"), ("geopolitics", "Geopolitics"), ("company_news", "Companies")) if w.get(k)]
-    unc = b.get("unconfirmed") or []
-    if unc:
-        rows.append(("Unconfirmed", "; ".join(unc)))
-    parts.append('<section><h2>Detail</h2><dl>%s</dl></section>' % "".join('<dt>%s</dt><dd>%s</dd>' % (e(a), e(c)) for a, c in rows))
-    if st and st.get("ndx_recent"):
-        ref = b.get("ref_date")
-        last_d = st["ndx_recent"][-1][0]
-        note = "" if not ref or ref == last_d else " The data's latest close is %s; the scenarios are measured from the %s close." % (last_d, ref)
-        parts.append(fan(st["ndx_recent"], b.get("outlook"), st.get("rates"), ref, made.strftime("%-d %b"), b.get("fan_reason") or ((b.get("outlook") or {}).get("next_week") or {}).get("confidence_reason", "")))
-    parts.append(outlook_html(b))
-    parts.append(coming_up(b, st))
-    wl = b.get("watch_list") or []
-    if wl:
-        parts.append('<section><h2>Watch</h2><ul>%s</ul></section>' % "".join("<li>%s</li>" % e(x) for x in wl[:4]))
-    srcs = "Cboe market commentary and index data, US Treasury and TreasuryDirect, FRED, BLS, EIA, CFTC, Atlanta Fed, SEC filings, Federal Reserve, Kalshi, Polymarket, Alpha Vantage"
-    parts.append('<footer><span>%s · reference close %s.</span><span>Sources: %s. Headlines are unconfirmed. Conditional context, not advice.</span></footer>' % (
-        e(b.get("slot_label")), e(b.get("ref_date")), srcs))
-    return "".join(p for p in parts if p)
+def _items(values):
+    return "".join("<li>%s</li>" % e(x) for x in values)
+
+
+def _details(rows):
+    return '<dl>%s</dl>' % ''.join('<dt>%s</dt><dd>%s</dd>' % (e(label), e(value)) for label, value in rows)
+
+
+def developments_html(b):
+    """Each major development: what happened, why it matters, what changed and what is still uncertain."""
+    table = fact_table(b) or {}
+    out = []
+    for d in b["developments"]:
+        tags = [("strong", human(d["status"]))] if d["status"] else []
+        tags.append(("weak" if d["evidence"] in ("older", "reported", "unconfirmed") else "", EVIDENCE.get(d["evidence"], "Evidence not stated")))
+        tags += [("", human(d[k])) for k in ("region", "topic") if d[k]]
+        lines = [(label, d[key]) for key, label in (("why_it_matters", "Why it matters"), ("what_changed", "What changed"), ("uncertain", "Still uncertain")) if d[key]]
+        evidence = [fact_text(table[fid]) for fid in dict.fromkeys(d["refs"]) if fid in table]
+        if d["first_seen"] and d["status"] != "new":
+            evidence.append("first covered on " + d["first_seen"])
+        out.append('<article class="dev"><h3>%s</h3><div class="tags">%s</div>%s%s%s</article>' % (
+            e(d["title"]), "".join('<span class="%s">%s</span>' % (("tag " + cls).strip(), e(label)) for cls, label in tags),
+            "<p>%s</p>" % e(d["what_happened"]) if d["what_happened"] else "",
+            "".join('<p><span class="k">%s:</span> %s</p>' % (label, e(value)) for label, value in lines),
+            '<p class="ev">Evidence: %s</p>' % e("; ".join(evidence)) if evidence else ""))
+    return "".join(out)
+
+
+def interpretation_html(b):
+    parts = []
+    if b["dominant_driver"] or b["driver_reason"]:
+        parts.append('<div class="driver"><div><h4>Dominant driver</h4><strong>%s</strong><p class="mid">%s</p></div></div>' % (e(human(b["dominant_driver"])), e(b["driver_reason"])))
+    if b["uncertainties"]:
+        parts.append('<div><h4>What could change this view</h4><ul>%s</ul></div>' % _items(b["uncertainties"]))
+    return "".join(parts)
+
+
+def global_html(b, primary=True, meta=""):
+    """Render a normalized brief independently of market prices and forecasts."""
+    w = b["what_happened"]
+    day = day_label(b)
+    parts = ['<section class="hero" id="briefing"><p class="kicker">Global Briefing%s</p>' % (" · " + e(day) if day else "")]
+    if b["headline"]:
+        parts.append(('<h1>%s</h1>' if primary else '<p class="big">%s</p>') % e(b["headline"]))
+    if w["summary"]:
+        parts.append('<p class="lead">%s</p>' % e(w["summary"]))
+    parts.append('<p class="scope">%sCoverage is limited to the inputs available for this run.</p></section>' % meta)
+    parts.append(design.row("Major developments", developments_html(b), "developments"))
+    rows = [(label, w[key]) for key, label in OBSERVATIONS if w[key]]
+    if rows:
+        parts.append(design.row("Observations", _details(rows)))
+    elif not w["summary"] and not b["developments"]:
+        parts.append(design.row("Observations", '<p class="mid">No observation summary available.</p>'))
+    parts.append(design.row("Unconfirmed", '<ul>%s</ul><p class="note">Headlines only. No primary source in the inputs supports them.</p>' % _items(b["unconfirmed"])
+                            if b["unconfirmed"] else ""))
+    parts.append(design.row("Interpretation", interpretation_html(b)))
+    return ''.join(parts)
+
+
+BOARD_NOTE = '<p class="note">Each row shows the latest value, change from the previous observation and date. Series are published with different delays.</p>'
+
+
+def policy_html(b, facts):
+    rows = [(label, b["monetary_policy"][key]) for key, label in POLICY if b["monetary_policy"][key]]
+    out = [_details(rows)] if rows else []
+    out.append(boards_html(facts, POLICY_BOARDS))
+    if b["expectations"]:
+        out.append('<div><h4>What markets and models expect</h4><ul>%s</ul><p class="note">Actual outcomes can differ from these estimates.</p></div>' % _items(b["expectations"]))
+    return "".join(out)
+
+
+def nasdaq_html(b, st=None, facts=None):
+    out = []
+    if b["leader"] or b["leader_reason"]:
+        out.append('<div class="driver"><div><h4>Market leadership</h4><strong>%s</strong><p class="mid">%s</p></div></div>' % (e(human(b["leader"])), e(b["leader_reason"])))
+    entries = impacts(b, st)
+    for x in entries:
+        label, ids = citation(x)
+        out.append('<article class="dev"><h3>%s</h3><div class="tags"><span class="tag strong">%s for the Nasdaq-100</span><span class="tag">Significance: %s</span>'
+                   '<span class="tag">Horizon: %s</span><span class="tag">Confidence: %s</span></div><p><span class="k">Transmission:</span> %s</p>%s<p class="ev">%s: %s</p></article>' % (
+                       e(x["development"]), e(human(x["direction"])), e(human(x["significance"])), e(human(x["horizon"])), e(human(x["confidence"])), e(x["mechanism"]),
+                       '<p class="ev">Evidence: %s</p>' % e("; ".join(x["evidence"])) if x["evidence"] else "", e(label), e(ids)))
+    out.append('<p class="note">Direction describes a potential effect. Prices can move differently as other conditions change.</p>' if entries else
+               '<p class="mid">No separate impact assessment available.</p>')
+    out.append(boards_html(facts, NASDAQ_BOARDS))
+    positions = [f for f in records(facts) if f.get("source") == "CFTC" and scoring.finite_number(f.get("value"))]
+    if positions:
+        out.append('<div><h4>NQ futures positioning</h4><ul>%s</ul>'
+                   '<p class="note">Weekly long contracts minus shorts. Positions can reflect hedges and may have changed since the report.</p></div>'
+                   % _items([fact_text(f) for f in positions]))
+    return design.row("Nasdaq Intelligence", "".join(out), "nasdaq", "brief-title")
+
+
+def legacy_heading():
+    return '<section class="panel"><h2 class="brief-title">%s</h2><p class="mid">Conditional scenarios for the Nasdaq-100.</p></section>' % LEGACY_OUTLOOK
+
+
+def freshness_note(b, st):
+    """Tell the reader when the newest run produced no briefing, so an older one is not mistaken for today's."""
+    ai = _mapping(_mapping(st.get("status")).get("ai"))
+    run, made = local_time(st.get("utc")), local_time(b.get("made_utc"))
+    if run and made and run > made and (ai.get("ok") is False or ("brief_id" in st and not st["brief_id"])):
+        return '<p class="notice">The run of %s could not produce a new briefing. This is the most recent one. The figures below may be newer than its text.</p>' % e(run.strftime("%A %d %B, %H:%M"))
+    return ""
+
+
+def source_health(status):
+    """The data sources of a run status. The AI call and the Discord post are steps of the run and do not count as sources."""
+    return [v for k, v in _mapping(status).items() if k not in STEPS and isinstance(v, dict)]
+
+
+def render(b, st=None, prefix="", extra=()):
+    """The page body. st is the status of the newest run, for the latest brief only. An archived page uses what its brief saved.
+    extra holds more sections as (anchor, short name, html)."""
+    b = brief_view(b)
+    st = _mapping(st)
+    made = local_time(b.get("made_utc"))
+    prefix = nav_prefix(prefix)
+    # An empty current feed is a real outage, not an invitation to relabel an old snapshot as current.
+    facts = records(st["facts"]) if "facts" in st else records(b.get("snapshot"))
+    health = source_health(st.get("status"))
+    meta = ("Made %s. " % made.strftime("%H:%M %Z") if made else "") + (
+        "%d of %d sources worked. " % (sum(v.get("ok") is True for v in health), len(health)) if health else "")
+    sections = [("briefing", "Briefing", freshness_note(b, st) + global_html(b, meta=e(meta)))]
+    if b["developments"]:
+        sections.append(("developments", "Developments", ""))
+    if b["number_flags"]:
+        sections.append(("", "", design.row("Unverified figures", '<ul>%s</ul>' % ''.join(
+            '<li>%s · %s</li>' % (e(f["number"]), e(f["context"])) for f in b["number_flags"]))))
+    # The Nasdaq-100 itself is shown in its own section, below the global picture.
+    sections.append(("policy", "Policy", design.row("Monetary policy and financial conditions", policy_html(b, facts), "policy")))
+    markets = boards_html(facts, MARKET_BOARDS)
+    cross = ('<div><h4>Interpretation</h4><p>%s</p></div>' % e(b["cross_asset"]) if b["cross_asset"] else "") + (markets + BOARD_NOTE if markets else "")
+    sections.append(("markets", "Markets", design.row("Cross-asset conditions", cross, "markets")))
+    sections.append(("economy", "Economy", design.row("Economic data", boards_html(facts, ECONOMY_BOARDS), "economy")))
+    sections.append(("calendar", "Calendar", design.row("Economic calendar", calendar_html(b, st), "calendar")))
+    sections.append(("nasdaq", "Nasdaq", nasdaq_html(b, st, facts)))
+    outlook = outlook_html(b)
+    if outlook:
+        week = _mapping(b["outlook"].get("next_week"))
+        chart_html = fan(st["ndx_recent"], b["outlook"], st.get("rates"), b["ref_date"], made.strftime("%-d %b") if made else "",
+                         b["fan_reason"] or text(week.get("confidence_reason"))) if st.get("ndx_recent") else ""
+        sections.append(("outlook", "Outlook", design.row(LEGACY_OUTLOOK, '<p class="mid">Conditional scenarios for the Nasdaq-100. Code grades them later.</p>'
+                                                          + chart_html + outlook, "outlook", "brief-title")))
+    sections += extra
+    toc = '<nav class="toc" aria-label="Sections">%s</nav>' % "".join('<a href="#%s">%s</a>' % (a, label) for a, label, body in sections if a and (body or a == "developments"))
+    foot = [b["slot_label"]] if b["slot_label"] else []
+    if b["ref_date"]:
+        foot.append("Nasdaq-100 reference close " + b["ref_date"])
+    return ''.join([design.header("" if prefix else "latest", prefix), toc] + [body for _, _, body in sections] + [
+        '<footer>%s<span>The Sources page describes the latest run. Archived citations use the evidence saved with each brief. Headlines may be unconfirmed. Scenarios are conditional. This is not investment advice.</span></footer>' % (
+            '<span>%s</span>' % e(' · '.join(foot)) if foot else '')])

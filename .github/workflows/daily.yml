@@ -1,7 +1,9 @@
 name: Context Engine
 
 on:
-  # No GitHub timer: runs start only from the Actions tab (Run workflow) or the Claude scheduled task.
+  schedule:
+    - cron: '30 14 * * 1-5'
+      timezone: 'Europe/Vienna'
   workflow_dispatch:
     inputs:
       mode:
@@ -27,6 +29,9 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A queued start must see the latest saved run and Discord receipt on main.
+          ref: ${{ github.ref == 'refs/heads/main' && 'main' || github.sha }}
 
       - uses: actions/setup-python@v5
         with:
@@ -42,18 +47,22 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+          MODE: ${{ inputs.mode }}
         run: |
-          if [ "${{ inputs.mode }}" = "check" ]; then
-            python av_probe.py
-            exit 0
-          elif [ "${{ inputs.mode }}" = "publish" ]; then
-            python context_engine.py --site
-            echo "ran=true" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.mode }}" != "scheduled" ]; then
-            python context_engine.py
-          else
-            python context_engine.py --scheduled
-          fi
+          case "${MODE:-scheduled}" in
+            check)
+              python av_probe.py ;;
+            publish)
+              python context_engine.py --site
+              echo "ran=true" >> "$GITHUB_OUTPUT" ;;
+            manual)
+              python context_engine.py ;;
+            scheduled)
+              python context_engine.py --scheduled ;;
+            *)
+              echo "Unknown mode '$MODE'. Use manual, scheduled, publish or check." >&2
+              exit 1 ;;
+          esac
 
       - name: Save memory and briefs to the repository
         if: steps.engine.outputs.ran == 'true'
