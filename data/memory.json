@@ -1,10 +1,10 @@
 {
- "running_thesis": "The Nasdaq-100 closed 28003.51 (+0.50%) on 24 Dec after +1.22% on 23 Dec. S&P 500 last 7378.44 on 23 Dec. VIX 14.82, VXN 20.14, gap 5.32, COR1M 9.7, SKEW 152.37. 10-year 5.04%, 2-year 4.85%. Core PCE 0.25% m/m, 3.41% y/y. Kalshi January hike 87.5%, March 61.5%. US closed 25 Dec. Auctions 28 Dec (2y, 5y) and 29 Dec (7y), results 19:00 CET. Oil data stale to 22 Dec: WTI 86.64. Chip tension and Nvidia financing items are headline-only.",
+ "running_thesis": "The Nasdaq-100 closed 28003.51 (+0.50%) on 24 Dec. VIX 14.82, VXN 20.14, COR1M 9.7, SKEW 152.37. 10-year 5.04%, 2-year 4.85%. Kalshi: Jan hike 88.5%. Core PCE 0.25% m/m, 3.41% y/y. GDPNow 0.78%. Auctions 2y, 5y 28 Dec and 7y 29 Dec, results 19:00 CET. Oil data stale to 22 Dec: Brent 93.05, WTI 86.64. Yen at 161.9542. Chip, Cuba and yen headlines unverified.",
  "open_questions": [
   "Does the 10-year hold near 5.04% through supply on 28 and 29 Dec?",
   "Does SKEW at 152.37 signal hedging despite VIX under 15?",
-  "Do the chip tension headlines get verified?",
-  "Does the Anthropic Nasdaq-100 entry go ahead?"
+  "Do the Cuba, chip export and yen intervention headlines get verified?",
+  "Do FOMC minutes on 30 Dec confirm the hike bias?"
  ],
  "themes": {
   "Fed hikes and rising yields": "Echo; January 87.5%, March 61.5%, 10-year 5.04%",
@@ -20,14 +20,14 @@
   "Tech volatility and implied correlation": "elevated; VXN 33.12, COR1M 23.24 rising",
   "Nvidia earnings and leadership change": "new evidence: results and guidance beat; succession questions remain",
   "AI trade test (Anthropic IPO)": "active; debut Thursday",
-  "Oil": "Lagging data: WTI 86.64, Brent 93.05 on 22 Dec",
+  "Oil": "Rebound in stale data: Brent 93.05, WTI 86.64 on 22 Dec",
   "Credit": "HY OAS 3.55 on 23 Dec, tighter",
   "Nvidia leadership, earnings and scrutiny": "continuing; probes and succession open, overshadowed by wider AI selloff",
   "Healthcare and Dow weakness": "continuing; healthcare lost 2% or more on 19 Nov per Cboe",
   "AI trade test (Anthropic IPO, Nvidia, AMD)": "active; Anthropic debut reversed into a broad selloff, AMD allegations new",
   "Oil and Iran": "WTI down more than 6% to just above $77 on 11 Dec; official data stale to 8 Dec; rebound headline unverified",
   "AI trade unwind (Nvidia, Anthropic, AMD)": "active; rebound faded on 24 Nov, dip buying on 25 Nov, premarket rebound headlines unverified",
-  "Fed hikes and yields": "Echo; January 81.5%, March 60.5%, 10-year 4.99%",
+  "Fed hikes and yields": "Active; 10-year 5.04%, Kalshi Jan hike 88.5%",
   "Broad index correction": "S&P 500 and Dow back out of correction per Cboe; Nasdaq Composite still about 13% below peak",
   "Nvidia leadership and scrutiny": "Active; hearings, general counsel, CreditWatch negative, Moody's outlook cut, Nvidia volume light, Alphabet scrutiny new",
   "Broad index correction and volatility": "VIX 35.89, VXN 45.25, COR1M 36.05; contagion broad",
@@ -48,7 +48,7 @@
   "Rotation and breadth": "Dow streak ended at seven on 3 Dec",
   "Earnings reactions": "Strong results with softer guidance punished, e.g. Macy's and MongoDB on 2 Dec",
   "Nvidia scrutiny and AI trade test": "Continuing; Nvidia -0.76% on 3 Dec while AMD, Micron and SanDisk rose, OpenAI headline unverified",
-  "Volatility and correlation": "VIX 17.35, VXN 23.72, COR1M 13.15 up; SKEW 152.34 rising",
+  "Volatility and correlation": "VIX 14.82, VXN 20.14, COR1M 9.7, SKEW 152.37",
   "Quantum scare and crypto": "New; Bitcoin below $51,000, cybersecurity rallied",
   "Labor data": "Payrolls -6.0k, unemployment 4.0%",
   "Nvidia scrutiny and filing weakness": "Escalated; material weaknesses disclosed, hearings and probes open",
@@ -74,12 +74,16 @@
   "Chip rally and AI trade": "Paused then rebounded: -1.33% on 22 Dec, +1.22% on 23 Dec, +0.50% on 24 Dec",
   "Fed independence headlines": "Trump comment on Fed hikes, unverified",
   "KPI binary options": "Open interest above 89k contracts, mostly bullish tech earnings bets",
-  "Chip export controls": "Headline-only; futures lower per headlines",
+  "Chip export controls": "Headline-only, unverified",
   "Core PCE": "Released: 0.25% m/m, 3.41% y/y",
   "Trade truce headlines": "New, unverified; US-China extension for 6 months",
   "AI trade and Nvidia scrutiny": "No new evidence today; headline-only",
   "Chip tensions and Nvidia financing": "Headline-only",
-  "Positioning": "COT 21 Dec: leveraged funds net -13777, asset managers +74413, dealers -66839",
-  "Growth": "GDPNow 0.78% for the current quarter; payrolls -6.0k, unemployment 4.0%"
+  "Positioning": "COT 21 Dec: leveraged funds -13777.0, asset managers 74413.0, dealers -66839.0",
+  "Growth": "GDPNow 0.78%; payrolls -6.0k, unemployment 4.0%",
+  "Inflation": "Core PCE 0.25% m/m, 3.41% y/y released; CPI 3.73% y/y",
+  "Currencies": "New; USD/JPY 161.9542, intervention headlines unverified",
+  "Treasury supply": "19-year bid to cover 2.8 vs 2.57; 2y, 5y on 28 Dec, 7y on 29 Dec",
+  "AI trade, Nvidia, Anthropic": "Headline-only echo, no new evidence"
  }
 }
