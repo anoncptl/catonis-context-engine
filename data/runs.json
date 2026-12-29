@@ -1,9 +1,9 @@
 {
  "done": {
   "manual": "2026-11-27",
-  "daily": "2026-12-28"
+  "daily": "2026-12-29"
  },
- "last_fingerprint": "ec69abb56b8830c8",
+ "last_fingerprint": "0e812771e21bbd32",
  "log": [
   {
    "utc": "2026-11-15T14:50:50.096252+00:00",
@@ -244,6 +244,18 @@
    "sources_total": 25,
    "failed": [
     "eia"
+   ]
+  },
+  {
+   "utc": "2026-12-29T13:31:45.644477+00:00",
+   "slot": "daily",
+   "ai_call": true,
+   "sources_ok": 22,
+   "sources_total": 25,
+   "failed": [
+    "eia",
+    "fed",
+    "gdelt"
    ]
   }
  ]
