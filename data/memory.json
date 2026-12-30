@@ -1,10 +1,10 @@
 {
- "running_thesis": "Nasdaq-100 closed 27924.63 (-0.28%) on 28 Dec. VIX 15.43, VXN 21.02, COR1M 8.19, SKEW 153.73. 10-year 5.04%, 30-year 5.44%. 2-year and 5-year auctions had weaker bid-to-cover (2.47, 2.26). Kalshi Jan hike 87.5%. Core PCE 3.41% y/y, GDPNow 0.78%. USD/JPY 162.5738. Oil data stale to 22 Dec (Brent 93.05). 7-year auction results 29 Dec 19:00 CET. FOMC minutes 30 Dec 20:00 CET.",
+ "running_thesis": "Nasdaq-100 closed 27755.77 (-0.60%) on 29 Dec; S&P 500 7393.4 (-0.34%). VIX 15.55, VXN 21.71, COR1M 8.64. 10-year 5.07%, 30-year 5.46%. 7-year auction weaker: bid-to-cover 2.3 vs 2.43, yield 4.985%. Kalshi Jan hike 86.5%, Mar hike 64.5%. Core PCE 3.41% y/y, payrolls -6.0k, GDPNow 0.78%. USD/JPY 162.7931. Oil data stale to 22 Dec (Brent 93.05). FOMC minutes 30 Dec 20:00 CET; claims 31 Dec 14:30 CET. Alphabet 8-K Item 1.05 filed 29 Dec, content unknown.",
  "open_questions": [
-  "Does the 7-year auction confirm weak demand?",
-  "Do FOMC minutes on 30 Dec confirm the hike bias?",
+  "Do FOMC minutes confirm the hike bias?",
+  "Does the 10-year hold below 5.1%?",
   "Does the yen weaken further or draw intervention?",
-  "Do the Cuba and chip dispute headlines get verified?"
+  "What does the Alphabet 8-K Item 1.05 disclose?"
  ],
  "themes": {
   "Fed hikes and rising yields": "Echo; January 87.5%, March 61.5%, 10-year 5.04%",
@@ -21,7 +21,7 @@
   "Nvidia earnings and leadership change": "new evidence: results and guidance beat; succession questions remain",
   "AI trade test (Anthropic IPO)": "active; debut Thursday",
   "Oil": "Stale to 22 Dec: Brent 93.05, WTI 86.64",
-  "Credit": "HY OAS 3.55 on 23 Dec, tighter",
+  "Credit": "HY OAS 3.52, IG OAS 0.96 on 28 Dec, tight",
   "Nvidia leadership, earnings and scrutiny": "continuing; probes and succession open, overshadowed by wider AI selloff",
   "Healthcare and Dow weakness": "continuing; healthcare lost 2% or more on 19 Nov per Cboe",
   "AI trade test (Anthropic IPO, Nvidia, AMD)": "active; Anthropic debut reversed into a broad selloff, AMD allegations new",
@@ -79,13 +79,16 @@
   "Trade truce headlines": "New, unverified; US-China extension for 6 months",
   "AI trade and Nvidia scrutiny": "No new evidence today; headline-only",
   "Chip tensions and Nvidia financing": "Headline-only",
-  "Positioning": "COT 21 Dec: leveraged funds -13777.0, asset managers 74413.0, dealers -66839.0",
+  "Positioning": "COT 21 Dec: leveraged funds -13777, asset managers 74413, dealers -66839",
   "Growth": "GDPNow 0.78%; payrolls -6.0k, unemployment 4.0%",
   "Inflation": "Core PCE 0.25% m/m, 3.41% y/y released; CPI 3.73% y/y",
-  "Currencies": "USD/JPY 162.5738, EUR/USD 1.0677; intervention headlines unverified",
-  "Treasury supply": "New weakness: 2-year bid to cover 2.47 vs 2.65, 5-year 2.26 vs 2.37; 7-year due 29 Dec",
+  "Currencies": "USD/JPY 162.7931, EUR/USD 1.0662; intervention headlines unverified",
+  "Treasury supply": "Strengthening: 2-year, 5-year and 7-year auctions all had lower bid-to-cover",
   "AI trade, Nvidia, Anthropic": "Headline-only echo, no new evidence",
-  "Inflation and growth": "Core PCE 3.41% y/y, payrolls -6.0k, GDPNow 0.78%",
-  "Headline-only items": "Cuba strike, chip dispute, TSMC price hike; unverified"
+  "Inflation and growth": "Core PCE 3.41% y/y, CPI 3.73% y/y, payrolls -6.0k, GDPNow 0.78%",
+  "Headline-only items": "10-year 5.1% intraday, Iran and Cuba strike headlines, ECB hike headline; unverified",
+  "Fed hike pricing": "Continuing: Kalshi Jan hike 86.5%, Mar 64.5%",
+  "Volatility": "VIX 15.55, VXN 21.71, COR1M 8.64, SKEW 149.95",
+  "Alphabet filing": "New: 8-K Item 1.05 on 29 Dec, details not in inputs"
  }
 }

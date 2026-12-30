@@ -1,0 +1,2080 @@
+{
+ "headline": "Weak 7-year auction lifts US 10-year yield to 5.07% as Fed hike odds stay high",
+ "what_happened": {
+  "summary": "US long-term Treasury yields rose again. The 10-year closed 29 Dec at 5.07% and the 30-year at 5.46%. The 7-year auction drew less demand than the last one, after weaker 2-year and 5-year auctions on 28 Dec. Prediction markets put an 86.5% chance on a quarter-point Fed hike in January 2027. The dollar stayed firm against the yen.",
+  "macro": "United States: November CPI was 3.73% y/y and core PCE 3.41% y/y, while payrolls fell 6.0k and unemployment was 4.0%. The Atlanta Fed GDPNow model estimate for Q4 growth is 0.78%. Other economies are covered only by yields, currencies and central bank notices.",
+  "geopolitics": "No primary-source geopolitical items are in the inputs. Headlines about Iran, Cuba and Taiwan are unverified.",
+  "market_action": "The Nasdaq-100 closed 29 Dec at 27755.77, down 0.60%. The S&P 500 closed at 7393.4, down 0.34%. USD/JPY rose to 162.7931, euro area 10-year yields rose 2.9 bp to 3.338%, and the Nikkei 225 gained 0.50% to 61060.46 on 30 Dec.",
+  "company_news": "Alphabet filed an 8-K on 29 Dec listing Item 1.05, the SEC category for material cybersecurity incidents. The excerpt in the inputs is empty, so the details are not known."
+ },
+ "developments": [
+  {
+   "title": "Weak Treasury auctions push US long yields higher",
+   "what_happened": "The 7-year auction cleared at 4.985% with a bid-to-cover of 2.3, against 4.708% and 2.43 at the previous auction. The 10-year yield closed 29 Dec at 5.07%, up 3.0 bp, and the 30-year at 5.46%. Total US public debt was 40.914 $ trillion on 28 Dec.",
+   "why_it_matters": "Softer demand at higher yields suggests buyers want more compensation to absorb heavy supply. That raises borrowing costs across the economy and sets the benchmark for global bond markets.",
+   "topic": "Bonds and curves",
+   "region": "United States",
+   "what_changed": "The 28 Dec brief covered weaker 2-year and 5-year auctions and a 10-year at 5.04%. The 7-year result and a 10-year at 5.07% now extend the pattern.",
+   "uncertain": "One headline says the 10-year touched 5.1% intraday, but no primary data confirm it.",
+   "supporting_fact_ids": [
+    "F2",
+    "F3",
+    "F104",
+    "F105",
+    "F58"
+   ],
+   "evidence": "verified",
+   "status": "strengthening"
+  },
+  {
+   "title": "Markets price a January Fed hike before FOMC minutes",
+   "what_happened": "The federal funds range is 4.00% to 4.25%. Kalshi puts a 25 bp hike in January 2027 at 86.5% and in March at 64.5%.",
+   "why_it_matters": "Markets expect policy to tighten further while growth indicators weaken. The minutes tonight may show how many officials lean toward a hike.",
+   "topic": "Monetary policy",
+   "region": "United States",
+   "what_changed": "The 29 Dec brief put the January hike at 87.5%. The odds are little changed at 86.5%.",
+   "uncertain": "Market odds are not forecasts by the Fed, and the minutes are not yet published.",
+   "supporting_fact_ids": [
+    "F39",
+    "F40",
+    "F121",
+    "F125"
+   ],
+   "evidence": "verified",
+   "status": "continuing"
+  },
+  {
+   "title": "US inflation stays above 3% while jobs and growth soften",
+   "what_happened": "November core PCE was 3.41% y/y and headline PCE 3.75%. CPI was 3.73% y/y and PPI final demand 5.74% y/y. Payrolls changed by -6.0k, unemployment was 4.0% and the GDPNow estimate for Q4 is 0.78%.",
+   "why_it_matters": "A policy tightening bias against slowing activity narrows the room for error. Weak jobs data could cool hike bets, and firm price data could harden them.",
+   "topic": "Inflation",
+   "region": "United States",
+   "what_changed": "No new releases since the last brief. The next jobs and CPI prints are scheduled for 8 Jan and 13 Jan.",
+   "uncertain": "GDPNow is a model estimate, not an official figure.",
+   "supporting_fact_ids": [
+    "F19",
+    "F23",
+    "F27",
+    "F26",
+    "F29",
+    "F31",
+    "F76"
+   ],
+   "evidence": "verified",
+   "status": "continuing"
+  },
+  {
+   "title": "Dollar firm, yen weakens past 162, rate gaps stay wide",
+   "what_happened": "USD/JPY rose 0.13% to 162.7931 on 29 Dec. EUR/USD fell 0.14% to 1.0662. The US 10-year yield exceeds the euro area 10-year yield by 1.73 pct pts.",
+   "why_it_matters": "A wide rate gap supports the dollar and pressures the yen. A weaker yen raises the chance of Japanese official action, which could also move global bond markets.",
+   "topic": "Currencies",
+   "region": "United States, Japan, euro area",
+   "what_changed": "The yen moved from 162.5738 on 28 Dec to 162.7931, and euro area yields rose with US yields.",
+   "uncertain": "Headlines about yen intervention and a dollar at a 22-month high are not confirmed by data in the inputs.",
+   "supporting_fact_ids": [
+    "F33",
+    "F32",
+    "F37",
+    "F60",
+    "F59"
+   ],
+   "evidence": "verified",
+   "status": "strengthening"
+  },
+  {
+   "title": "Energy data stale: Brent last at 93.05 on 22 Dec",
+   "what_happened": "Brent was 93.05 $/bbl and WTI 86.64 $/bbl on 22 Dec, both up on the day. Henry Hub natural gas fell 9.70% to 2.7 $/MMBtu that day. The EIA inventory data in the inputs date from 11 Dec.",
+   "why_it_matters": "Oil near these levels keeps energy inflation risk alive. Without newer prices, it is unclear how much it is feeding current bond moves.",
+   "topic": "Commodities and energy",
+   "region": "Global",
+   "what_changed": "No new price data since the 29 Dec brief.",
+   "uncertain": "Crude moves since 22 Dec are not in the inputs.",
+   "supporting_fact_ids": [
+    "F10",
+    "F11",
+    "F48"
+   ],
+   "evidence": "verified",
+   "status": "continuing"
+  }
+ ],
+ "monetary_policy": {
+  "summary": "The Fed's target range is 4.00% to 4.25% and the ECB deposit rate is 2.75%. Fed minutes are due at 20:00 CET today.",
+  "divergence": "Markets price further Fed hikes, while the inputs show the ECB deposit rate unchanged and the Fed upper limit 1.5 pct pts above it.",
+  "financial_conditions": "The Chicago Fed index was -0.438 on 18 Dec, looser than average. High-yield spreads were 3.52 pct pts and investment-grade 0.96 on 28 Dec. Credit shows little stress despite the yield rise."
+ },
+ "cross_asset": "Yields rose in the US and the euro area, the dollar firmed against the yen and euro, and US equities slipped while credit spreads stayed tight. The pattern fits a regime driven by rates and supply, not by credit stress.",
+ "expectations": [
+  "Kalshi (market odds): January Fed hike 86.5%, hold 13.5%; March hike 64.5%. Polymarket puts zero Fed cuts in 2026 at 100%.",
+  "Kalshi (market odds) for the 13 Jan CPI release: headline m/m exactly 0.0% 41.0%, exactly -0.1% 31.0%; core exactly 0.2% 40.5%.",
+  "Kalshi (market odds): payrolls above -50,000 at 93.5%. GDPNow (model estimate) puts Q4 growth at 0.78%."
+ ],
+ "uncertainties": [
+  "The FOMC minutes may confirm or soften the January hike bias.",
+  "Japanese official action on the yen could change currency and bond flows.",
+  "Oil data end on 22 Dec, so recent energy moves are unknown."
+ ],
+ "unconfirmed": [
+  "Headline: the US 10-year yield breached 5.1% intraday after weak auctions.",
+  "Headlines: Trump weighs fresh military action against Iran; US strikes and talks with Cuba.",
+  "Headline: ECB hike and a BoE hold, which the ECB rate in the inputs does not show."
+ ],
+ "dominant_driver": "Fed and rates",
+ "driver_reason": "Long yields rose after another weak auction while markets price a January Fed hike. Inflation above 3% against soft jobs and growth keeps the rate path the main source of uncertainty across bonds, currencies and equities.",
+ "leader": "SPX",
+ "leader_reason": "The Nasdaq-100 minus S&P 500 gap was -0.26 pct pts on 29 Dec and -1.11 pct pts over the last 5 sessions. VIX was 15.55 and VXN 21.71 on the same date, a gap of 6.16 pts, so stress sits more in Nasdaq-100 options than in the broad market. COR1M at 8.64 shows low implied correlation.",
+ "overlap_with_previous": {
+  "continuing": [
+   "Fed hike pricing with long yields above 5%",
+   "US inflation high, growth and jobs weak",
+   "Stale crude data"
+  ],
+  "new": [
+   "7-year auction with a lower bid-to-cover",
+   "Alphabet 8-K Item 1.05 filing"
+  ],
+  "fading": [],
+  "echo_check": "The Fed and rates theme repeats, but the 7-year auction and the 10-year at 5.07% are new evidence. The oil and yen items add little new beyond the dollar move."
+ },
+ "scheduled_events": [
+  {
+   "when_vienna": "Wed 30 Dec 20:00",
+   "event": "FOMC Meeting Minutes",
+   "why_it_matters": "The minutes may show how firmly officials lean toward a January hike and could move yields and the dollar either way. No forecast is listed in the unofficial calendar.",
+   "source": "consensus (unofficial)"
+  },
+  {
+   "when_vienna": "Thu 31 Dec 14:30",
+   "event": "Unemployment Insurance Weekly Claims Report",
+   "why_it_matters": "A fresh read on layoffs. The prior reading was 181.0 thousand for the week of 19 Dec.",
+   "source": "FRED release calendar"
+  }
+ ],
+ "nasdaq_impact": [
+  {
+   "development": "The 10-year yield closed at 5.07% after a weak 7-year auction, with the 10-year real yield at 2.87% on 28 Dec.",
+   "transmission_mechanism": "Higher yields may lower the present value of long-dated tech earnings and weigh on growth valuations. If auction demand recovers and yields ease, the pressure may fade.",
+   "significance": "high",
+   "direction": "negative",
+   "horizon": "next_week",
+   "confidence": "medium",
+   "supporting_fact_ids": [
+    "F2",
+    "F6",
+    "F104",
+    "F105"
+   ]
+  },
+  {
+   "development": "FOMC minutes are due tonight while markets price a January hike at 86.5%.",
+   "transmission_mechanism": "A firmer hike signal may lift yields and pressure NQ and the cash index. A more balanced tone may ease rate fears and support tech. The result is not known.",
+   "significance": "medium",
+   "direction": "mixed",
+   "horizon": "next_day",
+   "confidence": "low",
+   "supporting_fact_ids": [
+    "F121",
+    "F39",
+    "F40"
+   ]
+  },
+  {
+   "development": "The yen weakened to 162.7931 per dollar and the dollar is firm against the euro.",
+   "transmission_mechanism": "A firm dollar may reduce the value of foreign revenue for large tech firms. A sudden yen rally on intervention could unwind carry trades and tighten global liquidity.",
+   "significance": "low",
+   "direction": "unclear",
+   "horizon": "next_week",
+   "confidence": "low",
+   "supporting_fact_ids": [
+    "F33",
+    "F32"
+   ]
+  },
+  {
+   "development": "Nasdaq-100 futures: asset managers are net 74413.0 contracts and leveraged funds net -13777.0 contracts (CFTC, 21 Dec).",
+   "transmission_mechanism": "Large net long asset-manager positions could add selling pressure on NQ futures if yields keep rising. This is crowding context, not timing.",
+   "significance": "low",
+   "direction": "unclear",
+   "horizon": "next_week",
+   "confidence": "low",
+   "supporting_fact_ids": [
+    "F118",
+    "F119",
+    "F120"
+   ]
+  },
+  {
+   "development": "Alphabet filed an 8-K listing Item 1.05 on 29 Dec. The inputs do not include its content.",
+   "transmission_mechanism": "If the filing reports a material cybersecurity incident, it could affect Alphabet and sentiment toward large technology names. The details are unknown.",
+   "significance": "low",
+   "direction": "unclear",
+   "horizon": "next_day",
+   "confidence": "low",
+   "supporting_fact_ids": [
+    "F61"
+   ]
+  }
+ ],
+ "outlook": {
+  "next_day": {
+   "lower_pct": -1.4,
+   "upper_pct": 1.4,
+   "confidence": "Medium",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 21,
+     "text": "Hawkish minutes and higher yields could extend the Nasdaq-100 decline.",
+     "invalidation": "Minutes read balanced and the 10-year falls back toward 5.0%."
+    },
+    {
+     "name": "Base",
+     "prob": 59,
+     "text": "A modest move inside the range as holiday trading stays thin.",
+     "invalidation": "A yield spike above the recent range or a sharp yen move."
+    },
+    {
+     "name": "Bull",
+     "prob": 20,
+     "text": "A softer rates read could spark a rebound in tech.",
+     "invalidation": "Yields rise further or VXN jumps."
+    }
+   ],
+   "confidence_reason": "VIX at 15.55 and VXN at 21.71 are both from 29 Dec and sit in the 15 to 20 VIX regime. The 6.16 pt gap shows more stress in tech than in the broad market. FOMC minutes tonight add event risk.",
+   "history_probs": {
+    "bear": 12.2,
+    "base": 76.1,
+    "bull": 11.6,
+    "n": 2099
+   },
+   "probs_normalized": {
+    "bear": 21.0,
+    "base": 59.0,
+    "bull": 20.0
+   }
+  },
+  "next_week": {
+   "lower_pct": -3.4,
+   "upper_pct": 3.5,
+   "confidence": "Medium",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 22,
+     "text": "Rising yields and hike pricing may press growth valuations.",
+     "invalidation": "The 10-year falls and VXN eases below 20."
+    },
+    {
+     "name": "Base",
+     "prob": 56,
+     "text": "Choppy trading around year-end with rates as the main swing factor.",
+     "invalidation": "A clear break in yields in either direction."
+    },
+    {
+     "name": "Bull",
+     "prob": 22,
+     "text": "A rates relief rally with firmer demand at auctions.",
+     "invalidation": "The 10-year moves well above 5.1%."
+    }
+   ],
+   "confidence_reason": "VIX 15.55 and VXN 21.71 point to moderate stress. Rate and supply uncertainty and the 8 Jan payrolls report sit near the end of the window.",
+   "history_probs": {
+    "bear": 9.1,
+    "base": 83.1,
+    "bull": 7.9,
+    "n": 2096
+   },
+   "probs_normalized": {
+    "bear": 22.0,
+    "base": 56.0,
+    "bull": 22.0
+   }
+  },
+  "next_month": {
+   "lower_pct": -6.0,
+   "upper_pct": 6.5,
+   "confidence": "Low",
+   "scenarios": [
+    {
+     "name": "Bear",
+     "prob": 22,
+     "text": "A January hike with sticky inflation could keep yields above 5% and weigh on tech.",
+     "invalidation": "CPI and jobs data cool hike expectations."
+    },
+    {
+     "name": "Base",
+     "prob": 54,
+     "text": "Mixed data and a steady but volatile range.",
+     "invalidation": "A major policy or earnings shock."
+    },
+    {
+     "name": "Bull",
+     "prob": 24,
+     "text": "Cooling inflation and strong earnings could lift the index.",
+     "invalidation": "Yields climb and inflation prints stay firm."
+    }
+   ],
+   "confidence_reason": "A one-month horizon spans the January Fed meeting, CPI on 13 Jan and Q4 earnings. VIX 15.55 and VXN 21.71 give little guidance that far out.",
+   "history_probs": {
+    "bear": 12.9,
+    "base": 77.0,
+    "bull": 10.1,
+    "n": 2091
+   },
+   "probs_normalized": {
+    "bear": 22.0,
+    "base": 54.0,
+    "bull": 24.0
+   }
+  }
+ },
+ "fan_reason": "VIX at 15.55 is calm, but VXN at 21.71 shows more stress in tech, so downside is not ruled out. Yield pressure and tonight's minutes lean toward bear; low broad-market volatility and the historical upward drift keep the base case dominant.",
+ "record_comment": "The paired next-day Brier of 0.489 is behind the historical benchmark of 0.422 but better than equal odds at 0.667, with the top pick right 19 of 27 times. Ranges have been wide enough to catch most moves.",
+ "watch_list": [
+  "FOMC minutes at 20:00 CET today",
+  "US 10-year yield versus 5.1%",
+  "USD/JPY near 162.8 and any official yen response",
+  "Jobless claims at 14:30 CET on 31 Dec"
+ ],
+ "memory_update": {
+  "running_thesis": "Nasdaq-100 closed 27755.77 (-0.60%) on 29 Dec; S&P 500 7393.4 (-0.34%). VIX 15.55, VXN 21.71, COR1M 8.64. 10-year 5.07%, 30-year 5.46%. 7-year auction weaker: bid-to-cover 2.3 vs 2.43, yield 4.985%. Kalshi Jan hike 86.5%, Mar hike 64.5%. Core PCE 3.41% y/y, payrolls -6.0k, GDPNow 0.78%. USD/JPY 162.7931. Oil data stale to 22 Dec (Brent 93.05). FOMC minutes 30 Dec 20:00 CET; claims 31 Dec 14:30 CET. Alphabet 8-K Item 1.05 filed 29 Dec, content unknown.",
+  "open_questions": [
+   "Do FOMC minutes confirm the hike bias?",
+   "Does the 10-year hold below 5.1%?",
+   "Does the yen weaken further or draw intervention?",
+   "What does the Alphabet 8-K Item 1.05 disclose?"
+  ],
+  "themes": {
+   "Treasury supply": "Strengthening: 2-year, 5-year and 7-year auctions all had lower bid-to-cover",
+   "Fed hike pricing": "Continuing: Kalshi Jan hike 86.5%, Mar 64.5%",
+   "Inflation and growth": "Core PCE 3.41% y/y, CPI 3.73% y/y, payrolls -6.0k, GDPNow 0.78%",
+   "Currencies": "USD/JPY 162.7931, EUR/USD 1.0662; intervention headlines unverified",
+   "Oil": "Stale to 22 Dec: Brent 93.05, WTI 86.64",
+   "Volatility": "VIX 15.55, VXN 21.71, COR1M 8.64, SKEW 149.95",
+   "Credit": "HY OAS 3.52, IG OAS 0.96 on 28 Dec, tight",
+   "Positioning": "COT 21 Dec: leveraged funds -13777, asset managers 74413, dealers -66839",
+   "Alphabet filing": "New: 8-K Item 1.05 on 29 Dec, details not in inputs",
+   "Headline-only items": "10-year 5.1% intraday, Iran and Cuba strike headlines, ECB hike headline; unverified"
+  }
+ },
+ "id": "2026-12-30-daily",
+ "slot": "daily",
+ "slot_label": "Daily (14:30 Vienna)",
+ "made_utc": "2026-12-30T13:35:05.515971+00:00",
+ "ref_date": "2026-12-29",
+ "model": "claude-sonnet-5-5",
+ "usage": {
+  "cache_read_input_tokens": 0,
+  "cache_creation_input_tokens": 0,
+  "input_tokens": 120991,
+  "output_tokens": 18505
+ },
+ "number_flags": [],
+ "posts_used": [
+  {
+   "title": "Chip Stocks Bounce but Week\u2019s Damage Is Done",
+   "url": "https://www.cboe.com/insights/posts/chip-stocks-bounce-but-weeks-damage-is-done/",
+   "date": "2026-12-11",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Daily Take"
+  },
+  {
+   "title": "No Surprise on Rate Hike, Plenty on What\u2019s Ahead",
+   "url": "https://www.cboe.com/insights/posts/no-surprise-on-rate-hike-plenty-on-whats-ahead/",
+   "date": "2026-12-09",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Daily Take"
+  },
+  {
+   "title": "Week of 12/14/2026: Equity Volatility Calm as Investors Monetize Hedges",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-14-2026-equity-volatility-calm-as-investors-monetize-hedges/",
+   "date": "2026-12-14",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "newest Macro Volatility Digest"
+  },
+  {
+   "title": "Week of 12/7/2026: Hedging Demand Picks Up Ahead of Fed Decision",
+   "url": "https://www.cboe.com/insights/posts/week-of-12-7-2026-hedging-demand-picks-up-ahead-of-fed-decision/",
+   "date": "2026-12-07",
+   "text_source": "full_article",
+   "older": false,
+   "tag": "previous Macro Volatility Digest"
+  },
+  {
+   "title": "Look Back: Cboe Q4 2026 Index Updates",
+   "url": "https://www.cboe.com/insights/posts/look-back-cboe-q-4-2026-index-updates/",
+   "date": "2026-12-22",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  },
+  {
+   "title": "Reflecting on a Strong 2026 at Cboe",
+   "url": "https://www.cboe.com/insights/posts/reflecting-on-a-strong-2026-at-cboe/",
+   "date": "2026-12-21",
+   "text_source": "full_article",
+   "older": true,
+   "tag": "older"
+  }
+ ],
+ "outlook_scope": "legacy_nasdaq_100",
+ "impact_facts": [
+  {
+   "id": "F2",
+   "group": "Rates",
+   "label": "10-year Treasury yield",
+   "value": 5.07,
+   "unit": "%",
+   "change": "+3.0 bp",
+   "as_of": "2026-12-29",
+   "source": "US Treasury"
+  },
+  {
+   "id": "F6",
+   "group": "Rates",
+   "label": "10-year real yield (TIPS)",
+   "value": 2.87,
+   "unit": "%",
+   "change": "+0.0 bp",
+   "as_of": "2026-12-28",
+   "source": "FRED DFII10"
+  },
+  {
+   "id": "F32",
+   "group": "Currencies",
+   "label": "US dollars per euro",
+   "value": 1.0662,
+   "unit": "USD",
+   "change": "-0.14%",
+   "as_of": "2026-12-29",
+   "source": "ECB EURUSD"
+  },
+  {
+   "id": "F33",
+   "group": "Currencies",
+   "label": "Japanese yen per US dollar",
+   "value": 162.7931,
+   "unit": "JPY",
+   "change": "+0.13%",
+   "as_of": "2026-12-29",
+   "source": "ECB USDJPY"
+  },
+  {
+   "id": "F39",
+   "group": "Policy rates",
+   "label": "Federal funds target range, upper limit",
+   "value": 4.25,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "FRED DFEDTARU"
+  },
+  {
+   "id": "F40",
+   "group": "Policy rates",
+   "label": "Federal funds target range, lower limit",
+   "value": 4.0,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "FRED DFEDTARL"
+  },
+  {
+   "id": "F61",
+   "group": "Filings",
+   "label": "GOOGL 8-K",
+   "value": "Filing received",
+   "unit": "",
+   "change": null,
+   "as_of": "2026-12-29",
+   "source": "SEC EDGAR 0001652044-26-000091",
+   "kind": "official"
+  },
+  {
+   "id": "F104",
+   "group": "Auctions",
+   "label": "7-Year Treasury auction, high yield",
+   "value": 4.985,
+   "unit": "%",
+   "change": "prior 4.708",
+   "as_of": "2026-12-29",
+   "source": "TreasuryDirect"
+  },
+  {
+   "id": "F105",
+   "group": "Auctions",
+   "label": "7-Year Treasury auction, bid-to-cover",
+   "value": 2.3,
+   "unit": "times",
+   "change": "prior 2.43",
+   "as_of": "2026-12-29",
+   "source": "TreasuryDirect"
+  },
+  {
+   "id": "F118",
+   "group": "Positioning",
+   "label": "Nasdaq-100 futures net position, Leveraged funds",
+   "value": -13777.0,
+   "unit": "contracts",
+   "change": null,
+   "as_of": "2026-12-21",
+   "source": "CFTC"
+  },
+  {
+   "id": "F119",
+   "group": "Positioning",
+   "label": "Nasdaq-100 futures net position, Asset managers",
+   "value": 74413.0,
+   "unit": "contracts",
+   "change": null,
+   "as_of": "2026-12-21",
+   "source": "CFTC"
+  },
+  {
+   "id": "F120",
+   "group": "Positioning",
+   "label": "Nasdaq-100 futures net position, Dealers",
+   "value": -66839.0,
+   "unit": "contracts",
+   "change": null,
+   "as_of": "2026-12-21",
+   "source": "CFTC"
+  },
+  {
+   "id": "F121",
+   "group": "Fed odds",
+   "label": "Fed decision in Jan 2027?: Hike 25bps",
+   "value": 86.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  }
+ ],
+ "snapshot": [
+  {
+   "id": "F1",
+   "group": "Rates",
+   "label": "2-year Treasury yield",
+   "value": 4.85,
+   "unit": "%",
+   "change": "+0.0 bp",
+   "as_of": "2026-12-29",
+   "source": "US Treasury"
+  },
+  {
+   "id": "F2",
+   "group": "Rates",
+   "label": "10-year Treasury yield",
+   "value": 5.07,
+   "unit": "%",
+   "change": "+3.0 bp",
+   "as_of": "2026-12-29",
+   "source": "US Treasury"
+  },
+  {
+   "id": "F3",
+   "group": "Rates",
+   "label": "30-year Treasury yield",
+   "value": 5.46,
+   "unit": "%",
+   "change": "+2.0 bp",
+   "as_of": "2026-12-29",
+   "source": "US Treasury"
+  },
+  {
+   "id": "F4",
+   "group": "Markets",
+   "label": "Nasdaq-100 index close",
+   "value": 27755.77,
+   "unit": "index",
+   "change": "-0.60%",
+   "as_of": "2026-12-29",
+   "source": "FRED NASDAQ100"
+  },
+  {
+   "id": "F5",
+   "group": "Markets",
+   "label": "S&P 500 index close",
+   "value": 7393.4,
+   "unit": "index",
+   "change": "-0.34%",
+   "as_of": "2026-12-29",
+   "source": "FRED SP500"
+  },
+  {
+   "id": "F6",
+   "group": "Rates",
+   "label": "10-year real yield (TIPS)",
+   "value": 2.87,
+   "unit": "%",
+   "change": "+0.0 bp",
+   "as_of": "2026-12-28",
+   "source": "FRED DFII10"
+  },
+  {
+   "id": "F7",
+   "group": "Rates",
+   "label": "10-year breakeven inflation",
+   "value": 2.18,
+   "unit": "%",
+   "change": "+1.0 bp",
+   "as_of": "2026-12-29",
+   "source": "FRED T10YIE"
+  },
+  {
+   "id": "F8",
+   "group": "Rates",
+   "label": "10y minus 2y spread",
+   "value": 0.22,
+   "unit": "pct pts",
+   "change": "+3.0 bp",
+   "as_of": "2026-12-29",
+   "source": "FRED T10Y2Y"
+  },
+  {
+   "id": "F9",
+   "group": "Credit",
+   "label": "High-yield credit spread (OAS)",
+   "value": 3.52,
+   "unit": "pct pts",
+   "change": "-1.0 bp",
+   "as_of": "2026-12-28",
+   "source": "FRED BAMLH0A0HYM2"
+  },
+  {
+   "id": "F10",
+   "group": "Commodities",
+   "label": "Brent crude oil",
+   "value": 93.05,
+   "unit": "$/bbl",
+   "change": "+1.13%",
+   "as_of": "2026-12-22",
+   "source": "FRED DCOILBRENTEU",
+   "stale": true
+  },
+  {
+   "id": "F11",
+   "group": "Commodities",
+   "label": "WTI crude oil",
+   "value": 86.64,
+   "unit": "$/bbl",
+   "change": "+2.57%",
+   "as_of": "2026-12-22",
+   "source": "FRED DCOILWTICO",
+   "stale": true
+  },
+  {
+   "id": "F12",
+   "group": "Volatility",
+   "label": "VIX",
+   "value": 15.55,
+   "unit": "index",
+   "change": "+0.78%",
+   "as_of": "2026-12-29",
+   "source": "Cboe VIX"
+  },
+  {
+   "id": "F13",
+   "group": "Volatility",
+   "label": "VXN (Nasdaq-100 vol)",
+   "value": 21.71,
+   "unit": "index",
+   "change": "+3.28%",
+   "as_of": "2026-12-29",
+   "source": "Cboe VXN"
+  },
+  {
+   "id": "F14",
+   "group": "Volatility",
+   "label": "VVIX (vol of VIX)",
+   "value": 81.0,
+   "unit": "index",
+   "change": "+3.04%",
+   "as_of": "2026-12-29",
+   "source": "Cboe VVIX"
+  },
+  {
+   "id": "F15",
+   "group": "Volatility",
+   "label": "SKEW",
+   "value": 149.95,
+   "unit": "index",
+   "change": "-2.46%",
+   "as_of": "2026-12-29",
+   "source": "Cboe SKEW"
+  },
+  {
+   "id": "F16",
+   "group": "Volatility",
+   "label": "VIX9D (9-day vol)",
+   "value": 13.08,
+   "unit": "index",
+   "change": "-2.17%",
+   "as_of": "2026-12-29",
+   "source": "Cboe VIX9D"
+  },
+  {
+   "id": "F17",
+   "group": "Volatility",
+   "label": "COR1M (1-month implied correlation)",
+   "value": 8.64,
+   "unit": "index",
+   "change": "+5.49%",
+   "as_of": "2026-12-29",
+   "source": "Cboe COR1M"
+  },
+  {
+   "id": "F18",
+   "group": "Macro prints",
+   "label": "CPI, all items (seasonally adjusted), m/m",
+   "value": -0.08,
+   "unit": "%",
+   "change": "prior +0.35%",
+   "as_of": "2026-11",
+   "source": "BLS CUSR0000SA0"
+  },
+  {
+   "id": "F19",
+   "group": "Macro prints",
+   "label": "CPI, all items (seasonally adjusted), y/y",
+   "value": 3.73,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-11",
+   "source": "BLS CUSR0000SA0"
+  },
+  {
+   "id": "F20",
+   "group": "Macro prints",
+   "label": "Core CPI, ex food and energy (SA), m/m",
+   "value": 0.24,
+   "unit": "%",
+   "change": "prior +0.30%",
+   "as_of": "2026-11",
+   "source": "BLS CUSR0000SA0L1E"
+  },
+  {
+   "id": "F21",
+   "group": "Macro prints",
+   "label": "Core CPI, ex food and energy (SA), y/y",
+   "value": 2.93,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-11",
+   "source": "BLS CUSR0000SA0L1E"
+  },
+  {
+   "id": "F22",
+   "group": "Macro prints",
+   "label": "PPI final demand (SA), m/m",
+   "value": -0.13,
+   "unit": "%",
+   "change": "prior +0.09%",
+   "as_of": "2026-11",
+   "source": "BLS WPSFD4"
+  },
+  {
+   "id": "F23",
+   "group": "Macro prints",
+   "label": "PPI final demand (SA), y/y",
+   "value": 5.74,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-11",
+   "source": "BLS WPSFD4"
+  },
+  {
+   "id": "F24",
+   "group": "Macro prints",
+   "label": "PPI final demand ex food, energy, trade (SA), m/m",
+   "value": 0.36,
+   "unit": "%",
+   "change": "prior +0.37%",
+   "as_of": "2026-11",
+   "source": "BLS WPSFD49116"
+  },
+  {
+   "id": "F25",
+   "group": "Macro prints",
+   "label": "PPI final demand ex food, energy, trade (SA), y/y",
+   "value": 4.89,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-11",
+   "source": "BLS WPSFD49116"
+  },
+  {
+   "id": "F26",
+   "group": "Macro prints",
+   "label": "Unemployment rate",
+   "value": 4.0,
+   "unit": "%",
+   "change": "prior 4.1",
+   "as_of": "2026-11",
+   "source": "BLS LNS14000000"
+  },
+  {
+   "id": "F27",
+   "group": "Macro prints",
+   "label": "Nonfarm payrolls, thousands, monthly change",
+   "value": -6.0,
+   "unit": "k",
+   "change": null,
+   "as_of": "2026-11",
+   "source": "BLS CES0000000001"
+  },
+  {
+   "id": "F28",
+   "group": "Macro prints",
+   "label": "PCE inflation, m/m",
+   "value": 0.06,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-11",
+   "source": "FRED PCEPI"
+  },
+  {
+   "id": "F29",
+   "group": "Macro prints",
+   "label": "PCE inflation, y/y",
+   "value": 3.75,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-11",
+   "source": "FRED PCEPI"
+  },
+  {
+   "id": "F30",
+   "group": "Macro prints",
+   "label": "Core PCE inflation, m/m",
+   "value": 0.25,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-11",
+   "source": "FRED PCEPILFE"
+  },
+  {
+   "id": "F31",
+   "group": "Macro prints",
+   "label": "Core PCE inflation, y/y",
+   "value": 3.41,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-11",
+   "source": "FRED PCEPILFE"
+  },
+  {
+   "id": "F32",
+   "group": "Currencies",
+   "label": "US dollars per euro",
+   "value": 1.0662,
+   "unit": "USD",
+   "change": "-0.14%",
+   "as_of": "2026-12-29",
+   "source": "ECB EURUSD"
+  },
+  {
+   "id": "F33",
+   "group": "Currencies",
+   "label": "Japanese yen per US dollar",
+   "value": 162.7931,
+   "unit": "JPY",
+   "change": "+0.13%",
+   "as_of": "2026-12-29",
+   "source": "ECB USDJPY"
+  },
+  {
+   "id": "F34",
+   "group": "Currencies",
+   "label": "US dollars per British pound",
+   "value": 1.2782,
+   "unit": "USD",
+   "change": "+0.01%",
+   "as_of": "2026-12-29",
+   "source": "ECB GBPUSD"
+  },
+  {
+   "id": "F35",
+   "group": "Currencies",
+   "label": "Chinese yuan per US dollar",
+   "value": 6.6726,
+   "unit": "CNY",
+   "change": "-0.16%",
+   "as_of": "2026-12-29",
+   "source": "ECB USDCNY"
+  },
+  {
+   "id": "F36",
+   "group": "World bonds",
+   "label": "Euro area 2-year government yield (AAA)",
+   "value": 3.026,
+   "unit": "%",
+   "change": "+2.1 bp",
+   "as_of": "2026-12-29",
+   "source": "ECB EA2Y"
+  },
+  {
+   "id": "F37",
+   "group": "World bonds",
+   "label": "Euro area 10-year government yield (AAA)",
+   "value": 3.338,
+   "unit": "%",
+   "change": "+2.9 bp",
+   "as_of": "2026-12-29",
+   "source": "ECB EA10Y"
+  },
+  {
+   "id": "F38",
+   "group": "Currencies",
+   "label": "Broad US dollar index",
+   "value": 125.3748,
+   "unit": "index",
+   "change": "-0.27%",
+   "as_of": "2026-12-24",
+   "source": "FRED DTWEXBGS"
+  },
+  {
+   "id": "F39",
+   "group": "Policy rates",
+   "label": "Federal funds target range, upper limit",
+   "value": 4.25,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "FRED DFEDTARU"
+  },
+  {
+   "id": "F40",
+   "group": "Policy rates",
+   "label": "Federal funds target range, lower limit",
+   "value": 4.0,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "FRED DFEDTARL"
+  },
+  {
+   "id": "F41",
+   "group": "Policy rates",
+   "label": "ECB deposit facility rate",
+   "value": 2.75,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "FRED ECBDFR"
+  },
+  {
+   "id": "F42",
+   "group": "Policy rates",
+   "label": "Secured overnight financing rate (SOFR)",
+   "value": 4.21,
+   "unit": "%",
+   "change": "-1.0 bp",
+   "as_of": "2026-12-29",
+   "source": "FRED SOFR"
+  },
+  {
+   "id": "F43",
+   "group": "World bonds",
+   "label": "Germany 10-year government yield, monthly average",
+   "value": 3.2955,
+   "unit": "%",
+   "change": "-12.0 bp",
+   "as_of": "2026-11",
+   "source": "FRED IRLTLT01DEM156N"
+  },
+  {
+   "id": "F44",
+   "group": "World bonds",
+   "label": "UK 10-year government yield, monthly average",
+   "value": 5.1974,
+   "unit": "%",
+   "change": "-14.2 bp",
+   "as_of": "2026-11",
+   "source": "FRED IRLTLT01GBM156N"
+  },
+  {
+   "id": "F45",
+   "group": "World bonds",
+   "label": "Japan 10-year government yield, monthly average",
+   "value": 2.64,
+   "unit": "%",
+   "change": "-11.5 bp",
+   "as_of": "2026-11",
+   "source": "FRED IRLTLT01JPM156N"
+  },
+  {
+   "id": "F46",
+   "group": "World equities",
+   "label": "Nikkei 225 index close",
+   "value": 61060.46,
+   "unit": "index",
+   "change": "+0.50%",
+   "as_of": "2026-12-30",
+   "source": "FRED NIKKEI225"
+  },
+  {
+   "id": "F47",
+   "group": "Credit",
+   "label": "Investment-grade credit spread (OAS)",
+   "value": 0.96,
+   "unit": "pct pts",
+   "change": null,
+   "as_of": "2026-12-28",
+   "source": "FRED BAMLC0A0CM"
+  },
+  {
+   "id": "F48",
+   "group": "Commodities",
+   "label": "Henry Hub natural gas",
+   "value": 2.7,
+   "unit": "$/MMBtu",
+   "change": "-9.70%",
+   "as_of": "2026-12-22",
+   "source": "FRED DHHNGSP"
+  },
+  {
+   "id": "F49",
+   "group": "Commodities",
+   "label": "Copper, monthly average",
+   "value": 13108.5581,
+   "unit": "$/tonne",
+   "change": "-9.65%",
+   "as_of": "2026-11",
+   "source": "FRED PCOPPUSDM"
+  },
+  {
+   "id": "F50",
+   "group": "Liquidity and conditions",
+   "label": "Chicago Fed financial conditions index (above 0 = tighter than average)",
+   "value": -0.438,
+   "unit": "index",
+   "change": "-0.005",
+   "as_of": "2026-12-18",
+   "source": "FRED NFCI"
+  },
+  {
+   "id": "F51",
+   "group": "Liquidity and conditions",
+   "label": "Federal Reserve total assets",
+   "value": 6.7581,
+   "unit": "$ trillion",
+   "change": "+0.12%",
+   "as_of": "2026-12-23",
+   "source": "FRED WALCL"
+  },
+  {
+   "id": "F52",
+   "group": "Liquidity and conditions",
+   "label": "Federal Reserve overnight reverse repo",
+   "value": 0.725,
+   "unit": "$ billion",
+   "change": "-0.12",
+   "as_of": "2026-12-29",
+   "source": "FRED RRPONTSYD"
+  },
+  {
+   "id": "F53",
+   "group": "Growth and jobs",
+   "label": "US initial jobless claims",
+   "value": 181.0,
+   "unit": "thousand",
+   "change": null,
+   "as_of": "2026-12-19",
+   "source": "FRED ICSA"
+  },
+  {
+   "id": "F54",
+   "group": "Growth and jobs",
+   "label": "US retail sales",
+   "value": 748.738,
+   "unit": "$ billion",
+   "change": "+0.01%",
+   "as_of": "2026-11",
+   "source": "FRED RSAFS"
+  },
+  {
+   "id": "F55",
+   "group": "Growth and jobs",
+   "label": "US industrial production",
+   "value": 102.2902,
+   "unit": "index",
+   "change": "-0.12%",
+   "as_of": "2026-11",
+   "source": "FRED INDPRO"
+  },
+  {
+   "id": "F56",
+   "group": "Growth and jobs",
+   "label": "US real GDP growth, annualised",
+   "value": 4.3,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-Q3",
+   "source": "FRED A191RL1Q225SBEA"
+  },
+  {
+   "id": "F57",
+   "group": "Fiscal",
+   "label": "US federal debt as a share of GDP",
+   "value": 121.4832,
+   "unit": "% of GDP",
+   "change": null,
+   "as_of": "2026-Q3",
+   "source": "FRED GFDEGDQ188S"
+  },
+  {
+   "id": "F58",
+   "group": "Fiscal",
+   "label": "US total public debt",
+   "value": 40.914,
+   "unit": "$ trillion",
+   "change": "+$297.2bn since 2026-11-13",
+   "as_of": "2026-12-28",
+   "source": "US Treasury Fiscal Data"
+  },
+  {
+   "id": "F59",
+   "group": "Policy rates",
+   "label": "Federal funds upper limit minus ECB deposit rate",
+   "value": 1.5,
+   "unit": "pct pts",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "computed from FRED"
+  },
+  {
+   "id": "F60",
+   "group": "World bonds",
+   "label": "US 10-year minus euro area 10-year yield",
+   "value": 1.73,
+   "unit": "pct pts",
+   "change": null,
+   "as_of": "2026-12-29",
+   "source": "computed from US Treasury and ECB"
+  },
+  {
+   "id": "F61",
+   "group": "Filings",
+   "label": "GOOGL 8-K",
+   "value": "Filing received",
+   "unit": "",
+   "change": null,
+   "as_of": "2026-12-29",
+   "source": "SEC EDGAR 0001652044-26-000091",
+   "kind": "official"
+  },
+  {
+   "id": "F62",
+   "group": "Official releases",
+   "label": "Federal Reserve",
+   "value": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "unit": "",
+   "change": null,
+   "as_of": "2026-12-29",
+   "source": "Federal Reserve",
+   "kind": "official"
+  },
+  {
+   "id": "F63",
+   "group": "Official releases",
+   "label": "European Central Bank",
+   "value": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "unit": "",
+   "change": null,
+   "as_of": "2026-12-24",
+   "source": "European Central Bank",
+   "kind": "official",
+   "stale": true
+  },
+  {
+   "id": "F64",
+   "group": "Official releases",
+   "label": "Bank of England",
+   "value": "Minutes of the Standards Advisory Panel - November 2026",
+   "unit": "",
+   "change": null,
+   "as_of": "2026-12-29",
+   "source": "Bank of England",
+   "kind": "official"
+  },
+  {
+   "id": "F65",
+   "group": "Official releases",
+   "label": "Bank of England",
+   "value": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+   "unit": "",
+   "change": null,
+   "as_of": "2026-12-23",
+   "source": "Bank of England",
+   "kind": "official",
+   "stale": true
+  },
+  {
+   "id": "F66",
+   "group": "Official releases",
+   "label": "Bank of Japan",
+   "value": "Payment and Settlement Statistics (Nov.)",
+   "unit": "",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Bank of Japan",
+   "kind": "official"
+  },
+  {
+   "id": "F67",
+   "group": "Official releases",
+   "label": "Bank of Japan",
+   "value": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
+   "unit": "",
+   "change": null,
+   "as_of": "2026-12-28",
+   "source": "Bank of Japan",
+   "kind": "official"
+  },
+  {
+   "id": "F68",
+   "group": "Official releases",
+   "label": "Bank of Japan",
+   "value": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+   "unit": "",
+   "change": null,
+   "as_of": "2026-12-27",
+   "source": "Bank of Japan",
+   "kind": "official"
+  },
+  {
+   "id": "F69",
+   "group": "Official releases",
+   "label": "Bank of Japan",
+   "value": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+   "unit": "",
+   "change": null,
+   "as_of": "2026-12-25",
+   "source": "Bank of Japan",
+   "kind": "official"
+  },
+  {
+   "id": "F70",
+   "group": "Release calendar",
+   "label": "Scheduled Unemployment Insurance Weekly Claims Report",
+   "value": "Thu 31 Dec 14:30 (Central Europe)",
+   "unit": "",
+   "change": null,
+   "as_of": "2026-12-31",
+   "source": "FRED release calendar",
+   "kind": "scheduled"
+  },
+  {
+   "id": "F71",
+   "group": "Release calendar",
+   "label": "Scheduled Job Openings and Labor Turnover Survey",
+   "value": "Tue 05 Jan 16:00 (Central Europe)",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-01-05",
+   "source": "BLS release schedule",
+   "kind": "scheduled"
+  },
+  {
+   "id": "F72",
+   "group": "Release calendar",
+   "label": "Scheduled Unemployment Insurance Weekly Claims Report",
+   "value": "Thu 07 Jan 14:30 (Central Europe)",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-01-07",
+   "source": "FRED release calendar",
+   "kind": "scheduled"
+  },
+  {
+   "id": "F73",
+   "group": "Release calendar",
+   "label": "Scheduled Employment Situation",
+   "value": "Fri 08 Jan 14:30 (Central Europe)",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-01-08",
+   "source": "BLS release schedule",
+   "kind": "scheduled"
+  },
+  {
+   "id": "F74",
+   "group": "Release calendar",
+   "label": "Scheduled Consumer Price Index",
+   "value": "Wed 13 Jan 14:30 (Central Europe)",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-01-13",
+   "source": "BLS release schedule",
+   "kind": "scheduled"
+  },
+  {
+   "id": "F75",
+   "group": "Release calendar",
+   "label": "Scheduled Real Earnings",
+   "value": "Wed 13 Jan 14:30 (Central Europe)",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-01-13",
+   "source": "BLS release schedule",
+   "kind": "scheduled"
+  },
+  {
+   "id": "F76",
+   "group": "Growth and jobs",
+   "label": "GDPNow estimate of US real GDP growth, annualised",
+   "value": 0.78,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-Q4",
+   "source": "Atlanta Fed GDPNow",
+   "kind": "estimate"
+  },
+  {
+   "id": "F77",
+   "group": "Market expectations",
+   "label": "CPI month over month: Exactly 0.0%",
+   "value": 41.0,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F78",
+   "group": "Market expectations",
+   "label": "CPI month over month: Exactly -0.1%",
+   "value": 31.0,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F79",
+   "group": "Market expectations",
+   "label": "CPI month over month: Exactly -0.2%",
+   "value": 17.0,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F80",
+   "group": "Market expectations",
+   "label": "Core CPI month over month: Exactly 0.2%",
+   "value": 40.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F81",
+   "group": "Market expectations",
+   "label": "Core CPI month over month: Exactly 0.1%",
+   "value": 30.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F82",
+   "group": "Market expectations",
+   "label": "Core CPI month over month: Exactly 0.3%",
+   "value": 18.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F83",
+   "group": "Market expectations",
+   "label": "Headline PCE inflation: Above -0.1%",
+   "value": 92.0,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F84",
+   "group": "Market expectations",
+   "label": "Headline PCE inflation: Above 0.0%",
+   "value": 66.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F85",
+   "group": "Market expectations",
+   "label": "Headline PCE inflation: Above 0.1%",
+   "value": 25.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F86",
+   "group": "Market expectations",
+   "label": "Nonfarm payrolls: Above -75,000",
+   "value": 98.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F87",
+   "group": "Market expectations",
+   "label": "Nonfarm payrolls: Above -100,000",
+   "value": 98.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F88",
+   "group": "Market expectations",
+   "label": "Nonfarm payrolls: Above -50,000",
+   "value": 93.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F89",
+   "group": "Unofficial calendars",
+   "label": "NFLX earnings date",
+   "value": "Thu 21 Jan, after the close, EPS estimate 0.67",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-01-21",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F90",
+   "group": "Unofficial calendars",
+   "label": "TXN earnings date",
+   "value": "Tue 26 Jan, EPS estimate 2.61",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-01-26",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F91",
+   "group": "Unofficial calendars",
+   "label": "MSFT earnings date",
+   "value": "Wed 27 Jan, EPS estimate 4.86",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-01-27",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F92",
+   "group": "Unofficial calendars",
+   "label": "META earnings date",
+   "value": "Wed 27 Jan, EPS estimate 8.12",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-01-27",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F93",
+   "group": "Unofficial calendars",
+   "label": "TSLA earnings date",
+   "value": "Wed 27 Jan, EPS estimate 0.24",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-01-27",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F94",
+   "group": "Unofficial calendars",
+   "label": "INTC earnings date",
+   "value": "Thu 28 Jan, EPS estimate 0.15",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-01-28",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F95",
+   "group": "Unofficial calendars",
+   "label": "PLTR earnings date",
+   "value": "Mon 01 Feb, EPS estimate 0.41",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-02-01",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F96",
+   "group": "Unofficial calendars",
+   "label": "AMD earnings date",
+   "value": "Tue 02 Feb, EPS estimate 2.59",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-02-02",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F97",
+   "group": "Unofficial calendars",
+   "label": "PEP earnings date",
+   "value": "Tue 02 Feb, EPS estimate 2.24",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-02-02",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F98",
+   "group": "Unofficial calendars",
+   "label": "GOOGL earnings date",
+   "value": "Wed 03 Feb, EPS estimate 3.11",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-02-03",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F99",
+   "group": "Unofficial calendars",
+   "label": "QCOM earnings date",
+   "value": "Wed 03 Feb, EPS estimate 1.33",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-02-03",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F100",
+   "group": "Unofficial calendars",
+   "label": "AAPL earnings date",
+   "value": "Thu 04 Feb, EPS estimate 2.94",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-02-04",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F101",
+   "group": "Unofficial calendars",
+   "label": "AMZN earnings date",
+   "value": "Thu 04 Feb, EPS estimate 2.47",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-02-04",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F102",
+   "group": "Unofficial calendars",
+   "label": "CSCO earnings date",
+   "value": "Wed 10 Feb, EPS estimate 1.16",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-02-10",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F103",
+   "group": "Unofficial calendars",
+   "label": "AMAT earnings date",
+   "value": "Thu 11 Feb, EPS estimate 4.37",
+   "unit": "",
+   "change": null,
+   "as_of": "2027-02-11",
+   "source": "Alpha Vantage",
+   "kind": "unofficial"
+  },
+  {
+   "id": "F104",
+   "group": "Auctions",
+   "label": "7-Year Treasury auction, high yield",
+   "value": 4.985,
+   "unit": "%",
+   "change": "prior 4.708",
+   "as_of": "2026-12-29",
+   "source": "TreasuryDirect"
+  },
+  {
+   "id": "F105",
+   "group": "Auctions",
+   "label": "7-Year Treasury auction, bid-to-cover",
+   "value": 2.3,
+   "unit": "times",
+   "change": "prior 2.43",
+   "as_of": "2026-12-29",
+   "source": "TreasuryDirect"
+  },
+  {
+   "id": "F106",
+   "group": "Auctions",
+   "label": "2-Year Treasury auction, high yield",
+   "value": 4.864,
+   "unit": "%",
+   "change": "prior 4.7",
+   "as_of": "2026-12-28",
+   "source": "TreasuryDirect"
+  },
+  {
+   "id": "F107",
+   "group": "Auctions",
+   "label": "2-Year Treasury auction, bid-to-cover",
+   "value": 2.47,
+   "unit": "times",
+   "change": "prior 2.65",
+   "as_of": "2026-12-28",
+   "source": "TreasuryDirect"
+  },
+  {
+   "id": "F108",
+   "group": "Auctions",
+   "label": "5-Year Treasury auction, high yield",
+   "value": 4.888,
+   "unit": "%",
+   "change": "prior 4.719",
+   "as_of": "2026-12-28",
+   "source": "TreasuryDirect"
+  },
+  {
+   "id": "F109",
+   "group": "Auctions",
+   "label": "5-Year Treasury auction, bid-to-cover",
+   "value": 2.26,
+   "unit": "times",
+   "change": "prior 2.37",
+   "as_of": "2026-12-28",
+   "source": "TreasuryDirect"
+  },
+  {
+   "id": "F110",
+   "group": "Auctions",
+   "label": "19-Year 11-Month Treasury auction, high yield",
+   "value": 5.44,
+   "unit": "%",
+   "change": "prior 5.42",
+   "as_of": "2026-12-22",
+   "source": "TreasuryDirect"
+  },
+  {
+   "id": "F111",
+   "group": "Auctions",
+   "label": "19-Year 11-Month Treasury auction, bid-to-cover",
+   "value": 2.8,
+   "unit": "times",
+   "change": "prior 2.57",
+   "as_of": "2026-12-22",
+   "source": "TreasuryDirect"
+  },
+  {
+   "id": "F112",
+   "group": "Energy inventories",
+   "label": "Crude stocks ex SPR",
+   "value": 422481.0,
+   "unit": "thousand barrels",
+   "change": null,
+   "as_of": "2026-12-11",
+   "source": "EIA",
+   "saved_utc": "2026-12-18T13:31:43.269246+00:00",
+   "stale": true
+  },
+  {
+   "id": "F113",
+   "group": "Energy inventories",
+   "label": "Gasoline stocks",
+   "value": 226344.0,
+   "unit": "thousand barrels",
+   "change": null,
+   "as_of": "2026-12-11",
+   "source": "EIA",
+   "saved_utc": "2026-12-18T13:31:43.269246+00:00",
+   "stale": true
+  },
+  {
+   "id": "F114",
+   "group": "Energy inventories",
+   "label": "Distillate stocks",
+   "value": 113340.0,
+   "unit": "thousand barrels",
+   "change": null,
+   "as_of": "2026-12-11",
+   "source": "EIA",
+   "saved_utc": "2026-12-18T13:31:43.269246+00:00",
+   "stale": true
+  },
+  {
+   "id": "F115",
+   "group": "Energy inventories",
+   "label": "Refinery utilization",
+   "value": 96.9,
+   "unit": "%",
+   "change": null,
+   "as_of": "2026-12-11",
+   "source": "EIA",
+   "saved_utc": "2026-12-18T13:31:43.269246+00:00",
+   "stale": true
+  },
+  {
+   "id": "F116",
+   "group": "Energy inventories",
+   "label": "SPR stocks",
+   "value": 263108.0,
+   "unit": "thousand barrels",
+   "change": null,
+   "as_of": "2026-12-11",
+   "source": "EIA",
+   "saved_utc": "2026-12-18T13:31:43.269246+00:00",
+   "stale": true
+  },
+  {
+   "id": "F117",
+   "group": "Energy inventories",
+   "label": "Natural gas storage",
+   "value": 3756.0,
+   "unit": "bcf",
+   "change": null,
+   "as_of": "2026-12-11",
+   "source": "EIA",
+   "saved_utc": "2026-12-18T13:31:43.269246+00:00",
+   "stale": true
+  },
+  {
+   "id": "F118",
+   "group": "Positioning",
+   "label": "Nasdaq-100 futures net position, Leveraged funds",
+   "value": -13777.0,
+   "unit": "contracts",
+   "change": null,
+   "as_of": "2026-12-21",
+   "source": "CFTC"
+  },
+  {
+   "id": "F119",
+   "group": "Positioning",
+   "label": "Nasdaq-100 futures net position, Asset managers",
+   "value": 74413.0,
+   "unit": "contracts",
+   "change": null,
+   "as_of": "2026-12-21",
+   "source": "CFTC"
+  },
+  {
+   "id": "F120",
+   "group": "Positioning",
+   "label": "Nasdaq-100 futures net position, Dealers",
+   "value": -66839.0,
+   "unit": "contracts",
+   "change": null,
+   "as_of": "2026-12-21",
+   "source": "CFTC"
+  },
+  {
+   "id": "F121",
+   "group": "Fed odds",
+   "label": "Fed decision in Jan 2027?: Hike 25bps",
+   "value": 86.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F122",
+   "group": "Fed odds",
+   "label": "Fed decision in Jan 2027?: Fed maintains rate",
+   "value": 13.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F123",
+   "group": "Fed odds",
+   "label": "Fed decision in Jan 2027?: Hike >25bps",
+   "value": 1.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F124",
+   "group": "Fed odds",
+   "label": "Fed decision in Jan 2027?: Cut >25bps",
+   "value": 1.0,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F125",
+   "group": "Fed odds",
+   "label": "Fed decision in Mar 2027?: Hike 25bps",
+   "value": 64.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F126",
+   "group": "Fed odds",
+   "label": "Fed decision in Mar 2027?: Fed maintains rate",
+   "value": 34.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F127",
+   "group": "Fed odds",
+   "label": "Fed decision in Mar 2027?: Cut 25bps",
+   "value": 3.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F128",
+   "group": "Fed odds",
+   "label": "Fed decision in Mar 2027?: Hike >25bps",
+   "value": 1.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F129",
+   "group": "Fed odds",
+   "label": "Fed decision in Apr 2027?: Fed maintains rate",
+   "value": 50.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F130",
+   "group": "Fed odds",
+   "label": "Fed decision in Apr 2027?: Hike 25bps",
+   "value": 36.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F131",
+   "group": "Fed odds",
+   "label": "Fed decision in Apr 2027?: Cut 25bps",
+   "value": 7.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F132",
+   "group": "Fed odds",
+   "label": "Fed decision in Apr 2027?: Cut >25bps",
+   "value": 2.5,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Kalshi",
+   "kind": "expectation"
+  },
+  {
+   "id": "F133",
+   "group": "Fed odds",
+   "label": "What will Fed Rate hit before 2027?:  \u2191 4.25%",
+   "value": 100.0,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Polymarket",
+   "kind": "expectation"
+  },
+  {
+   "id": "F134",
+   "group": "Fed odds",
+   "label": "What will Fed Rate hit before 2027?:  \u2193 3.5%",
+   "value": 100.0,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Polymarket",
+   "kind": "expectation"
+  },
+  {
+   "id": "F135",
+   "group": "Fed odds",
+   "label": "What will Fed Rate hit before 2027?:  \u2193 2.75%",
+   "value": 1.1,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Polymarket",
+   "kind": "expectation"
+  },
+  {
+   "id": "F136",
+   "group": "Fed odds",
+   "label": "What will Fed Rate hit before 2027?:  \u2193 3.0%",
+   "value": 1.1,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Polymarket",
+   "kind": "expectation"
+  },
+  {
+   "id": "F137",
+   "group": "Fed odds",
+   "label": "How many Fed rate cuts in 2026?: 0 (0 bps)",
+   "value": 100.0,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Polymarket",
+   "kind": "expectation"
+  },
+  {
+   "id": "F138",
+   "group": "Fed odds",
+   "label": "How many Fed rate cuts in 2026?: 1 (25 bps)",
+   "value": 0.1,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Polymarket",
+   "kind": "expectation"
+  },
+  {
+   "id": "F139",
+   "group": "Fed odds",
+   "label": "How many Fed rate cuts in 2026?: 2 (50 bps)",
+   "value": 0.1,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Polymarket",
+   "kind": "expectation"
+  },
+  {
+   "id": "F140",
+   "group": "Fed odds",
+   "label": "How many Fed rate cuts in 2026?: 3 (75 bps)",
+   "value": 0.1,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Polymarket",
+   "kind": "expectation"
+  },
+  {
+   "id": "F141",
+   "group": "Fed odds",
+   "label": "Fed emergency rate cut before 2027?: Fed emergency rate cut before 2027?",
+   "value": 0.1,
+   "unit": "% implied",
+   "change": null,
+   "as_of": "2026-12-30",
+   "source": "Polymarket",
+   "kind": "expectation"
+  },
+  {
+   "id": "F142",
+   "group": "Leadership",
+   "label": "Nasdaq-100 minus S&P 500, last session",
+   "value": -0.26,
+   "unit": "pct pts",
+   "change": null,
+   "as_of": "2026-12-29",
+   "source": "computed from FRED"
+  },
+  {
+   "id": "F143",
+   "group": "Leadership",
+   "label": "Nasdaq-100 minus S&P 500, last 5 sessions",
+   "value": -1.11,
+   "unit": "pct pts",
+   "change": null,
+   "as_of": "2026-12-29",
+   "source": "computed from FRED"
+  },
+  {
+   "id": "F144",
+   "group": "Leadership",
+   "label": "VXN minus VIX",
+   "value": 6.16,
+   "unit": "pts",
+   "change": null,
+   "as_of": "2026-12-29",
+   "source": "computed from Cboe/FRED"
+  }
+ ]
+}
