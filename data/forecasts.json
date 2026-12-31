@@ -1097,7 +1097,15 @@
    "bull": 16.4,
    "n": 1281
   },
-  "status": "open"
+  "status": "resolved",
+  "ref_close": 27065.43,
+  "end_date": "2026-12-30",
+  "end_close": 27555.18,
+  "change_pct": 1.81,
+  "outcome": "base",
+  "brier": 0.5078,
+  "brier_equal": 0.6667,
+  "brier_history": 0.2555
  },
  {
   "id": "2026-12-01|next_day",
@@ -2171,7 +2179,15 @@
    "bull": 5.1,
    "n": 2094
   },
-  "status": "open"
+  "status": "resolved",
+  "ref_close": 27528.26,
+  "end_date": "2026-12-30",
+  "end_close": 27555.18,
+  "change_pct": 0.1,
+  "outcome": "base",
+  "brier": 0.3038,
+  "brier_equal": 0.6667,
+  "brier_history": 0.0229
  },
  {
   "id": "2026-12-22|next_month",
@@ -2448,7 +2464,15 @@
    "bull": 11.6,
    "n": 2099
   },
-  "status": "open"
+  "status": "resolved",
+  "ref_close": 27755.77,
+  "end_date": "2026-12-30",
+  "end_close": 27555.18,
+  "change_pct": -0.72,
+  "outcome": "base",
+  "brier": 0.2522,
+  "brier_equal": 0.6667,
+  "brier_history": 0.0855
  },
  {
   "id": "2026-12-29|next_week",
@@ -2487,6 +2511,75 @@
    "bear": 22.0,
    "base": 54.0,
    "bull": 24.0
+  },
+  "history_probs": {
+   "bear": 12.9,
+   "base": 77.0,
+   "bull": 10.1,
+   "n": 2091
+  },
+  "status": "open"
+ },
+ {
+  "id": "2026-12-30|next_day",
+  "brief": "2026-12-31-daily",
+  "made_utc": "2026-12-31T13:35:45.930965+00:00",
+  "horizon": "next_day",
+  "sessions": 1,
+  "metric": "Nasdaq-100 % change",
+  "ref_date": "2026-12-30",
+  "lower_pct": -1.4,
+  "upper_pct": 1.4,
+  "probs": {
+   "bear": 16.0,
+   "base": 67.0,
+   "bull": 17.0
+  },
+  "history_probs": {
+   "bear": 12.2,
+   "base": 76.1,
+   "bull": 11.6,
+   "n": 2100
+  },
+  "status": "open"
+ },
+ {
+  "id": "2026-12-30|next_week",
+  "brief": "2026-12-31-daily",
+  "made_utc": "2026-12-31T13:35:45.930965+00:00",
+  "horizon": "next_week",
+  "sessions": 5,
+  "metric": "Nasdaq-100 % change",
+  "ref_date": "2026-12-30",
+  "lower_pct": -3.4,
+  "upper_pct": 3.6,
+  "probs": {
+   "bear": 14.0,
+   "base": 71.0,
+   "bull": 15.0
+  },
+  "history_probs": {
+   "bear": 9.1,
+   "base": 83.8,
+   "bull": 7.1,
+   "n": 2097
+  },
+  "status": "open"
+ },
+ {
+  "id": "2026-12-30|next_month",
+  "brief": "2026-12-31-daily",
+  "made_utc": "2026-12-31T13:35:45.930965+00:00",
+  "horizon": "next_month",
+  "sessions": 21,
+  "metric": "Nasdaq-100 % change",
+  "ref_date": "2026-12-30",
+  "lower_pct": -6.0,
+  "upper_pct": 6.5,
+  "probs": {
+   "bear": 16.0,
+   "base": 70.0,
+   "bull": 14.0
   },
   "history_probs": {
    "bear": 12.9,

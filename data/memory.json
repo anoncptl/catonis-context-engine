@@ -1,7 +1,7 @@
 {
- "running_thesis": "Nasdaq-100 closed 27755.77 (-0.60%) on 29 Dec; S&P 500 7393.4 (-0.34%). VIX 15.55, VXN 21.71, COR1M 8.64. 10-year 5.07%, 30-year 5.46%. 7-year auction weaker: bid-to-cover 2.3 vs 2.43, yield 4.985%. Kalshi Jan hike 86.5%, Mar hike 64.5%. Core PCE 3.41% y/y, payrolls -6.0k, GDPNow 0.78%. USD/JPY 162.7931. Oil data stale to 22 Dec (Brent 93.05). FOMC minutes 30 Dec 20:00 CET; claims 31 Dec 14:30 CET. Alphabet 8-K Item 1.05 filed 29 Dec, content unknown.",
+ "running_thesis": "Nasdaq-100 closed 27555.18 (-0.72%) and S&P 500 7331.44 (-0.84%) on 30 Dec. VIX 16.82, VXN 23.05, COR1M 9.67. 10-year 5.06%, 30-year 5.47%. Kalshi: January hike 87.5%, March 65.5%. Weak 2-, 5- and 7-year auctions. Core PCE 3.41% y/y, payrolls -6.0k, GDPNow 0.78%. EUR/USD 1.0597, USD/JPY 162.5271. Brent 88.09 on 29 Dec. FOMC minutes out 30 Dec, text not in inputs. Alphabet 8-K Item 1.05 content unknown. Jobs report 8 Jan, CPI 13 Jan.",
  "open_questions": [
-  "Do FOMC minutes confirm the hike bias?",
+  "What do the FOMC minutes say about the hike path?",
   "Does the 10-year hold below 5.1%?",
   "Does the yen weaken further or draw intervention?",
   "What does the Alphabet 8-K Item 1.05 disclose?"
@@ -20,8 +20,8 @@
   "Tech volatility and implied correlation": "elevated; VXN 33.12, COR1M 23.24 rising",
   "Nvidia earnings and leadership change": "new evidence: results and guidance beat; succession questions remain",
   "AI trade test (Anthropic IPO)": "active; debut Thursday",
-  "Oil": "Stale to 22 Dec: Brent 93.05, WTI 86.64",
-  "Credit": "HY OAS 3.52, IG OAS 0.96 on 28 Dec, tight",
+  "Oil": "Brent 88.09 and WTI 80.9 on 29 Dec; EIA data stale to 11 Dec",
+  "Credit": "HY OAS 3.51, IG OAS 0.96 on 29 Dec, tight",
   "Nvidia leadership, earnings and scrutiny": "continuing; probes and succession open, overshadowed by wider AI selloff",
   "Healthcare and Dow weakness": "continuing; healthcare lost 2% or more on 19 Nov per Cboe",
   "AI trade test (Anthropic IPO, Nvidia, AMD)": "active; Anthropic debut reversed into a broad selloff, AMD allegations new",
@@ -83,12 +83,14 @@
   "Growth": "GDPNow 0.78%; payrolls -6.0k, unemployment 4.0%",
   "Inflation": "Core PCE 0.25% m/m, 3.41% y/y released; CPI 3.73% y/y",
   "Currencies": "USD/JPY 162.7931, EUR/USD 1.0662; intervention headlines unverified",
-  "Treasury supply": "Strengthening: 2-year, 5-year and 7-year auctions all had lower bid-to-cover",
+  "Treasury supply": "Continuing; 2-, 5- and 7-year auctions had lower bid-to-cover",
   "AI trade, Nvidia, Anthropic": "Headline-only echo, no new evidence",
-  "Inflation and growth": "Core PCE 3.41% y/y, CPI 3.73% y/y, payrolls -6.0k, GDPNow 0.78%",
-  "Headline-only items": "10-year 5.1% intraday, Iran and Cuba strike headlines, ECB hike headline; unverified",
+  "Inflation and growth": "Continuing; core PCE 3.41% y/y, payrolls -6.0k, GDPNow 0.78%",
+  "Headline-only items": "FOMC minutes jumbo hike discussed, dollar best year since 2015, China growth 4.6%; unverified",
   "Fed hike pricing": "Continuing: Kalshi Jan hike 86.5%, Mar 64.5%",
-  "Volatility": "VIX 15.55, VXN 21.71, COR1M 8.64, SKEW 149.95",
-  "Alphabet filing": "New: 8-K Item 1.05 on 29 Dec, details not in inputs"
+  "Volatility": "VIX 16.82, VXN 23.05, COR1M 9.67, SKEW 149.14 on 30 Dec",
+  "Alphabet filing": "8-K Item 1.05 on 29 Dec, content not in inputs",
+  "Fed hike pricing and long yields": "Continuing; 10-year 5.06%, January hike 87.5% (Kalshi)",
+  "Dollar": "Strengthening; euro 1.0597, sterling 1.2699, yen 162.5271"
  }
 }

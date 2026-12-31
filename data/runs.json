@@ -1,9 +1,9 @@
 {
  "done": {
   "manual": "2026-11-27",
-  "daily": "2026-12-30"
+  "daily": "2026-12-31"
  },
- "last_fingerprint": "7a4d285793b9c1e6",
+ "last_fingerprint": "40e825420f74fcc4",
  "log": [
   {
    "utc": "2026-11-15T14:50:50.096252+00:00",
@@ -266,6 +266,18 @@
    "sources_total": 25,
    "failed": [
     "eia"
+   ]
+  },
+  {
+   "utc": "2026-12-31T13:31:53.737329+00:00",
+   "slot": "daily",
+   "ai_call": true,
+   "sources_ok": 22,
+   "sources_total": 25,
+   "failed": [
+    "consensus",
+    "eia",
+    "gdelt"
    ]
   }
  ]
