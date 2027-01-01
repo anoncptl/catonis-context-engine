@@ -45,6 +45,7 @@ jobs:
           BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
           CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          CONTEXT_ENGINE_PAGE_URL: https://catonis.com/
           ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
           MODE: ${{ inputs.mode }}
